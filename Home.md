@@ -3,7 +3,7 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 
 
 
-![a](https://ibb.co/ysZ4Mmd)
+![a](https://i.ibb.co/2KCZL0W/Whats-App-Image-2022-03-04-at-00-10-15.jpg)
 ## Team Members
 
 ***
