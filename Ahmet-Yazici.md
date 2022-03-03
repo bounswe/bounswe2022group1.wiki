@@ -17,6 +17,6 @@ Here is my e-mail: acyazici@outlook.com
 
 | Task | Duration | Type |
 | --- | --- | --- |
-| Attended our first meeting. Provided my knowledge based on my experience with this course last year. | 2h | Meeting |
+| Attended our first meeting. Discussed about the meeting time and place, decided to open a discord page for group. | 2h | Meeting |
 | Edited this personal page, added personal information. | 30m | Documentation |
 | Researched for Github repositories. | 1h | Research |
