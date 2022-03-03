@@ -8,3 +8,15 @@ I mostly spend my time outside with friend, i also love playing computer games a
 Here is my LinkedIn: https://www.linkedin.com/in/ahmet-yazıcı-49ba9718a/
 Here is my Instagram: https://www.instagram.com/acywashere/
 Here is my e-mail: acyazici@outlook.com
+
+# CMPE 352 Weekly Work
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended our first meeting. Provided my knowledge based on my experience with this course last year. | 2h | Meeting |
+| Edited this personal page, added personal information. | 30m | Documentation |
+| Researched for Github repositories. | 1h | Research |
