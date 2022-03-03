@@ -5,15 +5,14 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 
 ***
 
-- Harun ERKURT
-- Ege Onur TAĞA
-- Ece SARKIN
-- Elif AKALIN
-- Efekan KAVALCI
-- Gözde ASLANTAŞ
-- Harun SAMİ
-- Kadir Gökhan SEZER
-[Kadir Gökhan Sezer](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
+- Harun ERKURT(https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
+- Ege Onur TAĞA(https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
+- Ece SARKIN(https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
+- Elif AKALIN(https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
+- Efekan KAVALCI(https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
+- Gözde ASLANTAŞ(https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
+- [Harun SAMİ](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Sami)
+- [Kadir Gökhan Sezer](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
 - Kamil KORKUT
 - Mustafa ATAY
 - Ömer ÖZDEMİR
