@@ -1,1 +1,1 @@
-test
+Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
