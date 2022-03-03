@@ -1,1 +1,1 @@
-Footer of the homepage. #Should be handled.
+Footer of the homepage. ***Should be handled.***
