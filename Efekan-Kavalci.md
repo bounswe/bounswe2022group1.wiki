@@ -1,10 +1,10 @@
 Hello, I am Efekan Kavalci. This is my personal page.
 
-## Contact
+# Contact
 
 * [LinkedIn](https://www.linkedin.com/in/efekan-kavalci-702798169)
 * [GitHub](https://github.com/efekankavalci)
-* [email](mailto:efekankavalci@gmail.com)
+* efekankavalci@gmail.com
 
 # Weekly Work
 
