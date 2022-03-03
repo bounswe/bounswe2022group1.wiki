@@ -3,13 +3,13 @@ Elif has summerized what we will encounter in this course. We talked about what 
 
 ### Participants
 
-Kadir Gökhan Sezer
-Elif Akalın
-Ömer Özdemir
-Harun Erkurt
-Ece Sarkın
-Mustafa Atay
-Ahmet Yazıcı
+> Kadir Gökhan Sezer
+> Elif Akalın
+> Ömer Özdemir
+> Harun Erkurt
+> Ece Sarkın
+> Mustafa Atay
+> Ahmet Yazıcı
 
 
 ### Tasks
