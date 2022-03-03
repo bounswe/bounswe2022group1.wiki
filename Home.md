@@ -13,6 +13,7 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 - Gözde ASLANTAŞ
 - Harun SAMİ
 - Kadir Gökhan SEZER
+[Kadir Gökhan Sezer](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
 - Kamil KORKUT
 - Mustafa ATAY
 - Ömer ÖZDEMİR
