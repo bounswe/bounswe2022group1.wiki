@@ -2,7 +2,7 @@
 We are junior developers and computer engineering students taking CMPE 352 (Fundamentals of Software Engineering) course at Boğaziçi University.
 
 
-![a](https://i.ibb.co/4S3kVh5/Whats-App-Image-2022-03-04-at-00-10-15.jpg)
+![a](https://i.ibb.co/vLnjXXR/Whats-App-Image-2022-03-04-at-00-10-15.jpg)
 ## Team Members
 
 ***
