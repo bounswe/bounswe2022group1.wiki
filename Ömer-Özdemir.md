@@ -20,9 +20,11 @@ You can use omer.ozdemir1@boun.edu.tr for contact.
 <ul>
 
   <li>Personal wiki page has been created.</li>
-<pre>I have created my wiki page and filled it with my contact info, my skills. 
-Then, I have introduced my weekly time tracking mechanism in the form of html into my wiki page. <\pre>
-I have learned some html to design "CMPE 352 Weekly Work" header, which demonstrates my weekly contributions for my group.
+<pre>
+I have created my wiki page and filled it with my contact info, my skills. 
+Then, I have added "CMPE 352 Weekly Work" header to demonstrate my weekly contribution for my group.
+So, "CMPE 352 Weekly Work" will updated each week accordingly.
+<\pre>
 
 
   <li>Following 5 labels are added</li>
