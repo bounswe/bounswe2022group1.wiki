@@ -7,8 +7,8 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 
 - [Harun ERKURT](https://github.com/bounswe/bounswe2022group1/wiki/harun-Erkurt)
 - [Ege Onur TAĞA](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga)
-- [Ece SARKIN](https://github.com/bounswe/bounswe2022group1/wiki/Ece-Sarkin)
-- [Elif Nur AKALIN](https://github.com/bounswe/bounswe2022group1/wiki/Elif-Nur-Akalin)
+- [Ece SARKIN](https://github.com/bounswe/bounswe2022group1/wiki/Ece-Sarkın)
+- [Elif Nur AKALIN](https://github.com/bounswe/bounswe2022group1/wiki/Elif-Nur-Akalın)
 - [Efekan KAVALCI](https://github.com/bounswe/bounswe2022group1/wiki/Efekan-Kavalci)
 - [Harun SAMİ](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Sami)
 - [Kadir Gökhan Sezer](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
