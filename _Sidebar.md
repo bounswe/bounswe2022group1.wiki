@@ -1,6 +1,6 @@
 ### [Home Page](https://github.com/bounswe/bounswe2022group1/wiki)
 
-## CMPE 352 Meetings
+## CMPE 352
 
 ### ![](https://img.icons8.com/office/20/000000/marker.png) Team Members
 
