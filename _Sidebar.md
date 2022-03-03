@@ -2,7 +2,7 @@
 
 ## CMPE 352 Meetings
 
-### ![](https://img.icons8.com/office/16/000000/marker.png)** Team Members**
+### ![](https://img.icons8.com/office/16/000000/marker.png)## Team Members
 
 * [Harun ERKURT](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Erkurt)
 * [Ege Onur TAĞA](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga)
@@ -16,4 +16,4 @@
 * [Ömer ÖZDEMİR](https://github.com/bounswe/bounswe2022group1/wiki/Ömer-Özdemir)
 * [Ahmet YAZICI](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
 
-### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/20/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png)** Meeting Notes**
+### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/20/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) ## Meeting Notes
