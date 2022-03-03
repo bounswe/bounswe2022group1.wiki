@@ -11,3 +11,15 @@ I'm into sailing and running. In my free time, I play video games, explore some 
 * [LinkedIn](https://www.linkedin.com/in/elifakalin/)
 * [GitHub](https://github.com/elxif)
 * [email](mailto:elifnurakalin@gmail.com)
+
+# CMPE 352 Weekly Work
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended our first meeting. Provided my knowledge based on my experience with this course last year. | 2h | Meeting |
+| Edited this personal page, added personal information. | 30m | Documentation |
+| Researched for Github repositories. | 1h | Research |
