@@ -16,4 +16,4 @@
 * [Ömer ÖZDEMİR](https://github.com/bounswe/bounswe2022group1/wiki/Ömer-Özdemir)
 * [Ahmet YAZICI](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
 
-### ![](https://img.icons8.com/external-icongeek26-linear-colour-icongeek26/64/000000/external-notes-documents-icongeek26-linear-colour-icongeek26.png)**Meeting Notes**
+### ![](<img src="https://img.icons8.com/external-microdots-premium-microdot-graphic/64/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png"/>)**Meeting Notes**
