@@ -1,2 +1,9 @@
-This is my page, hello!!
+## About me
+I'm Kadir and junior Computer Engineering student in Bogazici University. I am now working on how to simplify usage of endpoints by non-developer humans. Using GUI libraries and programming responses of that endpoints are my main job. I also manage a distributed computer system over some VM's. However, I cannot say anthing about in which course I will be interested in the future. 
 
+I should say that I mostly use C++ and Python as high-level programming language in my daily work.
+
+### Contact me
+[github.com/kadirgokhann/](Github)
+kadirgokhann@gmail.com
+Weekly Assesments
