@@ -1,1 +1,1 @@
-Test Message!!
+Footer of the homepage. #Should be handled.
