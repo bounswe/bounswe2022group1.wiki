@@ -4,6 +4,8 @@ I'm Kadir and junior Computer Engineering student in Bogazici University. I am n
 I should say that I mostly use C++ and Python as high-level programming language in my daily work.
 
 ### Contact me
-[github.com/kadirgokhann/](Github)
-kadirgokhann@gmail.com
+* [github.com/kadirgokhann/](Github)
+* kadirgokhann@gmail.com
+
 Weekly Assesments
+-
