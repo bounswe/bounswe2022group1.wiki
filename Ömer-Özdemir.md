@@ -52,3 +52,40 @@ Then, opened an issue to see suggestion/reaction of my team members.
 
 
 </details>
+
+<details>
+<summary>Week 2</summary>
+This meeting has not done yet.
+</details>
+
+
+<details>
+<summary>Week 3</summary>
+This meeting has not done yet.
+</details>
+
+
+<details>
+<summary>Week 4</summary>
+This meeting has not done yet.
+</details>
+
+<details>
+<summary>Week 5</summary>
+This meeting has not done yet.
+</details>
+
+<details>
+<summary>Week 6</summary>
+This meeting has not done yet.
+</details>
+
+<details>
+<summary>Week 7</summary>
+This meeting has not done yet.
+</details>
+
+<details>
+<summary>Week 8</summary>
+This meeting has not done yet.
+</details>
