@@ -19,6 +19,13 @@ You can use omer.ozdemir1@boun.edu.tr for contact.
 
 <ul>
 
+
+<li>I attended the first group meeting on zoom.</li>
+<pre>
+The zoom took roughly 2 hours. We went over first week's assignment and get used to github.
+<\pre>
+
+
   <li>Personal wiki page has been created.</li>
 <pre>
 I have created my wiki page and filled it with my contact info, my skills. 
