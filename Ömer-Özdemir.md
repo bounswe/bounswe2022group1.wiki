@@ -44,7 +44,8 @@ Low Priority --> Priority-Low
 
 <li>A template for each week's meeting report is suggested.</li>
 <pre>I have found a nice template from one of the previous groups. 
-I have modified our first meeting's report according to that template and opened an issue to see suggestion/reaction of my team members.<\pre>
+I have modified our first meeting's report according to that template and opened an issue to see suggestion/reaction of my team members.
+<\pre>
 
 </ul>
 
