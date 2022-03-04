@@ -6,7 +6,6 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 
 ## Team Members
 
-***
 
 - [Harun ERKURT](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Erkurt)
 - [Ege Onur TAĞA](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga)
