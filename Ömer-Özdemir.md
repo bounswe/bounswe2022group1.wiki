@@ -42,10 +42,19 @@ Medium Priority --> Priority-Medium
 Low Priority --> Priority-Low
 <\pre>
 
-<li>A template for each week's meeting report is suggested.</li>
+<li>
+<a href="https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231/13bbc6080d041d610b33891f05ed004e5eb3e192">A template</a> for each week's meeting report is suggested.</li>
 <pre>I have found a nice template from one of the previous groups. 
-I have modified our first meeting's report according to that template. (5.revision of Meeting 1)
+I have modified our first meeting's report according to that template.
 Then, opened an issue to see suggestion/reaction of my team members.
+<\pre>
+
+
+<li>I have added my favorite repository <a href="https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories">Pythonic Data Structures and Algorithms</a>.</li>
+<pre> 
+I like data structures and algorithms since with a limited knowledge you can solve exhaustly many problems. 
+Also, solving the problem is not enough, you should solve it in more efficiently way either in terms of memory space complexity or time complexity.
+So, knowing data structures and algorithms improves the one's programming skills.
 <\pre>
 
 </ul>
