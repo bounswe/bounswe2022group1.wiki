@@ -52,9 +52,8 @@ Then, opened an issue to see suggestion/reaction of my team members.
 
 <li>I have added my favorite repository <a href="https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories">Pythonic Data Structures and Algorithms</a>.</li>
 <pre> 
-I like data structures and algorithms since with a limited knowledge you can solve exhaustly many problems. 
-Also, solving the problem is not enough, you should solve it in more efficiently way either in terms of memory space complexity or time complexity.
-So, knowing data structures and algorithms improves the one's programming skills.
+I have added it since knowing data structures and algorithms well improves the programming skills, 
+writing such a clean code increases the readability which helps all of us to understand another team member's code without an issue.
 <\pre>
 
 </ul>
