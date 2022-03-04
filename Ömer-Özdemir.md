@@ -51,9 +51,11 @@ Then, opened an issue to see suggestion/reaction of my team members.
 
 
 <li>I have added my favorite repository <a href="https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories">Pythonic Data Structures and Algorithms</a>.</li>
-<pre> 
-I have added it since knowing data structures and algorithms well improves the programming skills, 
-writing such a clean code increases the readability which helps all of us to understand another team member's code without an issue.
+<pre>
+I have added it since knowing data structures and algorithms well 
+improves the programming skills, 
+writing such a clean code increases the readability, 
+which helps all of us to understand another team member's code without an issue.
 <\pre>
 
 </ul>
