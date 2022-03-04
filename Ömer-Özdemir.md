@@ -58,6 +58,12 @@ writing such a clean code increases the readability,
 which helps all of us to understand another team member's code without an issue.
 <\pre>
 
+<li>I have watched 2 youtube videos to get used to github.</li>
+<pre>
+Our team member Ege Onur Tağa shared us <a href="https://youtu.be/2sjqTHE0zok">a video</a> and first week's assignment was also suggesting <a href="https://youtu.be/1ffBJ4sVUb4">a video.</a>
+I have watched both of them to understand how github works. They were really helpfull for me.
+<\pre>
+
 </ul>
 
 
