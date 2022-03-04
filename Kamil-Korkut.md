@@ -6,11 +6,14 @@ E-mail: kamil.korkut@boun.edu.tr
 
 [GitHub](https://github.com/kamilkorkut)
 
-##Weekly assessments
+## Weekly works
 
-Week 1:
-| Task        | Duration           | Type  |
-| ------------- |:-------------:| -----:|
-|       |  |  |
-|       |      |    |
-|  |      |     |
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending first meeting of the group. | 2h | Meeting |
+| Customizing personal wiki page. | 1h | Documentation|
+| Researching good GitHub repositories. | 1h | Research |
