@@ -31,7 +31,7 @@ The zoom took roughly 2 hours. We went over first week's assignment and get used
 I have created my wiki page and filled it with my contact info, my skills. 
 Then, I have added "CMPE 352 Weekly Work" header to demonstrate my weekly contribution for my group.
 So, "CMPE 352 Weekly Work" will updated each week accordingly.
-@Credit to Elif Akalın for the inspiration of CMPE 352 Weekly Work Design
+@Credit to our team member Elif Akalın for the inspiration of CMPE 352 Weekly Work Design
 <\pre>
 
 
