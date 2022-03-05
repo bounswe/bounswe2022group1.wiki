@@ -31,6 +31,7 @@ The zoom took roughly 2 hours. We went over first week's assignment and get used
 I have created my wiki page and filled it with my contact info, my skills. 
 Then, I have added "CMPE 352 Weekly Work" header to demonstrate my weekly contribution for my group.
 So, "CMPE 352 Weekly Work" will updated each week accordingly.
+@Credit to Elif Akalın for the inspiration of CMPE 352 Weekly Work Design
 <\pre>
 
 
@@ -39,7 +40,9 @@ So, "CMPE 352 Weekly Work" will updated each week accordingly.
 Type-Defect
 Type-Enhancement
 Type-Review
-Type-Task<\pre>
+Type-Task
+@Credit to bounswe2015group5
+<\pre>
 
 
   <li>Name of the following labels are changed. <b>&nbsp;&nbsp;&nbsp;(Duration: 5 minutes, Type:Update)<\b> </li>
@@ -47,6 +50,7 @@ Type-Task<\pre>
 High Priority --> Priority-High
 Medium Priority --> Priority-Medium
 Low Priority --> Priority-Low
+@Credit to bounswe2015group5
 <\pre>
 
 <li>
@@ -54,6 +58,7 @@ Low Priority --> Priority-Low
 <pre>I have found a nice template from one of the previous groups. 
 I have modified our first meeting's report according to that template.
 Then, opened an issue to see suggestion/reaction of my team members.
+@Credit to bounswe2015group5
 <\pre>
 
 
