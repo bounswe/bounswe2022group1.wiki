@@ -1,4 +1,3 @@
-# Mustafa Atay
 Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I like coding, dancing and chit chatting.
 
 # Skills
@@ -20,6 +19,8 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 * [GitHub](https://github.com/mstfatay)
 
 # Weekly Work
+
+<details>
 <summary>Week 1</summary>
 <br>
 
