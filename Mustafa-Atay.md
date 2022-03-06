@@ -18,3 +18,15 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 * mail: [mustafa.atay@boun.edu.tr](mailto:mustafa.atay@boun.edu.tr)
 * [LinkedIn](https://www.linkedin.com/in/mustafa-atay-70b077173/)
 * [GitHub](https://github.com/mstfatay)
+
+# Weekly Work
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended to our first meeting on Zoom.  | 2h | Meeting |
+| Created this personal Wiki page | 30m | Documentation |
+| Helped customizing general Wiki page | 30m | Documentation |
+| Have a role arranging meeting time of the team | 15m | Discussion |
+
