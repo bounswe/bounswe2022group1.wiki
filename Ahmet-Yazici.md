@@ -5,9 +5,9 @@ I am interested in machine learning / deep learning and would like to use these 
 # What do i do in my free time?
 I mostly spend my time outside with friend, i also love playing computer games and paleontology.
 # Contact Information
-Here is my LinkedIn: https://www.linkedin.com/in/ahmet-yazıcı-49ba9718a/
-Here is my Instagram: https://www.instagram.com/acywashere/
-Here is my e-mail: acyazici@outlook.com
+* Here is my LinkedIn: https://www.linkedin.com/in/ahmet-yazıcı-49ba9718a/
+* Here is my Instagram: https://www.instagram.com/acywashere/
+* Here is my e-mail: acyazici@outlook.com
 
 # CMPE 352 Weekly Work
 
