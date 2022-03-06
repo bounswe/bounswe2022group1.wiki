@@ -15,3 +15,6 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 | Task | Duration | Type |
 | --- | --- | --- |
 | First online meeting with the group | 2h | Meeting |
+| Label research | 30min | Research |
+| Research about git & github | 45min | Research |
+
