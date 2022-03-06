@@ -20,7 +20,7 @@ You can use omer.ozdemir1@boun.edu.tr for contact.
 <ul>
 
 
-<li>I attended the first group meeting on zoom. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type: Meeting)<\b> </li>
+<li>I attended the first group meeting on zoom. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type: Communication)<\b> </li>
 <pre>
 The zoom took roughly 2 hours. We went over first week's assignment and get used to github.
 <\pre>
@@ -54,7 +54,7 @@ Low Priority --> Priority-Low
 <\pre>
 
 <li>
-<a href="https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231/13bbc6080d041d610b33891f05ed004e5eb3e192">A template</a> for each week's meeting report is suggested. <b>&nbsp;&nbsp;&nbsp;(Duration: 15 minutes, Type:Documentation)<\b> </li>
+<a href="https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231/13bbc6080d041d610b33891f05ed004e5eb3e192">A template</a> for each week's meeting report is suggested. <b>&nbsp;&nbsp;&nbsp;(Duration: 15 minutes, Type:Research)<\b> </li>
 <pre>I have found a nice template from one of the previous groups. 
 I have modified our first meeting's report according to that template.
 Then, opened an issue to see suggestion/reaction of my team members.
@@ -62,7 +62,7 @@ Then, opened an issue to see suggestion/reaction of my team members.
 <\pre>
 
 
-<li>I have added my favorite repository <a href="https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories">Pythonic Data Structures and Algorithms</a>. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type:Update)<\b> </li>
+<li>I have added my favorite repository <a href="https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories">Pythonic Data Structures and Algorithms</a>. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type:Research)<\b> </li>
 <pre>
 I have added it since knowing data structures and algorithms well 
 improves the programming skills, 
@@ -70,7 +70,7 @@ writing such a clean code increases the readability,
 which helps all of us to understand another team member's code without an issue.
 <\pre>
 
-<li>I have watched 2 youtube videos to get used to github. <b>&nbsp;&nbsp;&nbsp;(Duration: 4-5 hour, Type:Individual Work)<\b> </li>
+<li>I have watched 2 youtube videos to get used to github. <b>&nbsp;&nbsp;&nbsp;(Duration: 4-5 hour, Type:Research)<\b> </li>
 <pre>
 Our team member Ege Onur Tağa shared us <a href="https://youtu.be/2sjqTHE0zok">a video</a> and first week's assignment was also suggesting <a href="https://youtu.be/1ffBJ4sVUb4">a video.</a>
 I have watched both of them to understand how github works. They were really helpfull for me.
