@@ -31,4 +31,5 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 | Researched and added a new git page to Favorite Github Repositories | 30m | Research |
 | Helped customizing general Wiki page | 30m | Documentation |
 | Have a role arranging meeting time of the team | 15m | Discussion |
+| Watched "Git For Ages 4 And Up" video  | 2h | Research |
 
