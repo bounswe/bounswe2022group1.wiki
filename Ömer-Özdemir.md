@@ -54,7 +54,8 @@ Low Priority --> Priority-Low
 <\pre>
 
 <li>
-<a href="https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231/13bbc6080d041d610b33891f05ed004e5eb3e192">A template</a> I have opened an issued for each week's meeting report. <b>&nbsp;&nbsp;&nbsp;(Duration: 15 minutes, Type:Issue)<\b> </li>
+I have opened an
+<a href="https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231/13bbc6080d041d610b33891f05ed004e5eb3e192">issue </a> for each week's meeting report. <b>&nbsp;&nbsp;&nbsp;(Duration: 15 minutes, Type:Issue)<\b> </li>
 <pre>I have found a nice template from one of the previous groups. 
 I have modified our first meeting's report according to that template.
 Then, opened an issue to see suggestion/reaction of my team members.
