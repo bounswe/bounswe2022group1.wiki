@@ -23,3 +23,6 @@ A great GitHub repository for beginners who are learning algorithms. The project
 
 ## [detectron](https://github.com/facebookresearch/Detectron)
 The project in the repository detects objects on the screen and writes the type of that object (like a bicycle or a person). It is useful for object detection research and the contributors provide all the needs in the repository when you want to use Detectron.
+
+## [awesome python](https://github.com/vinta/awesome-python)
+Python has unlimited useful and lifesaving libraries that most of us do not know yet. This repo helps to track and give information about them.
