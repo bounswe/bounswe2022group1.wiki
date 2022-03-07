@@ -1,0 +1,2 @@
+# [awesome python](https://github.com/vinta/awesome-python)
+Python has unlimited useful and lifesaving libraries that most of us do not know yet. This repo helps to track and give information about them.
