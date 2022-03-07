@@ -20,3 +20,6 @@ If you finish the small tutorial, your name is added to repository's contibutors
 
 ## [algorithm-visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer)
 A great GitHub repository for beginners who are learning algorithms. The project has more than 20 contributors and they also provide a guide for those who want to contribute. Their repository is well organized but their Wiki page could be more interesting. Still, it is very fun to play with the algorithms and go through the code on the project's web page.
+
+## [detectron](https://github.com/facebookresearch/Detectron)
+The project in the repository detects objects on the screen and writes the type of that object (like a bicycle or a person). It is useful for object detection research and the contributors provide all the needs in the repository when you want to use Detectron.
