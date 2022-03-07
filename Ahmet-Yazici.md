@@ -20,3 +20,7 @@ I mostly spend my time outside with friend, i also love playing computer games a
 | Attended our first meeting. Discussed about the meeting time and place, decided to open a discord page for group. | 2h | Meeting |
 | Edited this personal page, added personal information. | 30m | Documentation |
 | Researched for Github repositories. | 1h | Research |
+| Researched how to use git and its repositories. | 20m | Research |
+
+### Weekly Effort:
+* Me and my team made our first group meeting in wednesday and created our first issues on what to do in terms of wiki pages, how to communicate, when to meet. I have done my research, finished editing my personal wiki page and assignment.
