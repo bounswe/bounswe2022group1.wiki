@@ -8,7 +8,7 @@ Minimal and clean example implementations of data structures and algorithms in P
 A nice github repository for sentiment analysis. The organization of the repository is clear, and the readme file describes the content & requirements well. Jupyter notebooks are used to thoroughly illustrate the codes, and to give references directly when they are necessary. 
 
 ## [first-contributions](https://github.com/firstcontributions/first-contributions)
-It is a great github repository for new comers of github. It teachs the very basics of github step by step. The main concepts that are taught;
+It is a great github repository for new comers of github. It teaches the very basics of GitHub step by step. The main concepts that are taught;
 * fork
 * clone
 * create a branch
@@ -17,3 +17,6 @@ It is a great github repository for new comers of github. It teachs the very bas
 * pull
 
 If you finish the small tutorial, your name is added to repository's contibutors list!
+
+## [algorithm-visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer)
+A great GitHub repository for beginners who are learning algorithms. The project has more than 20 contributors and they also provide a guide for those who want to contribute. Their repository is well organized but their Wiki page could be more interesting. Still, it is very fun to play with the algorithms and go through the code on the project's web page.
