@@ -15,5 +15,6 @@ E-mail: kamil.korkut@boun.edu.tr
 | Task | Duration | Type |
 | --- | --- | --- |
 | Attending first meeting of the group. | 2h | Meeting |
-| Customizing personal wiki page. | 1h | Documentation|
-| Researching good GitHub repositories. | 1h | Research |
+| Customizing personal wiki page. | 30m | Documentation|
+| Researching good GitHub repositories. | 2h | Research |
+| Studying Git | 30m | Study |
