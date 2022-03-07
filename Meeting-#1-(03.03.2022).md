@@ -47,3 +47,4 @@ _This is the report of first meeting_
 | 7  |   Everyone     |   Log your weekly efforts on your wiki page  |     07/03/2022 11.59 PM    |
 | 8  |   Everyone    |   Personalize your wiki page  |     07/03/2022 11.59 PM    |
 | 9  |   Ege Onur Tağa, Kadir Gökhan Sezer     |   Updating the Wiki front page and adding links to team members' personal wiki pages |     07/03/2022 11.59 PM    |
+| 10  |   Ahmet YAZICI     |   Creating a Discord server  |     07/03/2022 11.59 PM    |
