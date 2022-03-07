@@ -6,3 +6,14 @@ Minimal and clean example implementations of data structures and algorithms in P
 
 ## [PyTorch Sentiment Analysis](https://github.com/bentrevett/pytorch-sentiment-analysis)
 A nice github repository for sentiment analysis. The organization of the repository is clear, and the readme file describes the content & requirements well. Jupyter notebooks are used to thoroughly illustrate the codes, and to give references directly when they are necessary. 
+
+## [first-contributions](https://github.com/firstcontributions/first-contributions)
+It is a great github repository for new comers of github. It teachs the very basics of github step by step. The main concepts that are tought;
+* fork
+* clone
+* create a branch
+* commit
+* push
+* pull
+
+If you finish the small tutorial, your name is added to repository's contibutors list!
