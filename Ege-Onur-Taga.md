@@ -9,7 +9,7 @@ I am a senior computer engineering and mathematics student at Bogazici Universit
 I do mountaineering and rock climbing. You may see me participating in the activities of the mountaineering club (BÜDAK). 
 
 ## Contact
-You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/)
+You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail me](ege.taga@boun.edu.tr). 
 
 # Weekly Effort
 
