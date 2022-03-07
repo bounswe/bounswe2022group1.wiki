@@ -15,6 +15,7 @@ ece.sarkin@boun.edu.tr
   |Attend the meeting|1h40|Meeting|
   |Typing, editing and uploading of the meeting notes|40m|Documentation|
   |Get familiar with Markdown syntax|20m|Research|
+  |Searching for GitHub repositories|35m|Research|
 
 </details>
 
