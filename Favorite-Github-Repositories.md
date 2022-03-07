@@ -8,7 +8,7 @@ Minimal and clean example implementations of data structures and algorithms in P
 A nice github repository for sentiment analysis. The organization of the repository is clear, and the readme file describes the content & requirements well. Jupyter notebooks are used to thoroughly illustrate the codes, and to give references directly when they are necessary. 
 
 ## [first-contributions](https://github.com/firstcontributions/first-contributions)
-It is a great github repository for new comers of github. It teachs the very basics of github step by step. The main concepts that are tought;
+It is a great github repository for new comers of github. It teachs the very basics of github step by step. The main concepts that are taught;
 * fork
 * clone
 * create a branch
