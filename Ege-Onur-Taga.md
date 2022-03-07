@@ -1,12 +1,12 @@
 ## About me
-I am a senior computer engineering and mathematics student at Bogazici University. I am working on adversarial deep learning at Allab. 
+I am a senior computer engineering and mathematics student at Bogazici University. I am working on adversarial deep learning at Allab. How machine learning models learn and how we can explain their behavior mathematically constitute my research enthusiasm. Besides course and lab work, I like eating, reading philosophy and traveling to places where I can flaneur all the day long.    
 
 ## Interests
 * Machine learning/deep learning and its intersection with mathematics
 * Programming languages
 
 ## Hobbies
-I do mountaineering and rock climbing. 
+I do mountaineering and rock climbing. You may see me participating in the activities of the mountaineering club (BÜDAK). 
 
 ## Contact
 You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/)
