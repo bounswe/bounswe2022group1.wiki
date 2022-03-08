@@ -28,7 +28,7 @@ The project in the repository detects objects on the screen and writes the type 
 Python has unlimited useful and lifesaving libraries that most of us do not know yet. This repo helps to track and give information about them.
 
 ## [Free Code Camp](https://github.com/freeCodeCamp/freeCodeCamp)
-A great GitHub repository for anyone learning anything software related. There are code samples and projects on almost many topics.
+A great GitHub repository for anyone learning anything software related. There are code samples and projects on almost many topics. freecodecamp.org is a community that allows you to learn coding on your own for free.
 1. Responsive Web Design
 2. JavaScript Algorithms and Data Structures
 3. Front End
@@ -39,7 +39,11 @@ A great GitHub repository for anyone learning anything software related. There a
 8. Data Analysis
 9. Information Security
 10. Machine Learning
-This repo give information about these topics. The repository is well organized, and the readme file describes the content & requirements well.
+This repo give information and certfication about these topics. 
+The repository is well organized, and the readme file describes the content & requirements well.
+It provides free certifications.
+It includes numerous interactive coding challenges.
+However, it does not have a wiki page.
 
 ## [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)
 An open source alternative to Notion, a project and knowledge management app, built with Flutter and Rust. The users can create to-do lists, charts, plans in a modular way and customize their pages very flexibly.
