@@ -13,4 +13,6 @@ I play video games and listen music in my spare time.
 <summary>Week 1</summary>
 <br>
 
-Due to add/drop period, I could not attend the meeting.
+| Task | Duration | Type |
+| --- | --- | --- |
+| Created my personal page. | 20m | Documentation |
