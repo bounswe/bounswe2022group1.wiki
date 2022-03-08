@@ -50,3 +50,6 @@ An open source alternative to Notion, a project and knowledge management app, bu
 
 ## [TaskFlow](https://github.com/taskflow/taskflow)
 This repository actually helps us in parallel programming in C++. It is wroten well-organized. The way the author uses issues, labels, and navigators can inspire the reader in a way he/she will develop him/her page. Other than these advantages, the text can be found easily understandable.
+
+## [VueJS](https://github.com/vuejs/core)
+Vue.js is a progressive framework for JavaScript used to build web interfaces and Single Page Applications (SPAs). Not just for web interfaces, Vue.js is also used both for desktop and mobile app development with Electron framework. Vue does a great job with javascript in web development and makes our development process a lot more efficient.
