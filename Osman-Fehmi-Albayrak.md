@@ -15,4 +15,4 @@ I play video games and listen music in my spare time.
 
 | Task | Duration | Type |
 | --- | --- | --- |
-| Created my personal page. | 20m | Documentation |
+| Created my personal wiki page. | 20m | Documentation |
