@@ -21,3 +21,4 @@ I should say that I mostly use C++ and Python as high-level programming language
 | Created and configured my personal wiki page   | 0.5h | Documentation |
 | Printed this [pdf](https://stk.bilgi.edu.tr/media/uploads/2015/01/12/git101.pdf) then read it totally | 3h | Reading |
 | Talked people who took this course last year, argued with them about what i am supposed to do in this course   | 1h | Documentation |
+| Started this [list](https://www.youtube.com/watch?v=rWG70T7fePg&list=PLPrHLaayVkhnNstGIzQcxxnj6VYvsHBHy) of videos to watch  | 1.5h | Watching|
