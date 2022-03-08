@@ -23,3 +23,5 @@ I'm into sailing and running. In my free time, I play video games, explore some 
 | Attended our first meeting. Provided my knowledge based on my experience with this course last year. | 2h | Meeting |
 | Edited this personal page, added personal information. | 30m | Documentation |
 | Researched for Github repositories. | 1h | Research |
+
+</details>
