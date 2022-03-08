@@ -31,7 +31,7 @@ Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I 
   |Task|Duration|Type|
   |----|---------|----------|
   |Attending and managing the meeting|2h|Meeting|
-  |Editing the Github repo, Creating and customizing main Wiki page, Updating Readme File|1h|Documentation|
+  |Editing the Github repo, Creating and customizing main Wiki page, Updating Readme File, Editing and Categorizing labels|1h30m|Documentation|
   |Label research|20m|Research|
   |Get familiar with GitHub and Git with an [udemy course](https://www.udemy.com/course/git-complete/)|1h30m|Research|
   |Searching for GitHub repositories|30m|Research|
