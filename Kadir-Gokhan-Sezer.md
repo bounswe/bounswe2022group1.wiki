@@ -3,7 +3,7 @@ I'm Kadir and a junior Computer Engineering student in Bogazici University. I am
 
 I should say that I mostly use C++ and Python as high-level programming language in my daily work.
 
-When it comes to talk about the interests, if you call me in the time between September and May, you can find me under a tent in Ege or on the motorcycle going into the blue :).
+When it comes to talk about the interests, if you call me in the time between September and May, you can find me under a tent in Ege or on the motorcycle going into the blue otherwise, just working and studying.
 
 ### Contact me
 
