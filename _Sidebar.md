@@ -1,4 +1,6 @@
-### [   ![](https://i.ibb.co/hg5h3hB/icons8-home-20.pnghttps://i.ibb.co/hg5h3hB/icons8-home-20.png)     **Home Page**](https://github.com/bounswe/bounswe2022group1/wiki)
+### [   ![](https://i.ibb.co/hg5h3hB/icons8-home-20.pnghttps://i.ibb.co/hg5h3hB/icons8-home-20.png)      Home Page](https://github.com/bounswe/bounswe2022group1/wiki)
+***
+
 ## CMPE 352
 https://i.ibb.co/hg5h3hB/icons8-home-20.png
 ### ![](https://img.icons8.com/office/16/000000/marker.png) Team Members
@@ -15,15 +17,16 @@ https://i.ibb.co/hg5h3hB/icons8-home-20.png
 * [Ömer ÖZDEMİR](https://github.com/bounswe/bounswe2022group1/wiki/Ömer-Özdemir)
 * [Ahmet YAZICI](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
 * [Osman Fehmi ALBAYRAK](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak)
-
+***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
 * [Meeting #1 (03.03.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231-(03.03.2022))
 
-
+***
 ### ![](https://i.ibb.co/wYg5QVh/icons8-research-16.png) Research
 * [Favorite Github Repositories](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories)
 
 
-
+***
 ### ![](https://i.ibb.co/qB1P08r/icons8-plan-17.png) Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2022group1/wiki/Communication-Plan)
+***
