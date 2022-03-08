@@ -30,7 +30,6 @@ _This is the report of first meeting_
     * WhatsApp is chosen as the communication channel for emergencies.
     * Ece Sarkın will take notes of the meetings and share it with everyone after meetings.
     * Meeting dates and times are decided to be Tuesdays and Wednesdays 10.30 PM, interchangeably.
-    * One issue has been created for all members of the team for individual wiki pages.
     * Everyone will keep logs of their weekly efforts on their personal wiki pages.
     * Everybody created their own wiki page and notified us via **Creating and customizing personal wiki pages** issue.
     * Finally, the status of the issue was set as closed once actions were completed.
