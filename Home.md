@@ -19,4 +19,4 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 - [Ömer ÖZDEMİR](https://github.com/bounswe/bounswe2022group1/wiki/Ömer-Özdemir)
 - [Ahmet YAZICI](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
 ## Favorite Github Repositories
-You can fallow this [link](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories).
+You can follow this [link](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories).
