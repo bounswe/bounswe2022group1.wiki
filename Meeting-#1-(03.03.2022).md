@@ -45,8 +45,9 @@ _This is the report of first meeting_
 | 5  |   Everyone     |   Introduce your favorite GitHub repository on the team Wiki   |     08/03/2022 10.00 AM    |
 | 6  |   Elif Akalın, Kadir Gökhan Sezer     |   Editing Wiki page navigator  |     07/03/2022 11.59 PM    |
 | 7  |   Harun Erkurt     |   Updating the Wiki front page adding team members  |     07/03/2022 11.59 PM    |
-| 8  |   Everyone     |   Log your weekly efforts on your wiki page  |     07/03/2022 11.59 PM    |
-| 9  |   Everyone    |   Personalize your wiki page  |     07/03/2022 11.59 PM    |
-| 10  |   Ege Onur Tağa, Kadir Gökhan Sezer     |   Updating the Wiki front page and adding links to team members' personal wiki pages |     07/03/2022 11.59 PM    |
-| 11  |   Ahmet YAZICI     |   Creating a Discord server  |     07/03/2022 11.59 PM    |
-| 12  |   Harun Erkurt     |   Updating readme file  |     07/03/2022 11.59 PM    |
+| 8  |   Harun Erkurt     |   Updating readme file  |     07/03/2022 11.59 PM    |
+| 9  |   Everyone     |   Log your weekly efforts on your wiki page  |     07/03/2022 11.59 PM    |
+| 10  |   Everyone    |   Personalize your wiki page  |     07/03/2022 11.59 PM    |
+| 11  |   Ege Onur Tağa, Kadir Gökhan Sezer     |   Updating the Wiki front page and adding links to team members' personal wiki pages |     07/03/2022 11.59 PM    |
+| 12  |   Ahmet YAZICI     |   Creating a Discord server  |     07/03/2022 11.59 PM    |
+| 13  |   Harun Erkurt     |   Categorizing labels and making them structured   |     08/03/2022 10.00 AM    |
