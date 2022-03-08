@@ -20,11 +20,11 @@
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
 * [Meeting #1 (03.03.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231-(03.03.2022))
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/wYg5QVh/icons8-research-16.png" alt="icons8-research-16" border="0"></a>
-
 
 ### ![](https://i.ibb.co/wYg5QVh/icons8-research-16.png) Research
 * [Favorite Github Repositories](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories)
 
-### ![](https://img.icons8.com/office/16/000000/marker.png) Plans
+
+
+### ![](https://i.ibb.co/qB1P08r/icons8-plan-17.png" alt="icons8-plan-17) Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2022group1/wiki/Communication-Plan)
