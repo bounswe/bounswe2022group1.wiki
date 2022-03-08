@@ -7,6 +7,7 @@ I should say that I mostly use C++ and Python as high-level programming language
 
 * [Github](https://github.com/kadirgokhann/)
 * kadirgokhann@gmail.com
+* [Linkedin](https://www.linkedin.com/in/kadir-gökhan-sezer-363a09b5/)
 
 # Weekly Assesments
 
