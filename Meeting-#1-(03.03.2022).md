@@ -38,13 +38,15 @@ _This is the report of first meeting_
  ## **Action Items:**
 |**Id**|**To Whom**|**Task**|**Deadline**|
 | ---  |   ---     |   ---  |     ---    |
-| 1  |   Elif Akalın     |   Creating labels  |     07/03/2022 11.59 PM    |
-| 2  |   Ege Onur Tağa     |   Creating template for our favorite GitHub repositories wiki page  |     07/03/2022 11.59 PM    |
-| 3  |   Ece Sarkın     |   Uploading meeting notes of this meeting  |     07/03/2022 11.59 PM    |
-| 4  |   Everyone     |   Introduce your favorite GitHub repository on the team Wiki   |     08/03/2022 10.00 AM    |
-| 5  |   Elif Akalın, Kadir Gökhan Sezer     |   Editing Wiki page navigator  |     07/03/2022 11.59 PM    |
-| 6  |   Elif Akalın     |   Creating labels  |     07/03/2022 11.59 PM    |
-| 7  |   Everyone     |   Log your weekly efforts on your wiki page  |     07/03/2022 11.59 PM    |
-| 8  |   Everyone    |   Personalize your wiki page  |     07/03/2022 11.59 PM    |
-| 9  |   Ege Onur Tağa, Kadir Gökhan Sezer     |   Updating the Wiki front page and adding links to team members' personal wiki pages |     07/03/2022 11.59 PM    |
-| 10  |   Ahmet YAZICI     |   Creating a Discord server  |     07/03/2022 11.59 PM    |
+| 1  |   Harun Erkurt    |   Creating main wiki page and adding some information  |     07/03/2022 11.59 PM    |
+| 2  |   Elif Akalın     |   Creating labels  |     07/03/2022 11.59 PM    |
+| 3  |   Ege Onur Tağa     |   Creating template for our favorite GitHub repositories wiki page  |     07/03/2022 11.59 PM    |
+| 4  |   Ece Sarkın     |   Uploading meeting notes of this meeting  |     07/03/2022 11.59 PM    |
+| 5  |   Everyone     |   Introduce your favorite GitHub repository on the team Wiki   |     08/03/2022 10.00 AM    |
+| 6  |   Elif Akalın, Kadir Gökhan Sezer     |   Editing Wiki page navigator  |     07/03/2022 11.59 PM    |
+| 7  |   Harun Erkurt     |   Updating the Wiki front page adding team members  |     07/03/2022 11.59 PM    |
+| 8  |   Everyone     |   Log your weekly efforts on your wiki page  |     07/03/2022 11.59 PM    |
+| 9  |   Everyone    |   Personalize your wiki page  |     07/03/2022 11.59 PM    |
+| 10  |   Ege Onur Tağa, Kadir Gökhan Sezer     |   Updating the Wiki front page and adding links to team members' personal wiki pages |     07/03/2022 11.59 PM    |
+| 11  |   Ahmet YAZICI     |   Creating a Discord server  |     07/03/2022 11.59 PM    |
+| 12  |   Harun Erkurt     |   Updating readme file  |     07/03/2022 11.59 PM    |
