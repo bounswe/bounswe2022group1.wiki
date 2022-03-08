@@ -22,5 +22,5 @@
 ### ![](https://img.icons8.com/windows/16/000000/search--v1.png) Research
 * [Favorite Github Repositories](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories)
 
-
-### [Communication Plan](https://github.com/bounswe/bounswe2022group1/wiki/Communication-Plan)
+### ![](https://img.icons8.com/office/16/000000/marker.png) Team Members
+* [Communication Plan](https://github.com/bounswe/bounswe2022group1/wiki/Communication-Plan)
