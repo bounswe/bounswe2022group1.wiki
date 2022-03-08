@@ -26,5 +26,5 @@
 
 
 
-### ![](https://i.ibb.co/qB1P08r/icons8-plan-17.png" alt="icons8-plan-17) Plans
+### ![](https://i.ibb.co/qB1P08r/icons8-plan-17.png) Plans
 * [Communication Plan](https://github.com/bounswe/bounswe2022group1/wiki/Communication-Plan)
