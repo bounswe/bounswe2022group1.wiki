@@ -25,3 +25,4 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Printed this [pdf](https://stk.bilgi.edu.tr/media/uploads/2015/01/12/git101.pdf) then read it totally | 3h | Reading |
 | Talked people who took this course last year, argued with them about what i am supposed to do in this course   | 1h | Documentation |
 | Started this [list](https://www.youtube.com/watch?v=rWG70T7fePg&list=PLPrHLaayVkhnNstGIzQcxxnj6VYvsHBHy) of videos to watch  | 1.5h | Watching|
+| Checking the situation I am on before the class. Added assesment of this week and detailed the "About me" part  | 1h | Check-Fix |
