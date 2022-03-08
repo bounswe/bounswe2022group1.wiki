@@ -40,3 +40,6 @@ A great GitHub repository for anyone learning anything software related. There a
 9. Information Security
 10. Machine Learning
 This repo give information about these topics. The repository is well organized, and the readme file describes the content & requirements well.
+
+## [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)
+An open source alternative to Notion, a project and knowledge management app, built with Flutter and Rust. The users can create to-do lists, charts, plans in a modular way and customize their pages very flexibly.
