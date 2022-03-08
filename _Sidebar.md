@@ -1,7 +1,6 @@
-### [Home Page](https://github.com/bounswe/bounswe2022group1/wiki)
-
+### [   ![](https://i.ibb.co/hg5h3hB/icons8-home-20.pnghttps://i.ibb.co/hg5h3hB/icons8-home-20.png)     **Home Page**](https://github.com/bounswe/bounswe2022group1/wiki)
 ## CMPE 352
-
+https://i.ibb.co/hg5h3hB/icons8-home-20.png
 ### ![](https://img.icons8.com/office/16/000000/marker.png) Team Members
 
 * [Harun ERKURT](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Erkurt)
