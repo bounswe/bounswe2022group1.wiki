@@ -23,3 +23,38 @@ Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I 
 * Email: [harun.erkurt@boun.edu.tr](mailto:harun.erkurt@boun.edu.tr)
 * [LinkedIn](https://tr.linkedin.com/in/erkurtharun)
 * [GitHub](https://github.com/harunerkurt)
+
+## CmpE 352 Weekly effort
+<details>
+  <summary>Week 1</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Attending and managing the meeting|2h|Meeting|
+  |Editing the Github repo, Creating and customizing main Wiki page, Updating Readme File|1h|Documentation|
+  |Label research|20m|Research|
+  |Get familiar with GitHub and Git with an [udemy course](https://www.udemy.com/course/git-complete/)|1h30m|Research|
+  |Searching for GitHub repositories|30m|Research|
+
+</details>
+
+<details>
+  <summary>Week 2</summary>
+
+</details>
+<details>
+  <summary>Week 3</summary>
+
+</details>
+<details>
+  <summary>Week 4</summary>
+
+</details>
+<details>
+  <summary>Week 5</summary>
+
+</details>
+<details>
+  <summary>Week 6</summary>
+
+</details>
