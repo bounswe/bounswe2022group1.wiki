@@ -8,9 +8,7 @@ I should say that I mostly use C++ and Python as high-level programming language
 * [Github](https://github.com/kadirgokhann/)
 * kadirgokhann@gmail.com
 
-Weekly Assesments
--
-# Weekly Effort
+# Weekly Assesments
 
 <details>
 <summary>Week 1</summary>
@@ -18,7 +16,8 @@ Weekly Assesments
 
 | Task | Duration | Type |
 | --- | --- | --- |
-| Greeted and met with team members. Organized our GitHub repository together. Decided on how we continue the weekly meetings.   | 2h | Meeting |
-| Opened [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories) wiki and did research regarding my favorite ones.   | 1.5h | Research |
-| Studied Git version control system by [this MIT course](https://missing.csail.mit.edu/2020/version-control/)    | 2h | Research |
+| Meeting with the group members, deciding how we will work with together through the semester, and editing the github page.   | 3h | Meeting |
+| Researched the github and learned how we can improve our page. Also, discovered some of the previous year's pages  | 3h | Research |
 | Created and configured my personal wiki page   | 0.5h | Documentation |
+| Printed this [pdf](https://stk.bilgi.edu.tr/media/uploads/2015/01/12/git101.pdf) then read it totally | 3h | Reading |
+| Talked people who took this course last year, argued with them about what i am supposed to do in this course   | 1h | Documentation |
