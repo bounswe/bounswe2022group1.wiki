@@ -1,5 +1,5 @@
 ## About me
-I'm Kadir and a junior Computer Engineering student in Bogazici University. I am now working on how to simplify usage of endpoints by non-developer humans. Using GUI libraries and programming them that endpoints are my main job. I am also responsible for managing a distributed computer system(about 400 iMac) over some VM's. Besides this, I am also an software programming instructor on my company, but I mostly prefer coding than teaching. However, I cannot say anything about in which course I will be interested in the future, if you want to know more you can go and check my Linkedin page. 
+I'm Kadir and a junior Computer Engineering student in Bogazici University. I am now working on how to simplify usage of endpoints by non-developer humans. Using GUI libraries and programming that endpoints are my main job. I am also responsible for managing a distributed computer system(about 400 iMac) over some VM's. Besides this, I am also an software programming instructor on my company, but I mostly prefer coding than teaching. However, I cannot say anything about in which course I will be interested in the future, if you want to know more you can go and check my Linkedin page. 
 
 I should say that I mostly use C++ and Python as high-level programming language in my daily work.
 
