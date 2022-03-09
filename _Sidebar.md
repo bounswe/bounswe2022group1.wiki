@@ -17,7 +17,7 @@
 
 ***
 ## Project Documentation
-* [Description of the project](https://github.com/bounswe/bounswe2022group1/wiki/Online-Learning-Platform-Project-Briefing)
+* [Project Briefing](https://github.com/bounswe/bounswe2022group1/wiki/Online-Learning-Platform-Project-Briefing)
  ### Requirements
 * [Student Requirements](hyperlink_will_be_added)
 * [Teacher Requirements](hyperlink_will_be_added)
