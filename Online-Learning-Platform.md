@@ -1,5 +1,3 @@
-## Online Learning Platform Project Briefing
-
 * Learning is a vital and empowering human activity. It enables people to achieve their goals. 
 The pandemic conditions have made it evident that alternative forms of learning to develop 
 one's knowledge is very important. However, this activity requires methods that facilitate 
