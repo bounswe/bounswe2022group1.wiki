@@ -24,3 +24,13 @@ I mostly spend my time outside with friend, i also love playing computer games a
 
 ### Weekly Effort:
 * Me and my team made our first group meeting in wednesday and created our first issues on what to do in terms of wiki pages, how to communicate, when to meet. I have done my research, finished editing my personal wiki page and assignment.
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended our second meeting. Reviewed our past issues and the new project | 2h | Meeting |
+| Researched some keywords for project | 1h | Research |
+| Reading project 1 and thinking over it. | 20m | Research |
