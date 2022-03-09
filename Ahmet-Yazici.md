@@ -33,6 +33,6 @@ I mostly spend my time outside with friend, i also love playing computer games a
 
 | Task | Duration | Type |
 | --- | --- | --- |
-| Attended our second meeting. Reviewed our past issues and the new project | 2h | Meeting |
-| Researched some keywords for project | 1h | Research |
+| Attended our second meeting. Reviewed our past issues and the new project. | 2h | Meeting |
+| Researched some keywords for project. | 1h | Research |
 | Reading project 1 and thinking over it. | 20m | Research |
