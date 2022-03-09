@@ -14,11 +14,24 @@
 * [Ömer ÖZDEMİR](https://github.com/bounswe/bounswe2022group1/wiki/Ömer-Özdemir)
 * [Ahmet YAZICI](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
 * [Osman Fehmi ALBAYRAK](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak)
+
+***
+## Project Documentation
+* [Description of the project](hyperlink_will_be_added)
+ ### Requirements
+* [Student Requirements](hyperlink_will_be_added)
+* [Teacher Requirements](hyperlink_will_be_added)
+ ### Research Topics
+* [Semantic search](hyperlink_will_be_added)
+ ### Customer Meeting Notes
+* [Meeting 1](hyperlink_will_be_added)
+
 ***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231-(03.03.2022))
-
 ***
+
+
 ### ![](https://i.ibb.co/wYg5QVh/icons8-research-16.png) Research
 * [About Git](https://github.com/bounswe/bounswe2022group1/wiki/Git-Research)
 * [Favorite Github Repositories](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories)
