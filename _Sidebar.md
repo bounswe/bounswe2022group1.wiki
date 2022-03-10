@@ -22,9 +22,9 @@
 * [Student Requirements](hyperlink_will_be_added)
 * [Teacher Requirements](hyperlink_will_be_added)
  ### Research Topics
-* [Semantic search](hyperlink_will_be_added)
+* [Semantic Search](hyperlink_will_be_added)
  ### Customer Meeting Notes
-* [Meeting 1](hyperlink_will_be_added)
+* [Meeting #1](hyperlink_will_be_added)
 
 ***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
