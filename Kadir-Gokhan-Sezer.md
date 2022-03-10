@@ -40,5 +40,5 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Fixing small mistakes on the git | 1h | Check-Fix|
 | (Again) Checked the old git pages about how they did the project | 2.5h | Researching |
 | Checked the repository and whatsapp group regularly | 1.5h | Tracing |
-|  | 1.5h | Watching|
-|  | 1h | Check-Fix |
+|  |  | |
+|  |  | |
