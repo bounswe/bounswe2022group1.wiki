@@ -84,7 +84,35 @@ I have watched both of them to understand how github works. They were really hel
 
 <details>
 <summary>Week 2</summary>
-This meeting has not done yet.
+
+<li>I attended the second group meeting on google meeting. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type: Communication)<\b> </li>
+<pre>
+The zoom took roughly 2 hours. We went over the project, closed some open issues, decided on what issues should be opened.
+<\pre>
+
+
+
+<li>I researched some of the concepts mentioned in the description of the project. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Research)<\b> </li>
+<pre>
+I have opened<a href="https://github.com/bounswe/bounswe2022group1/issues/34"> an issue</a> about it.
+This page will be updated when research is done!
+<\pre>
+
+
+<li>We met with our customer on zoom. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Communication)<\b> </li>
+<pre>
+I have opened <a href=https://github.com/bounswe/bounswe2022group1/issues/35>an issue</a> about meeting with our customer.
+Will be updated when we meet with our customer.
+<\pre>
+
+
+<li>I have specified some of the specifications of our project. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Communication)<\b> </li>
+<pre>
+I have opened <a href=https://github.com/bounswe/bounswe2022group1/issues/36>an issue</a> about it.
+Will be updated when I specify the requirements.
+<\pre>
+
+
 </details>
 
 
