@@ -22,7 +22,7 @@
 * [Student Requirements](hyperlink_will_be_added)
 * [Teacher Requirements](hyperlink_will_be_added)
  ### Research Topics
-* [Semantic Search](hyperlink_will_be_added)
+* [Research](https://github.com/bounswe/bounswe2022group1/wiki/Research)
  ### Customer Meeting Notes
 * [Meeting #1](hyperlink_will_be_added)
 
