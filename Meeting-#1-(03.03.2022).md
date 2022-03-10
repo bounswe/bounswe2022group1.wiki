@@ -50,3 +50,5 @@ _This is the report of first meeting_
 | 11  |   Ege Onur Tağa, Kadir Gökhan Sezer     |   Updating the Wiki front page and adding links to team members' personal wiki pages |     07/03/2022 11.59 PM    |
 | 12  |   Ahmet YAZICI     |   Creating a Discord server  |     07/03/2022 11.59 PM    |
 | 13  |   Harun Erkurt     |   Categorizing labels and making them structured   |     08/03/2022 10.00 AM    |
+| 14  |   Ömer Özdemir     |   Introducing new labels   |     03/03/2022 01.00 AM    |
+| 15  |   Ömer Özdemir     |   Introducting meeting template   |     03/03/2022 01.00 AM    |
