@@ -87,7 +87,8 @@ I have watched both of them to understand how github works. They were really hel
 
 <li>I attended the second group meeting on google meeting. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type: Communication)<\b> </li>
 <pre>
-The zoom took roughly 2 hours. We went over the project, closed some open issues, decided on what issues should be opened.
+The zoom took roughly 2 hours. 
+We went over the project, closed some open issues, decided on what issues should be opened.
 <\pre>
 
 
