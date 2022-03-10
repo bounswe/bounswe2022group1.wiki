@@ -27,3 +27,18 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Started this [list](https://www.youtube.com/watch?v=rWG70T7fePg&list=PLPrHLaayVkhnNstGIzQcxxnj6VYvsHBHy) of videos to watch  | 1.5h | Watching|
 | Checking the situation I am on before the class. Added assesment of this week and detailed the "About me" part  | 1h | Check-Fix |
 | Checked the repository and whatsapp group regularly | 1.5h | Tracing |
+<br>
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| I could not attend the meeting, instead of the meetind I talked with the group members after that   | 1.5h | Meeting |
+| Edited landing page in a more imformative way | 0.5h | Documentation |
+| Read the pdf of the project and reseaching how similar projects are done | 4h | Researching|
+| Fixing small mistakes on the git | 1h | Check-Fix|
+| (Again) Checked the old git pages about how they did the project | 2.5h | Researching |
+| Checked the repository and whatsapp group regularly | 1.5h | Tracing |
+|  | 1.5h | Watching|
+|  | 1h | Check-Fix |
