@@ -20,7 +20,7 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 - [Ahmet YAZICI](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
 - [Osman Fehmi ALBAYRAK](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak)
 ## Meeting Notes 
-[Meeting #1 (03.03.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231-(03.03.2022))
+[Meeting #1 (03.03.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231-(03.03.2022))  
 [Meeting #2 (09.03.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%232-(09.03.2022))
 
 
