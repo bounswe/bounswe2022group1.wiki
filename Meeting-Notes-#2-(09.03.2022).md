@@ -37,4 +37,7 @@
 | 3  |   Ömer Özdemir, Elif Akalın, Ege Onur Tağa     |   Preparing glossary for the project 1  |     14/03/2022 11.59 PM    |
 | 4  |   Ege Onur Tağa     |   Creating a wiki page for our Git research documentation  |     14/03/2022 11.59 PM    |
 | 5  |   Ece Sarkın     |   Searching for other similar applications in the market  |     14/03/2022 11.59 PM    |
+| 6  |   Ahmet Yazıcı     |   Research on annotation standards for the project |     14/03/2022 11.59 PM    |
+
+Research on annotation standarts for the project.
 
