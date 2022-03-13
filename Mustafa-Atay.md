@@ -32,4 +32,17 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 | Helped customizing general Wiki page | 30m | Documentation |
 | Have a role arranging meeting time of the team | 15m | Discussion |
 | Watched "Git For Ages 4 And Up" video  | 2h | Research |
+</details>
 
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended to weekly meeting on Zoom.  | 2h | Meeting |
+| Created ["Fundametal Features"](https://github.com/bounswe/bounswe2022group1/wiki/Fundamental-Features-of-the-Project) page. | 3h | Documentation |
+| Added questions to [this group document](https://docs.google.com/document/d/1UsrRIajmg04a8xFbAvqZjcEeNq2-YA7hB8PDrr_qWqE/edit) | 2h | Brainstorming |
+| Decided a meeting date with Ömer Özdemir | 15m | Meeting |
+</details>
