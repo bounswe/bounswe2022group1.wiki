@@ -38,6 +38,7 @@
 | 4  |   Ege Onur Tağa     |   Creating a wiki page for our Git research documentation  |     14/03/2022 11.59 PM    |
 | 5  |   Ece Sarkın     |   Searching for other similar applications in the market  |     14/03/2022 11.59 PM    |
 | 6  |   Ahmet Yazıcı     |   Research on annotation standards for the project |     14/03/2022 11.59 PM    |
+| 7  |   Kadir Gökhan Sezer     |   Creating "Communication plan" page and adding it to the Navigator |     14/03/2022 11.59 PM    |
 
 Research on annotation standarts for the project.
 
