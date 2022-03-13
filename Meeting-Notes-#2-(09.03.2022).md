@@ -40,5 +40,5 @@
 | 6  |   Ahmet Yazıcı     |   Research on annotation standards for the project |     14/03/2022 11.59 PM    |
 | 7  |   Kadir Gökhan Sezer     |   Creating "Communication plan" page and adding it to the Navigator |     14/03/2022 11.59 PM    |
 
-Research on annotation standarts for the project.
+
 
