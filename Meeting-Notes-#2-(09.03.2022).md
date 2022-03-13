@@ -10,12 +10,12 @@
   * Elif Nur AKALIN
   * Efekan KAVALCI
   * Harun SAMİ
-  * Kadir Gökhan SEZER
   * Kamil KORKUT
   * Mustafa ATAY
   * Ömer ÖZDEMİR
   * Ahmet YAZICI
   * Osman Fehmi Albayrak
+  * *Kadir Gökhan SEZER couldn't attend due to family emergency.*
 
   ## **Agenda:**
   1. Reviewing the project description
@@ -23,7 +23,7 @@
  
  ## **Discussions:**
   * The communication plan is going to be published on our Wiki page.
-  * The past open issues are reviewed. Since they were completed, they are closed. (See issues: [#17](https://github.com/bounswe/bounswe2022group1/issues/17), [#19](https://github.com/bounswe/bounswe2022group1/issues/19), [#20](https://github.com/bounswe/bounswe2022group1/issues/20), and [#29](https://github.com/bounswe/bounswe2022group1/issues/29).
+  * The past open issues are reviewed. Since they were completed, we closed them. (See issues: [#17](https://github.com/bounswe/bounswe2022group1/issues/17), [#19](https://github.com/bounswe/bounswe2022group1/issues/19), [#20](https://github.com/bounswe/bounswe2022group1/issues/20), and [#29](https://github.com/bounswe/bounswe2022group1/issues/29))
   * We introduced new members to the project and the Github repository.
   * We will collect questions to ask the customer for our customer meeting.
   * Possible users of the product, such as a teacher and a student, can be also interviewed for the requirements elicitation.
