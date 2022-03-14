@@ -1,4 +1,5 @@
-# Git 
+# A brief information about Git
+## Git 
   **Git** is a _version control system (VCS)_ that facilitates software development. Version control systems allow users to track the changes in the collection of files. In software development, in practice, they are used to keep track of the changes in the source codes.
 
 ## Why are Version Control Systems useful?
