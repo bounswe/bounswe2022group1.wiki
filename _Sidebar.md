@@ -20,6 +20,7 @@
 * [Project Briefing](https://github.com/bounswe/bounswe2022group1/wiki/Online-Learning-Platform)
 * [Fundamental Features](https://github.com/bounswe/bounswe2022group1/wiki/Fundamental-Features-of-the-Project)
  ### Requirements
+* [Glossary](https://github.com/bounswe/bounswe2022group1/wiki/Glossary-of-the-Online-Learning-Platform-Project)
 * [Student Requirements](hyperlink_will_be_added)
 * [Teacher Requirements](hyperlink_will_be_added)
  ### Research Topics
