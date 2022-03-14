@@ -23,3 +23,18 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 | Opened [Favorite GitHub Repositories](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories) wiki and did research regarding my favorite ones.   | 1.5h | Research |
 | Studied Git version control system by [this MIT course](https://missing.csail.mit.edu/2020/version-control/)    | 2h | Research |
 | Created and configured my personal wiki page   | 0.5h | Documentation |
+
+</details>
+
+<details>
+  <summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Weekly meeting, discussion about the _Online Learning Project_, discussion about the requirements of the project    | 2h | Meeting |
+| Prepared a draft Glossary for the [Online Learning Project](https://github.com/bounswe/bounswe2022group1/wiki/Glossary-of-the-Online-Learning-Platform-Project), searched and learned the terms that I did not know.   | 2h | Documentation |
+| Wrote [A brief information about Git](https://github.com/bounswe/bounswe2022group1/wiki/A-brief-information-about-Git) wiki page from scratch.   | 2.5h | Research, Documentation |
+| I tried to understand the project and prepared questions about it.    | 1.5h | Documentation, Research |
+| Studied the basic concepts about requirements from the course slides. | 1h | Research| 
+
