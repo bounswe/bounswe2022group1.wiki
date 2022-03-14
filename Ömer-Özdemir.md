@@ -101,7 +101,8 @@ Therefore, I prepared 7 questions to be asked to the customer of our project.
 
 <li>Created <a href="https://github.com/bounswe/bounswe2022group1/wiki/Fundamental-Features-of-the-Project"> Fundamental Feautures </a> page. <b>&nbsp;&nbsp;&nbsp;(Duration: 3 hour, Type:Documentation)<\b> </li>
 <pre>
-We met with Mustafa Atay at the school and read the project line by line. Then, we wrote what is needed for the project.
+We met with Mustafa Atay at the school and read the project line by line. 
+Then, we wrote what is needed for the project.
 <\pre>
 
 <li> Decided a meeting date with Mustafa Atay. <b>&nbsp;&nbsp;&nbsp;(Duration: 15 minute, Type:Documentation)<\b>  <\li>
