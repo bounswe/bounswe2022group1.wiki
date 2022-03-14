@@ -92,25 +92,28 @@ We went over the project, closed some open issues, decided on what issues should
 <\pre>
 
 
+<li>I have prepared 7 questions for the customer and added it into our <a href=https://github.com/bounswe/bounswe2022group1/issues/35>document page</a>. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type: Documentation)<\b> </li>
+<pre>
+There was <a href="https://github.com/bounswe/bounswe2022group1/issues/32">an issue </a> for me given by Ece Sarkın. 
+Therefore, I prepared 7 questions to be asked to the customer of our project.
+<\pre>
 
-<li>I researched some of the concepts mentioned in the description of the project. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Research)<\b> </li>
+
+<li>Created <a href="https://github.com/bounswe/bounswe2022group1/wiki/Fundamental-Features-of-the-Project"> Fundamental Feautures </a> page. <b>&nbsp;&nbsp;&nbsp;(Duration: 3 hour, Type:Documentation)<\b> </li>
+<pre>
+We met with Mustafa Atay at the school and read the project line by line. Then, we wrote what is needed for the project.
+<\pre>
+
+<li> Decided a meeting date with Mustafa Atay. <b>&nbsp;&nbsp;&nbsp;(Duration: 15 minute, Type:Documentation)<\b>  <\li>
+<pre>
+I talked to Mustafa Atay on the phone and decided to meeting time, what we will do etc.
+<\pre>
+
+
+<li>I researched what semantic search is. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Research)<\b> </li>
 <pre>
 I have opened<a href="https://github.com/bounswe/bounswe2022group1/issues/34"> an issue</a> about it.
 This page will be updated when research is done!
-<\pre>
-
-
-<li>We met with our customer on zoom. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Communication)<\b> </li>
-<pre>
-I have opened <a href=https://github.com/bounswe/bounswe2022group1/issues/35>an issue</a> about meeting with our customer.
-Will be updated when we meet with our customer.
-<\pre>
-
-
-<li>I have specified some of the specifications of our project. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Communication)<\b> </li>
-<pre>
-I have opened <a href=https://github.com/bounswe/bounswe2022group1/issues/36>an issue</a> about it.
-Will be updated when I specify the requirements.
 <\pre>
 
 
@@ -120,6 +123,15 @@ Will be updated when I specify the requirements.
 <details>
 <summary>Week 3</summary>
 This meeting has not done yet.
+
+
+<li>We met with our customer on zoom. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Communication)<\b> </li>
+<pre>
+I have opened <a href=https://github.com/bounswe/bounswe2022group1/issues/35>an issue</a> about meeting with our customer.
+Will be updated when we meet with our customer.
+<\pre>
+
+
 </details>
 
 
