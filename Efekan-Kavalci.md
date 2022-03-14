@@ -7,7 +7,6 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 * efekankavalci@gmail.com
 
 # Weekly Work
-
 <details>
 <summary>Week 1</summary>
 <br>
@@ -18,5 +17,15 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 | Label research | 30min | Research |
 | Research about git & github | 45min | Research |
 | Personal page creation | 15min | Infrastructure |
+</details>
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Online meeting with the group | 2h | Meeting |
+| Project review & writing requirement elicitation questions | 1h | Research |
+| Research about the terms in the project | 45min | Research |
 
 
