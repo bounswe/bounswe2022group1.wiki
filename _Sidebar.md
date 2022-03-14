@@ -36,7 +36,7 @@
 
 
 ### ![](https://i.ibb.co/wYg5QVh/icons8-research-16.png) Research
-* [About Git](https://github.com/bounswe/bounswe2022group1/wiki/Git-Research)
+* [A brief information about Git](https://github.com/bounswe/bounswe2022group1/wiki/A-brief-information-about-Git)
 * [Favorite Github Repositories](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories)
 
 
