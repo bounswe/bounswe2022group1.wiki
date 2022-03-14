@@ -92,7 +92,7 @@ We went over the project, closed some open issues, decided on what issues should
 <\pre>
 
 
-<li>I have prepared 7 questions for the customer and added it into our <a href=https://github.com/bounswe/bounswe2022group1/issues/35>document page</a>. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type: Documentation)<\b> </li>
+<li>I have prepared 7 questions for the customer and added it into our <a href=https://docs.google.com/document/d/1UsrRIajmg04a8xFbAvqZjcEeNq2-YA7hB8PDrr_qWqE/edit>document page</a>. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type: Documentation)<\b> </li>
 <pre>
 There was <a href="https://github.com/bounswe/bounswe2022group1/issues/32">an issue </a> for me given by Ece Sarkın. 
 Therefore, I prepared 7 questions to be asked to the customer of our project.
