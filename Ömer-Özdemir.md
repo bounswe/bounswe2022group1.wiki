@@ -93,7 +93,8 @@ We went over the project, closed some open issues, decided on what issues should
 
 <li>I added Project Documentation category into the navigator. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type: Documentation)<\b> </li>
 <pre>
-I opened an <a href=https://github.com/bounswe/bounswe2022group1/issues/47>issue</a> for it. Final version of what I have done can be seen in that issue.
+I determined what research topics should be and what pages should be created etc.
+Also, I opened an <a href=https://github.com/bounswe/bounswe2022group1/issues/47>issue</a> for it. Final version of what I have done can be seen in that issue.
 <\pre>
 
 
