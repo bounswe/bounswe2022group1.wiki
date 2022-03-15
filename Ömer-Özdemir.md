@@ -91,6 +91,11 @@ The zoom took roughly 2 hours.
 We went over the project, closed some open issues, decided on what issues should be opened.
 <\pre>
 
+<li>I added Project Documentation category into the navigator. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type: Documentation)<\b> </li>
+<pre>
+I opened an <a href=https://github.com/bounswe/bounswe2022group1/issues/47>issue</a> for it. Final version of what I have done can be seen in that issue.
+<\pre>
+
 
 <li>I have prepared 7 questions for the customer and added it into our <a href=https://docs.google.com/document/d/1UsrRIajmg04a8xFbAvqZjcEeNq2-YA7hB8PDrr_qWqE/edit>document page</a>. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type: Documentation)<\b> </li>
 <pre>
