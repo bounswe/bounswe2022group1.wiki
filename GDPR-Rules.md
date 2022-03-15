@@ -4,7 +4,7 @@ The General Data Protection Regulation (GDPR), is a European Union law which "re
 <img src="https://user-images.githubusercontent.com/56485487/158475773-aca4c40a-0cc3-403f-bc83-de026c33f3db.png" alt="image" width="200"/>
 
 ## 7 Principles of GDPR
-Though it is very extensive, the 7 data protection principles lies in the heart of the GDPR and gives a summary of the most important points that the regulation cover. These principles are indicated in the [Article 5](https://gdprinfo.eu/en-article-5) of the regulation:
+Though it is very extensive, the 7 data protection principles lie in the heart of the GDPR and give a summary of the most important points that the regulation cover. These principles are indicated in the [Article 5](https://gdprinfo.eu/en-article-5) of the regulation:
 * _**Lawfulness, fairness and transparency:**_ Processing must be lawful, fair, and transparent to the data subject.
 * _**Purpose limitation:**_  You must process data for the legitimate purposes specified explicitly to the data subject when you collected it.
 * _**Data minimization:**_ You should collect and process only as much data as absolutely necessary for the purposes specified.
