@@ -40,6 +40,6 @@
 | 6  |   Ahmet Yazıcı     |   Research on annotation standards for the project |     14/03/2022 11.59 PM    |
 | 7  |   Kadir Gökhan Sezer     |   Creating "Communication plan" page and adding it to the Navigator |     14/03/2022 11.59 PM    |
 | 8  |   Harun Erkurt   |   Editing and Updating Git page and make it more structured   |   15/03/2022 10.00   |
-
+| 9  |   Everyone   |    Adding questions to doc for customer meeting  |    15/03/2022 10.00   |
 
 
