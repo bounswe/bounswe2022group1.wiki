@@ -23,7 +23,7 @@
 * [Fundamental Features](https://github.com/bounswe/bounswe2022group1/wiki/Fundamental-Features-of-the-Project)
  ### Research Topics
 * [Semantic Search](https://github.com/bounswe/bounswe2022group1/wiki/Semantic-Search)
-* [GDPR Rules](https://github.com/bounswe/bounswe2022group1/wiki/GDPR-Rules])
+* [GDPR Rules](https://github.com/bounswe/bounswe2022group1/wiki/GDPR-Rules)
 * [KVKK Rules](https://github.com/bounswe/bounswe2022group1/wiki/KVKK-Rules)
 * [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Web-Annotation-Data-Model)
 * [W3C Standarts](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Standarts)
