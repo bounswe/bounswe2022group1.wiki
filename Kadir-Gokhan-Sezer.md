@@ -12,10 +12,12 @@ When it comes to talk about the interests, if you call me in the time between Se
 * [Linkedin](https://www.linkedin.com/in/kadir-gökhan-sezer-363a09b5/)
 
 # Weekly Assesments
+<ul>
+
 
 <details>
 <summary>Week 1</summary>
-<br>
+<ul>
 
 | Task | Duration | Type |
 | --- | --- | --- |
@@ -27,10 +29,13 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Started this [list](https://www.youtube.com/watch?v=rWG70T7fePg&list=PLPrHLaayVkhnNstGIzQcxxnj6VYvsHBHy) of videos to watch  | 1.5h | Watching|
 | Checking the situation I am on before the class. Added assesment of this week and detailed the "About me" part  | 1h | Check-Fix |
 | Checked the repository and whatsapp group regularly | 1.5h | Tracing |
-<br>
+
+
+</ul>
+</details>
 <details>
 <summary>Week 2</summary>
-<br>
+<ul>
 
 | Task | Duration | Type |
 | --- | --- | --- |
@@ -42,3 +47,13 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Checked the repository and whatsapp group regularly | 1.5h | Tracing |
 | Because our meeting notes are uploaded late and I was not able to attend the meeting, I just read the notes | 3h | Researching |
 |  |  | |
+
+</ul>
+</details>
+<details>
+<summary>Week 3</summary>
+<ul>
+
+</ul>
+</details>
+
