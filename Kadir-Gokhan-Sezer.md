@@ -54,9 +54,11 @@ When it comes to talk about the interests, if you call me in the time between Se
 <details>
 <summary>Week 3</summary>
 <ul>
+
 | Task | Duration | Type |
 | --- | --- | --- |
 | Regular class + PS hours | 4h | Watching |
 </ul>
 </details>
+
 
