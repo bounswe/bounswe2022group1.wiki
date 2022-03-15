@@ -1,4 +1,4 @@
-### Feautes
+### Features
 1. User:
     1. is a learner(2) or a lecturer(3).
     2. have a profile(5).
@@ -46,6 +46,6 @@
 
 
 
-Note: for example, (1) refers to User, (2) refers to Lerner, (3) refers to Lecturer,...
+Note: for example, (1) refers to User, (2) refers to Learner, (3) refers to Lecturer,...
 
 
