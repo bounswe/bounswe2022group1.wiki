@@ -29,6 +29,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Started this [list](https://www.youtube.com/watch?v=rWG70T7fePg&list=PLPrHLaayVkhnNstGIzQcxxnj6VYvsHBHy) of videos to watch  | 1.5h | Watching|
 | Checking the situation I am on before the class. Added assesment of this week and detailed the "About me" part  | 1h | Check-Fix |
 | Checked the repository and whatsapp group regularly | 1.5h | Tracing |
+| Regular class + PS hours | 4h | Watching |
 
 
 </ul>
@@ -46,14 +47,16 @@ When it comes to talk about the interests, if you call me in the time between Se
 | (Again) Checked the old git pages about how they did the project | 2.5h | Researching |
 | Checked the repository and whatsapp group regularly | 1.5h | Tracing |
 | Because our meeting notes are uploaded late and I was not able to attend the meeting, I just read the notes | 3h | Researching |
-|  |  | |
+| Regular class + PS hours | 4h | Watching |
 
 </ul>
 </details>
 <details>
 <summary>Week 3</summary>
 <ul>
-
+| Task | Duration | Type |
+| --- | --- | --- |
+| Regular class + PS hours | 4h | Watching |
 </ul>
 </details>
 
