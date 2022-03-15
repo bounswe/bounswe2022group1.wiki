@@ -22,7 +22,10 @@
 * [Glossary](https://github.com/bounswe/bounswe2022group1/wiki/Glossary-of-the-Online-Learning-Platform-Project)
 * [Fundamental Features](https://github.com/bounswe/bounswe2022group1/wiki/Fundamental-Features-of-the-Project)
  ### Research Topics
-* [Research](https://github.com/bounswe/bounswe2022group1/wiki/Research)
+* [Semantic Search](https://github.com/bounswe/bounswe2022group1/wiki/Semantic-Search)
+* [KVKK Rules](https://github.com/bounswe/bounswe2022group1/wiki/KVKK-Rules)
+* [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Web-Annotation-Data-Model)
+* [W3C Standarts](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Standarts)
  ### Customer Meeting Notes
 * [Meeting #1](hyperlink_will_be_added)
 
