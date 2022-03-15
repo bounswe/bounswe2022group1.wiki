@@ -126,7 +126,6 @@ I talked to Mustafa Atay on the phone and decided to meeting time, what we will 
 
 <li>I researched what semantic search is. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Research)<\b> </li>
 <pre>
-I have opened<a href="https://github.com/bounswe/bounswe2022group1/issues/34"> an issue</a> about it.
 This page will be updated when research is done!
 <\pre>
 
