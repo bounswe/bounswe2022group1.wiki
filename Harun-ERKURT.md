@@ -41,6 +41,13 @@ Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I 
 <details>
   <summary>Week 2</summary>
 
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Weekly meeting, discussion about the Online Learning Project, discussion about the requirements of the project|2h|Meeting|
+  |Editing [Git Wiki Page](https://github.com/bounswe/bounswe2022group1/wiki/A-brief-information-about-Git) and make it more structured.|3h|Research, Documentation|
+  |I tried to understand the project and prepared questions about it.|2h|Documentation, Research|
+  |Studied the basic concepts about requirements from the course slides.|1h|Research|
+
 </details>
 <details>
   <summary>Week 3</summary>
