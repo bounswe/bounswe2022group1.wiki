@@ -27,6 +27,7 @@
 * [KVKK Rules](https://github.com/bounswe/bounswe2022group1/wiki/KVKK-Rules)
 * [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Web-Annotation-Data-Model)
 * [W3C Standarts](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Standarts)
+* [W3C GeoInfo](https://github.com/bounswe/bounswe2022group1/wiki/W3C-GeoInfo)
  ### Customer Meeting Notes
 * [Meeting #1](hyperlink_will_be_added)
 
