@@ -11,7 +11,7 @@ I'm into sailing and running. In my free time, I play video games, explore some 
 ## Contact
 
 * [LinkedIn](https://www.linkedin.com/in/elifakalin/)
-* [GitHub - elxif](https://github.com/elxif)
+* [GitHub: elxif](https://github.com/elxif)
 * [email](mailto:elifnurakalin@gmail.com)
 
 # CMPE 352 Weekly Work
