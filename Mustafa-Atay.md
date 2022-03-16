@@ -14,9 +14,9 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 * Design
 
 # Contact Information
-* mail: [mustafa.atay@boun.edu.tr](mailto:mustafa.atay@boun.edu.tr)
+* Mail: [mustafa.atay@boun.edu.tr](mailto:mustafa.atay@boun.edu.tr)
 * [LinkedIn](https://www.linkedin.com/in/mustafa-atay-70b077173/)
-* [GitHub](https://github.com/mstfatay)
+* GitHub: [mstfatay](https://github.com/mstfatay)
 
 # Weekly Work
 
