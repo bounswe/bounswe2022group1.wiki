@@ -21,7 +21,7 @@ View from a Guest:
 
 -------------------------------------
 -------------------------------------
-Header:
+# Header:
 {
     -All Notifications
 
@@ -42,12 +42,12 @@ Sidebar:
 Help/FAQ/Copyrights
 
 
-Footer:
+# Footer:
 -------------------------------------
 -------------------------------------
 
 
-Responsibilities:
+# Responsibilities:
 [
  Semantic Search
     - ömer,ege
