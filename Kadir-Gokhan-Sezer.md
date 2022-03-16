@@ -7,7 +7,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 
 ### Contact me
 
-* [Github](https://github.com/kadirgokhann/)
+* [Github/kadirgokhann](https://github.com/kadirgokhann/)
 * kadirgokhann@gmail.com
 * [Linkedin](https://www.linkedin.com/in/kadir-gökhan-sezer-363a09b5/)
 
