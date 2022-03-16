@@ -1,3 +1,5 @@
+<img src="https://user-images.githubusercontent.com/49256548/158679835-3982dfba-f614-424e-9913-3d784997c226.jpeg" alt="Profile Picture" width="200"/> 
+
 Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I work in a company that develops iot applications.
 
 ## Programming Languages
