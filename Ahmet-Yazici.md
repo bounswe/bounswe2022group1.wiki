@@ -8,6 +8,7 @@ I mostly spend my time outside with friend, i also love playing computer games a
 * Here is my [LinkedIn](https://www.linkedin.com/in/ahmet-yazıcı-49ba9718a/)
 * Here is my [Instagram](https://www.instagram.com/acywashere/)
 * Here is my [E-mail](acyazici@outlook.com)
+* Here is my [Github](https://github.com/acyishere)
 
 # CMPE 352 Weekly Work
 
@@ -34,5 +35,6 @@ I mostly spend my time outside with friend, i also love playing computer games a
 | Task | Duration | Type |
 | --- | --- | --- |
 | Attended our second meeting. Reviewed our past issues and the new project. | 2h | Meeting |
+| Attended class and ps | 4h | Lecture |
 | Researched some keywords for project. | 1h | Research |
 | Reading project 1 and thinking over it. | 20m | Research |
