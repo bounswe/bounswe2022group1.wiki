@@ -4,7 +4,7 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 
 E-mail: kamil.korkut@boun.edu.tr
 
-[GitHub/kamilkorkut](https://github.com/kamilkorkut)
+[GitHub](https://github.com/kamilkorkut)
 
 ## Weekly works
 
