@@ -9,7 +9,6 @@ I'm a senior computer engineering student at Bogazici University. This semester 
 |--------|---------|
 |GitHub user name|ecesrkn|
 
-### Interests
 
 ## CmpE 352 Weekly effort
 <details>
@@ -33,5 +32,15 @@ I'm a senior computer engineering student at Bogazici University. This semester 
   |Typing, editing, and uploading of the meeting notes|50m|Documentation|
   |Creating a document for the customer meeting|45m|Documentation|
   |Writing questions for the customer meeting|40m|Documentation|
+
+</details>
+
+<details>
+  <summary>Week 3</summary>
+
+   |Task|Duration|Type|
+  |----|---------|----------|
+  |Attend the meeting|1h40m|Meeting|
+  |Typing, editing, and uploading of the meeting notes|40m|Documentation|
 
 </details>
