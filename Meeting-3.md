@@ -38,7 +38,7 @@ Help/FAQ/Copyrights
 Footer:
 *   pass
 # Responsibilities:
-[
+[  
  Semantic Search  
     - ömer,ege  
  GDPR Rules  
