@@ -35,7 +35,7 @@
 * [Mockup for Mobile](https://github.com/bounswe/bounswe2022group1/wiki/Mockup-for-Mobile)
 * [Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)
-* [Test cases](https://github.com/bounswe/bounswe2022group1/wiki/Test-cases)
+* [Test Cases](https://github.com/bounswe/bounswe2022group1/wiki/Test-cases)
 * [Activity Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Activity-Diagram)
 * [User Manual](https://github.com/bounswe/bounswe2022group1/wiki/User-Manual)
  ### Customer Meeting Notes
