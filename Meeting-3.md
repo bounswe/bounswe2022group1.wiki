@@ -37,18 +37,16 @@ Help/FAQ/Copyrights
 
 Footer:
 *   pass
-# Responsibilities:
-[  
- **Semantic Search**  
-    - ömer,ege  
-** GDPR Rules  **
-    - mustafa,efekan  
-** KVKK Rules  **
-    - Kadir, harunerkurt   
-** w3c web annotation Data model**  
-    - ahmet,ece  
-** w3c standarts**  
-    -  kamil,mustafa  
-** w3c genoinfo ** 
-    -  osman, elif  
-]
+# Responsibilities:    
+ Semantic Search
+*     ömer,ege  
+GDPR Rules  
+*      mustafa,efekan  
+KVKK Rules       
+*    Kadir, harunerkurt   
+w3c web annotation Data model      
+*      ahmet,ece  
+w3c standarts  
+*    kamil,mustafa  
+w3c genoinfo    
+*     osman, elif  
