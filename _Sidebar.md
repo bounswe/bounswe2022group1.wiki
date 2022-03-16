@@ -21,6 +21,8 @@
  ### Requirements
 * [Glossary](https://github.com/bounswe/bounswe2022group1/wiki/Glossary-of-the-Online-Learning-Platform-Project)
 * [Fundamental Features](https://github.com/bounswe/bounswe2022group1/wiki/Fundamental-Features-of-the-Project)
+* [Scenarios](https://github.com/bounswe/bounswe2022group1/wiki/Scenarios)
+* [Use Cases](https://github.com/bounswe/bounswe2022group1/wiki/Use-Cases)
  ### Research Topics
 * [Semantic Search](https://github.com/bounswe/bounswe2022group1/wiki/Semantic-Search)
 * [GDPR Rules](https://github.com/bounswe/bounswe2022group1/wiki/GDPR-Rules)
@@ -28,6 +30,14 @@
 * [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Web-Annotation-Data-Model)
 * [W3C Standarts](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Standarts)
 * [W3C GeoInfo](https://github.com/bounswe/bounswe2022group1/wiki/W3C-GeoInfo)
+ ### Mockups
+* [Mockup for Web](https://github.com/bounswe/bounswe2022group1/wiki/Mockup-for-Web)
+* [Mockup for Mobile](https://github.com/bounswe/bounswe2022group1/wiki/Mockup-for-Mobile)
+* [Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
+* [Sequence Diagrams](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)
+* [Test cases](https://github.com/bounswe/bounswe2022group1/wiki/Test-cases)
+* [Activity Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Activity-Diagram)
+* [User Manual](https://github.com/bounswe/bounswe2022group1/wiki/User-Manual)
  ### Customer Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2022group1/wiki/Consumer-Meeting-Notes)
 
