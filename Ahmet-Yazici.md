@@ -42,7 +42,7 @@ I mostly spend my time outside with friend, i also love playing computer games a
 </details>
 
 <details>
-<summary>Week 2</summary>
+<summary>Week 3</summary>
 <br>
 
 | Task | Duration | Type |
