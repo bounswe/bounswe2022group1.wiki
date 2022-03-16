@@ -141,6 +141,15 @@ I have opened <a href=https://github.com/bounswe/bounswe2022group1/issues/35>an 
 Will be updated when we meet with our customer.
 <\pre>
 
+<li>Improving the navigator of the project document. <b>&nbsp;&nbsp;&nbsp;(Duration: 15 minute, Type:Documentation)<\b> </li>
+<pre>
+Previous version of the navigator is the following
+<img src="https://user-images.githubusercontent.com/62199007/158643658-f0844113-83a2-45e9-a7b5-bacc51f74dc3.png">
+&nbsp;
+Current version of the navigator after the improvement is the following
+<img src="https://user-images.githubusercontent.com/62199007/158644228-3ac7fba2-5fc3-46b0-9f80-5a61f21c09cc.png">
+
+</pre>
 
 </details>
 
