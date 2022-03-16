@@ -21,8 +21,9 @@ Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I 
 ## Contact Info
 
 * Email: [harun.erkurt@boun.edu.tr](mailto:harun.erkurt@boun.edu.tr)
+* GitHub: [harunerkurt](https://github.com/harunerkurt)
 * [LinkedIn](https://tr.linkedin.com/in/erkurtharun)
-* [GitHub](https://github.com/harunerkurt)
+
 
 ## CmpE 352 Weekly effort
 <details>
