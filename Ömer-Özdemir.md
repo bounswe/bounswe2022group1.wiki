@@ -134,13 +134,6 @@ This page will be updated when research is done!
 <\pre>
 
 
-
-<li>We met with our customer on zoom. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Communication)<\b> </li>
-<pre>
-I have opened <a href=https://github.com/bounswe/bounswe2022group1/issues/35>an issue</a> about meeting with our customer.
-Will be updated when we meet with our customer.
-<\pre>
-
 <li>Improving the navigator of the project document. <b>&nbsp;&nbsp;&nbsp;(Duration: 15 minute, Type:Documentation)<\b> </li>
 <pre>
 Previous version of the navigator is the following
