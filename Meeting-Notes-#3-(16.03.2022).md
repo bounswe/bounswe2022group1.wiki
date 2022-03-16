@@ -36,7 +36,7 @@
 | 1  |   Ece Sarkın     |   Uploading meeting notes of this meeting  |     17/03/2022 11.59 PM    |
 | 2.1  |   Harun Erkurt, Kadir Gökhan Sezer      |   Doing research on **KVKK Rules** and documenting it on wiki  |     20/03/2022 11.59 PM    |
 | 2.2  |   Mustafa Atay, Efekan Kavalcı     |   Doing research on **GDPR Rules** and documenting it on wiki  |     20/03/2022 11.59 PM    |
-| 2.3  |   Ege Onur Tağa     |   Doing research on **Semantic Search** and documenting it on wiki  |     20/03/2022 11.59 PM    |
+| 2.3  |   Ege Onur Tağa, Ömer Özdemir     |   Doing research on **Semantic Search** and documenting it on wiki  |     20/03/2022 11.59 PM    |
 | 2.4  |   Mustafa Atay, Kamil Korkut     |   Doing research on **W3C Standards** and documenting it on wiki  |     20/03/2022 11.59 PM    |
 | 2.5  |   Ahmet Yazıcı, Ece Sarkın     |   Doing research on **W3C Web Annotation Data Model** and documenting it on wiki  |     20/03/2022 11.59 PM    |
 | 2.6  |   Elif Nur Akalın, Osman Fehmi Albayrak     |   Doing research on **W3C GeoInfo** and documenting it on wiki  |     20/03/2022 11.59 PM    |
