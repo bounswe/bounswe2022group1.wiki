@@ -39,6 +39,9 @@ I mostly spend my time outside with friend, i also love playing computer games a
 | Researched some keywords for project. | 1h | Research |
 | Reading project 1 and thinking over it. | 20m | Research |
 
+### Weekly Effort:
+* We did our second meeting and rewieved the project and did some task sharing for researchs.
+
 </details>
 
 <details>
@@ -51,5 +54,9 @@ I mostly spend my time outside with friend, i also love playing computer games a
 | Attended class and ps | 4h | Lecture |
 | Researched w3c annotation. | 1h | Research |
 | Reading and understanding the new paper given by professor. | 20m | Research |
+
+### Weekly Effort:
+* We have discussed the new paper sent my professor and gave research tasks over some keywords on project 1.
+
 
 </details>
