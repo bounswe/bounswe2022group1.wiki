@@ -58,7 +58,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Task | Duration | Type |
 | --- | --- | --- |
 | Regular class + PS hours | 4h | Watching |
-| Arranged the costumer meeting notes and added to the link [link](https://github.com/bounswe/bounswe2022group1/wiki/Consumer-Meeting-Notes) | 4h | Watching |
+| Arranged the costumer meeting notes and added to the link [link](https://github.com/bounswe/bounswe2022group1/wiki/Consumer-Meeting-Notes) | 2.5h | Watching |
 </ul>
 </details>
 
