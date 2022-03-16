@@ -87,10 +87,4 @@ Help/FAQ/Copyrights
 
 Footer:
 *   pass
-# Responsibilities:    
-Semantic Search: Ömer, Ege  
-GDPR Rules     : Mustafa, Efekan  
-KVKK Rules     : Kadir, HarunErkurt  
-W3C Web A.D.M  : Ahmet, Ece     
-W3C Standarts  : Kamil, Mustafa  
-W3C Genoinfo   : Osman, Elif    
+
