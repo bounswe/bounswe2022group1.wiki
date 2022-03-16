@@ -39,16 +39,16 @@ Footer:
 *   pass
 # Responsibilities:
 [  
- Semantic Search  
+ **Semantic Search**  
     - ömer,ege  
- GDPR Rules  
+** GDPR Rules  **
     - mustafa,efekan  
- KVKK Rules  
+** KVKK Rules  **
     - Kadir, harunerkurt   
- w3c web annotation Data model  
+** w3c web annotation Data model**  
     - ahmet,ece  
- w3c standarts  
+** w3c standarts**  
     -  kamil,mustafa  
- w3c genoinfo  
+** w3c genoinfo ** 
     -  osman, elif  
 ]
