@@ -19,8 +19,6 @@ View from a Guest:
 - able to look course contents(little) 
 (sign-up page -> A Page contains just Email(page)-> Another page contains (name,surname,birthdate,country,password)
 
--------------------------------------
--------------------------------------
 # Header:
 {
     -All Notifications
@@ -43,10 +41,7 @@ Help/FAQ/Copyrights
 
 
 # Footer:
--------------------------------------
--------------------------------------
-
-
+  - pass
 # Responsibilities:
 [
  Semantic Search
