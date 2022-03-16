@@ -3,7 +3,7 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 # Contact
 
 * [LinkedIn](https://www.linkedin.com/in/efekan-kavalci-702798169)
-* [GitHub](https://github.com/efekankavalci)
+* Github: [efekankavalci](https://github.com/efekankavalci)
 * efekankavalci@gmail.com
 
 # Weekly Work
