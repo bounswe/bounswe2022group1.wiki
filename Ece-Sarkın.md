@@ -1,4 +1,6 @@
 ### About me
+<img src="https://i.ibb.co/xhVJYyL/Hamburg-21-1-of-1-copy.jpg" alt="A picture of me" width="200"/>
+
 I'm a senior computer engineering student at Bogazici University. This semester I will log my weekly efforts on this wiki page. 
 
 ### Contact information
