@@ -38,3 +38,18 @@ I mostly spend my time outside with friend, i also love playing computer games a
 | Attended class and ps | 4h | Lecture |
 | Researched some keywords for project. | 1h | Research |
 | Reading project 1 and thinking over it. | 20m | Research |
+
+</details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended our second meeting. Reviewed our past issues and customer questions. | 2h | Meeting |
+| Attended class and ps | 4h | Lecture |
+| Researched w3c annotation. | 1h | Research |
+| Reading and understanding the new paper given by professor. | 20m | Research |
+
+</details>
