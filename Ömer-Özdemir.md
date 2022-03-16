@@ -1,5 +1,6 @@
 ## General Info
 
+![HFZB0378](https://user-images.githubusercontent.com/62199007/158642441-249e90fe-d182-4f71-914e-b91d8611b388.JPG)
 
 Hello my name is Ömer Özdemir. I'm a junior student at Computer Engineering Department of Bogazici University.
 
