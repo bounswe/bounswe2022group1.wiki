@@ -6,6 +6,8 @@ I have internship experience in iOS app development, frontend and backend develo
 
 I'm into sailing and running. In my free time, I play video games, explore some new music and try to improve my electric guitar skills.
 
+[issues opened by me](https://github.com/bounswe/bounswe2022group1/issues?q=is%3Aissue+sort%3Aupdated-desc+author%3Aelxif)
+
 ## Contact
 
 * [LinkedIn](https://www.linkedin.com/in/elifakalin/)
