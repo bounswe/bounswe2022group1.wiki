@@ -23,7 +23,7 @@
   4. Creating an outline of the user scenarios
  
  ## **Discussions:**
-  * The notes of the customer meeting held today (17.03.2022) will be published as a question-answer document first.
+  * The notes of the customer meeting held today (16.03.2022) will be published as a question-answer document first.
   * Requirements will be specified as a separate document with enumeration and will be published on our wiki page.
   * Since there are 6 research topics for this week, we are divided into 6 groups of 2 people each, and each group will do their research on the corresponding field. (See issue [#48](https://github.com/bounswe/bounswe2022group1/issues/48)) Each group of 2 people has already opened issues regarding this.
   * If we are to prepare 3 scenarios & mockups in total as a whole group, we decided to have one student, one teacher, and one guest scenario.
