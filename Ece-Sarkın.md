@@ -22,20 +22,11 @@ ece.sarkin@boun.edu.tr
 <details>
   <summary>Week 2</summary>
 
-</details>
-<details>
-  <summary>Week 3</summary>
-
-</details>
-<details>
-  <summary>Week 4</summary>
-
-</details>
-<details>
-  <summary>Week 5</summary>
-
-</details>
-<details>
-  <summary>Week 6</summary>
+   |Task|Duration|Type|
+  |----|---------|----------|
+  |Attend the meeting|2 hours|Meeting|
+  |Typing, editing, and uploading of the meeting notes|50m|Documentation|
+  |Creating a document for the customer meeting|45m|Documentation|
+  |Writing questions for the customer meeting|40m|Documentation|
 
 </details>
