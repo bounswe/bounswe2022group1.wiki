@@ -6,7 +6,7 @@ I'm a junior student at Computer Engineering Department of Bogazici University.
 
 You can use omer.ozdemir1@boun.edu.tr for contact.
 
-[Github Account](https://github.com/omerozdemir1)
+[Github Account: omerozdemir1 ](https://github.com/omerozdemir1)
 
 
 
