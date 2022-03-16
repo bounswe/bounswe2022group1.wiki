@@ -2,7 +2,10 @@
 I'm a senior computer engineering student at Bogazici University. This semester I will log my weekly efforts on this wiki page. 
 
 ### Contact information
-ece.sarkin@boun.edu.tr
+
+|E-mail|ecesarkin@gmail.com|
+|--------|---------|
+|GitHub user name|ecesrkn|
 
 ### Interests
 
