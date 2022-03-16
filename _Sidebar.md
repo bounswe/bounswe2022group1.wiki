@@ -29,7 +29,7 @@
 * [W3C Standarts](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Standarts)
 * [W3C GeoInfo](https://github.com/bounswe/bounswe2022group1/wiki/W3C-GeoInfo)
  ### Customer Meeting Notes
-* [Meeting #1](hyperlink_will_be_added)
+* [Meeting #1](https://github.com/bounswe/bounswe2022group1/wiki/Consumer-Meeting-Notes)
 
 ***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
