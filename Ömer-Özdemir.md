@@ -120,7 +120,7 @@ Then, we wrote what is needed for the project.
 I talked to Mustafa Atay on the phone and decided to meeting time, what we will do etc.
 <\pre>
 
-<li> Went over the slides <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type:Research)<\b>  <\li>
+<li> Went over the slides <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type:Research)<\b>  <\li>
 <pre>
 I studied the following two slides in order to get a perspective about how to our project.
 "Introduction and Overview of Software Engineering"
