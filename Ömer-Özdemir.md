@@ -135,6 +135,11 @@ I studied the following two slides in order to get a perspective about how to ou
 <details>
 <summary>Week 3</summary>
 
+<li>Did a customer meeting with Egemen İşgüder on 16.03.2022 between 17:00 and 19:00 . <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type:Meeting)<\b> </li>
+<pre>
+To get answers for our questions prepared according to <a href=https://github.com/bounswe/bounswe2022group1/issues/32>the issue</a>, we met with the customer and got answers for our questions.
+<\pre>
+
 
 <li>I researched what semantic search is. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Research)<\b> </li>
 <pre>
