@@ -137,8 +137,8 @@ I studied the following two slides in order to get a perspective about how to ou
 
 <li>Did a customer meeting with Egemen İşgüder on 16.03.2022 between 17:00 and 19:00 . <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type:Meeting)<\b> </li>
 <pre>
-To get answers for our questions prepared according to <a href=https://github.com/bounswe/bounswe2022group1/issues/32>the issue</a>.
-Then, we met with the customer and got answers for our questions.
+We had questions that were prepared according to <a href=https://github.com/bounswe/bounswe2022group1/issues/32>the issue</a>.
+Therefore, we met with the customer and got answers for our questions.
 <\pre>
 
 
