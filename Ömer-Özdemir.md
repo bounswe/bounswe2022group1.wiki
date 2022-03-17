@@ -113,7 +113,7 @@ Therefore, I prepared 8 questions to be asked to the customer of our project.
 <pre>
 We met with Mustafa Atay at the school and read the project line by line.
 Then, we wrote what is needed for the project.
-<a href="https://github.com/bounswe/bounswe2022group1/issues/42"> Click for the related issue. </a>
+<a href="https://github.com/bounswe/bounswe2022group1/issues/42">Click for the related issue. </a>
 <\pre>
 
 <li> Decided a meeting date with Mustafa Atay. <b>&nbsp;&nbsp;&nbsp;(Duration: 15 minute, Type:Documentation)<\b>  <\li>
