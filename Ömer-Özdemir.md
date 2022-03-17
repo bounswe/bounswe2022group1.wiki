@@ -124,8 +124,8 @@ I talked to Mustafa Atay on the phone and decided to meeting time, what we will 
 <li> Went over the slides <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type:Research)<\b>  <\li>
 <pre>
 I studied the following two slides in order to get a perspective about how to our project.
-"Introduction and Overview of Software Engineering"
-"Lifecycles and Introduction to Requirements"
+"Introduction and Overview of Software Engineering" <a href=https://github.com/bounswe/bounswe2022group1/issues/68>Click for the related issue </a>
+"Lifecycles and Introduction to Requirements"  <a href=https://github.com/bounswe/bounswe2022group1/issues/69>Click for the related issue </a>
 <\pre>
 
 
