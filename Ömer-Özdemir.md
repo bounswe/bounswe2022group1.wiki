@@ -122,7 +122,9 @@ I talked to Mustafa Atay on the phone and decided to meeting time, what we will 
 
 <li> Went over the slides <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type:Research)<\b>  <\li>
 <pre>
-I studied the slide "Introduction and Overview of Software Engineering" and "Lifecycles and Introduction to Requirements" in order to get a perspective about how to our project.
+I studied the following two slides in order to get a perspective about how to our project.
+"Introduction and Overview of Software Engineering"
+"Lifecycles and Introduction to Requirements"
 <\pre>
 
 
