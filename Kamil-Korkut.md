@@ -2,9 +2,9 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 
 ## Contact
 
-E-mail: kamil.korkut@boun.edu.tr
+* kamil.korkut@boun.edu.tr
 
-[GitHub/kamilkorkut](https://github.com/kamilkorkut)
+* [GitHub/kamilkorkut](https://github.com/kamilkorkut)
 
 ## Weekly works
 
@@ -28,4 +28,14 @@ E-mail: kamil.korkut@boun.edu.tr
 | --- | --- | --- |
 | Attending the second meeting of the group. | 2h | Meeting |
 | Understanding the project and preparing questions for requirements elicitation. | 1h30m | Study |
+</details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending the third meeting of the group. | 2h | Meeting |
+|  |  |  |
 </details>
