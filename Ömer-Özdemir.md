@@ -142,9 +142,10 @@ Therefore, we met with the customer and got answers for our questions.
 <\pre>
 
 
-<li>I researched what semantic search is. <b>&nbsp;&nbsp;&nbsp;(Duration: Not done yet, Type:Research)<\b> </li>
+<li>I researched what semantic search is. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour , Type:Research)<\b> </li>
 <pre>
-This page will be updated when research is done!
+By the help some various websites like wikipedia and w3.org, I modified our semantic search page.
+<a href="https://github.com/bounswe/bounswe2022group1/issues/62">Click for after and before of the page and related issue</a>
 <\pre>
 
 
