@@ -1,5 +1,6 @@
 ## W3C GeoInfo - Geolocation API
 The Geolocation API defines a high-level interface to location information associated only with the device hosting the implementation. 
+
 _**Common sources of location information**_
 * Global Positioning System (GPS) 
 * Location inferred from network signals such as IP address
