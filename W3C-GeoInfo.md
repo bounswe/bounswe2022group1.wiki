@@ -1,1 +1,13 @@
-Will be updated
+## W3C GeoInfo - Geolocation API
+The Geolocation API defines a high-level interface to location information associated only with the device hosting the implementation. Common sources of location information include Global Positioning System (GPS) and location inferred from network signals such as IP address, RFID, WiFi and Bluetooth MAC addresses, and GSM/CDMA cell IDs, as well as user input. The API itself is agnostic of the underlying location information sources, and no guarantee is given that the API returns the device's actual location.
+
+* _**If an end user grants permission, the Geolocation API:**_
+* Provides location data as latitude, longitude, altitude, speed, and heading, as well as the accuracy of the acquired location data, and the approximate time for when the position was acquired via the GeolocationPosition interface.
+* Supports "one-shot" position updates via the getCurrentPosition() method and the ability to receive updates for when the position of the hosting device significantly changes via the watchPosition() method.
+* Using the PositionOptions's maximumAge, allows an application to request a cached position whose age is no greater than a specified value (only the last position is cached).
+* Provides a way for the application to receive updates about errors, as a GeolocationPositionError, that have occurred while acquiring a position.
+And through enableHighAccuracy, supports requesting "high accuracy" position data, though the request can be ignored by the user agent.
+
+## Sources
+* https://www.w3.org/TR/geolocation
+* https://www.w3.org/wiki/GeoInfo
