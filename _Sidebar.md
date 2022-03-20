@@ -39,7 +39,7 @@
 * [Activity Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Activity-Diagram)
 * [User Manual](https://github.com/bounswe/bounswe2022group1/wiki/User-Manual)
  ### Customer Meeting Notes
-* [Meeting #1](https://github.com/bounswe/bounswe2022group1/wiki/Consumer-Meeting-Notes)
+* [Meeting #1](https://github.com/bounswe/bounswe2022group1/wiki/Customer-Meeting-%231-Notes)
 
 ***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
