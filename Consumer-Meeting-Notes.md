@@ -13,7 +13,8 @@ Q4) While recommending according to the learning experience, what are things tha
 Q5) What should be an activation system for the user for example, e-mail, identity number, facebook account etc. 
 > As many as you wish. There shall be unique id, e-mail, password, social media. You do not need identity number for the user, you can have it in the back-end. You can have social media too, but the students who wanted to implement this feature but couldnt did not get any - points.
 
-Q6) If a student forgets its password, to which things that password should be sent. For example, e-mail, identity number etc.                                                                                                            > E-mail is sufficient, do not make it more complicated.
+Q6) If a student forgets its password, to which things that password should be sent. For example, e-mail, identity number etc.                                                                                                  
+> E-mail is sufficient, do not make it more complicated.
 
 Q7) Should a user be able to delete its account?
 > There is a delete option for user(this button is actually to make it hidden), but you keep the information in the background. You need to look at the KVKK information.
@@ -44,16 +45,16 @@ Q15) What kind of interests and knowledge should be there? For example, math, sc
 
 
 
-Q16)Is the platform going to support synchronous learning (live lectures)?
+Q16) Is the platform going to support synchronous learning (live lectures)?
 > We do not want an internal support for a meeting, but it can be in the form of sharing the meeting link (Zoom, GoogleMeet etc.)
 
 Q18) How will the interaction differ in the android  app?
 > We hope, not much. The process inside of the buttons or some features should be the same. However, the design of the buttons or other things does not need to be same. They can be similar.
 
-Q19)With users having a profile, how should we handle privacy related issues? Is there any way to open a closed account, or block other users from interacting with one’s profile for example?  
+Q19) With users having a profile, how should we handle privacy related issues? Is there any way to open a closed account, or block other users from interacting with one’s profile for example?  
 > We want blocking feature, definitely. User should be able to choose the privacy, open or close the account too.(private or public)
 
-Q20)What kind of recommendations exactly? Do you mean recommending future courses that the user can follow, or course specific recommendations that benefit users in their learning progress?
+Q20) What kind of recommendations exactly? Do you mean recommending future courses that the user can follow, or course specific recommendations that benefit users in their learning progress?
 > Recommendation is a topic for future.
 
 Q21) In the lack of grading schema, which motivates students to learn, how do we keep the students engaged in the courses?  Which methods (like allowing users to publish their achievements on social media) can we utilise? 
