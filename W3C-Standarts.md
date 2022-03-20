@@ -1,12 +1,12 @@
 ## What Is A Standard
-* A standard is a set of formerly planned rules that describe the requirements that must be met by a product, process or service, with the aim of establishing a base mechanism to allow different hardware or software elements that use it to be compatible with each other.
+* A standard can be described as it contains rules that define a list of requirements for websites to ensure compatibility between different hardware or software elements.
 
 ## What Is W3C Standards
-* World Wide Web Consortium is an organization whose mission is to lead the World Wide Web to its full potential. To achieve this mission, W3C develops web-related standards, also called Recommendations, which serve as a reference to build an accessible, interoperable and efficient Web, in which more robust applications can be developed. 
-* The best known and widely used W3C standards are HTML (HyperText Markup Language), XML (eXtensible Markup Language) and CSS (Cascading Style Sheets).
+* The purpose of W3C is to maximize the potential of the World Wide Web. To achieve this mission, W3C prepares web standards, which are also named Recommendations, whose aim is to give directives to create accessible, interoperable and efficient Web. 
+* The most widely known W3C standards are HyperText Markup Language (HTML), eXtensible Markup Language (XML) and Cascading Style Sheets (CSS).
 
 ## Why These Standards Are Important
-* W3C standards are important because these standards ensure that the web works equally well for everyone, regardless of their location or technology. So, web designers must obey W3C standards to make stable web-sites.
+* W3C standards are important because these standards provide equality to the websites in the sense of working well for everyone, regardless of location or technology. So, web designers must obey W3C standards to make stable web-sites.
 * For example, you may have visited a web site whose contents cannot be seen correctly, or you may have encountered a problem while visiting a web site on Firefox, but not in Chrome. You have encountered these problems because these web sites have not properly applied W3C standards.
 
 <p align="center">
