@@ -1,4 +1,9 @@
-## W3C GeoInfo - Geolocation API
+## W3C GeoInfo
+
+W3C GeoInfo aims representing mapping and location data provided by geolocation APIs within the RDF graph data model (more about RDF: https://www.w3.org/RDF/).
+
+## Geolocation API
+
 The Geolocation API defines a high-level interface to location information associated only with the device hosting the implementation. 
 
 _**Common sources of location information**_
@@ -26,3 +31,4 @@ When checking permission to use the API, a user agent MAY suggest time-based per
 ## Sources
 * https://www.w3.org/TR/geolocation
 * https://www.w3.org/wiki/GeoInfo
+* https://www.w3.org/RDF/
