@@ -9,6 +9,7 @@ _**Common sources of location information**_
 * Bluetooth MAC addresses
 * GSM/CDMA cell IDs
 * User input
+
 However, there is no guarantee that API returns the device's actual location since Geolocation API depends on location information sources such as user input.
 
 _**If an end user grants permission, the Geolocation API:**_
