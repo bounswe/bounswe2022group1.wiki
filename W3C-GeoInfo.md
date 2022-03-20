@@ -1,6 +1,6 @@
 ## W3C GeoInfo
 
-W3C GeoInfo aims representing mapping and location data provided by geolocation APIs within the RDF graph data model (more about RDF: https://www.w3.org/RDF/).
+W3C GeoInfo aims representing mapping and location data provided by geolocation APIs within the RDF graph data model which is a standard model for data interchange on the Web. RDF has features that facilitate data merging even if the underlying schemas differ, and it specifically supports the evolution of schemas over time without requiring all the data consumers to be changed. (more about RDF: https://www.w3.org/RDF/)
 
 ## Geolocation API
 
