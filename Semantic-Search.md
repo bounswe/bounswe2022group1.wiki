@@ -40,6 +40,8 @@ A broader category than Concept search. Here the engine understands the alleged 
 ## 2.8 - Semantic Web search
 A very advanced method which is not in use know. It makes use of all the data on the internet and their relations. 
 
+# 3 - **How Semantic Search is Important to Online Learning Platform**
+As simple as it seems, the semantic search in such a platform should make use of context, location and synonyms that are available. In this respect, user interests, location and all the relevant data are important. Previously followed or queried courses are important in the upcoming queries.  
 
 ## References:
 https://towardsdatascience.com/semantic-search-73fa1177548f
