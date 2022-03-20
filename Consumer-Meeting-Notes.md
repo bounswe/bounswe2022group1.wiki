@@ -1,4 +1,4 @@
-Q1) Is there any website you would like us to follow?             
+Q1) Is there any website you would like us to follow?       
 We do not want it to be similar to existing platforms. We want to create our own features. You can search for the existing ones and analyze the pros&cons.
 
 Q2) There will be no grading but will there be something to rank students according to their achievements?
