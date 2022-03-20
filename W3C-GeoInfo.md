@@ -9,6 +9,7 @@ _**If an end user grants permission, the Geolocation API:**_
 And through enableHighAccuracy, supports requesting "high accuracy" position data, though the request can be ignored by the user agent.
 
 _**Checking permission to use the API**_
+
 When checking permission to use the API, a user agent MAY suggest time-based permission lifetimes, such as "24 hours", "1 week", or choose to remember the permission grant indefinitely. However, it is RECOMMENDED that a user agent prioritize restricting the permission lifetime to a single session: This can be, for example, until the realm is destroyed, the end-user navigates away from the origin, or the relevant browser tab is closed
 
 ## Sources
