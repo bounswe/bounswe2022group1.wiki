@@ -1,5 +1,14 @@
 ## W3C GeoInfo - Geolocation API
-The Geolocation API defines a high-level interface to location information associated only with the device hosting the implementation. Common sources of location information include Global Positioning System (GPS) and location inferred from network signals such as IP address, RFID, WiFi and Bluetooth MAC addresses, and GSM/CDMA cell IDs, as well as user input. The API itself is agnostic of the underlying location information sources, and no guarantee is given that the API returns the device's actual location.
+The Geolocation API defines a high-level interface to location information associated only with the device hosting the implementation. 
+_**Common sources of location information**_
+* Global Positioning System (GPS) 
+* Location inferred from network signals such as IP address
+* RFID
+* WiFi
+* Bluetooth MAC addresses
+* GSM/CDMA cell IDs
+* User input
+However, there is no guarantee that API returns the device's actual location since Geolocation API depends on location information sources such as user input.
 
 _**If an end user grants permission, the Geolocation API:**_
 * Provides location data as latitude, longitude, altitude, speed, and heading, as well as the accuracy of the acquired location data, and the approximate time for when the position was acquired via the GeolocationPosition interface.
