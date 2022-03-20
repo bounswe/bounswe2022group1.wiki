@@ -13,7 +13,7 @@ Though it is very extensive, the 7 data protection principles lie in the heart o
 * **_Integrity and confidentiality:_** Processing must be done in such a way as to ensure appropriate security, integrity, and confidentiality (e.g. by using encryption).
 * **_Accountability:_** The data controller is responsible for being able to demonstrate GDPR compliance with all of these principles.
 
-## 3 Large-Scale Cases of GDPR Violations
+## 3 Large-Scale Cases of GDPR Violations [(Source: Tessian)](https://www.tessian.com/blog/biggest-gdpr-fines-2020/)
 ### 1. Amazon ($877 million)
 This is by far the largest violation in terms of the quantity of the fine, it is announced in the July 2021 earnings report of Amazon. The underlying reason is not fully confirmed but it is mainly due to an issue regarding cookie consent. 
 ### 2. Whatsapp ($255 million)
@@ -24,3 +24,4 @@ The French data protection authority (the CNIL) fined Google Ireland with this h
 * https://gdpr.eu/
 * https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
 * https://gdprinfo.eu/
+* https://www.tessian.com/blog/biggest-gdpr-fines-2020/
