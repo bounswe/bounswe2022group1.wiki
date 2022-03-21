@@ -1,1 +1,1 @@
-Will be updated
+## [Guest Web Scenario and Mockup](https://github.com/bounswe/bounswe2022group1/wiki/Guest-Web-Scenario-and-Mockup)
