@@ -1,4 +1,7 @@
 ## About me
+<img src="https://i.ibb.co/M7Trzyj/90-507-344-34-12-20190329-214909.jpg" width="200"/>
+
+
 I am a senior computer engineering and mathematics student at Bogazici University. I am working on adversarial deep learning at Allab. How machine learning models learn and how we can explain their behavior mathematically constitute my research enthusiasm. Besides course and lab work, I like eating, reading philosophy and traveling to places where I can flaneur all the day long.    
 
 ## Interests
