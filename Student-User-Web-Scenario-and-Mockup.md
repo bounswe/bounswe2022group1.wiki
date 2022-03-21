@@ -31,6 +31,38 @@
 * Users shall be able to enroll in a course
 
 ## Scenario
+<img src="https://i.ibb.co/BPH9Trj/Home-Page-for-Guest.png" alt="Home Page" width="800"/>
 
+1. She enters the website. 
+2. She is not logged in. 
+3. She sees the popular courses and button to log in, becoming a teacher, and join for free.
+4. She clicks the login button. 
 
+<img src="https://i.ibb.co/m4cFcKd/Login-page.png" alt="Login Page" width="800"/>
+
+5. She types her username and her password. 
+6. She sees the button "I forgot my password".
+7. She sees the buttons "Help/FAQ", "Contact Us".
+8. She clicks the "Log in" button. 
+
+<img src="https://i.ibb.co/2PLHTZr/home-page-logged-in.png
+" width="800"/>
+
+9. She sees a page with a search bar, "Courses" button, "My Learning Button", notification button, favorite courses button with a button to her user page. 
+10. She sees the popular courses now. 
+11. She searches "Blockchain" in the search bar. 
+
+<img src="https://i.ibb.co/YfNhNKV/search-results.png"/>
+
+12. She sees search results. 
+13. Each page contains three courses. 
+14. It is possible to pass to an another page by sliding forward or backward.
+14. She clicks "check it out" of "Blockchain for Business People" course to check its content out.
+
+<img src="https://i.ibb.co/TWpcFNH/Copy-of-Teacher-banu-balkan-user.png "/>
+
+15. She sees a page explaining the content of the course. 
+16. In this page, she may examine syllabus and documentations. But access to videos are not permitted. 
+17. She sees the button to enroll the course.
+18. If she likes the course, she may enroll it.
 
