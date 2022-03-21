@@ -30,7 +30,7 @@
 * [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Web-Annotation-Data-Model)
 * [W3C Standarts](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Standarts)
 * [W3C GeoInfo](https://github.com/bounswe/bounswe2022group1/wiki/W3C-GeoInfo)
- ### Mockups
+ ### Mockups and Scenarios
 * [Mockup for Web](https://github.com/bounswe/bounswe2022group1/wiki/Mockup-for-Web)
 * [Mockup for Mobile](https://github.com/bounswe/bounswe2022group1/wiki/Mockup-for-Mobile)
 * [Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
