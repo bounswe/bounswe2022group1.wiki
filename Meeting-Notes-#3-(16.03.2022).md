@@ -34,16 +34,18 @@
 |**Id**|**To Whom**|**Task**|**Deadline**|
 | ---  |   ---     |   ---  |     ---    |
 | 1  |   Ece Sarkın     |   Uploading meeting notes of this meeting  |     17/03/2022 11.59 PM    |
-| 2.1  |   Harun Erkurt, Kadir Gökhan Sezer      |   Doing research on **KVKK Rules** and documenting it on wiki  |     20/03/2022 11.59 PM    |
-| 2.2  |   Mustafa Atay, Efekan Kavalcı     |   Doing research on **GDPR Rules** and documenting it on wiki  |     20/03/2022 11.59 PM    |
-| 2.3  |   Ege Onur Tağa, Ömer Özdemir     |   Doing research on **Semantic Search** and documenting it on wiki  |     20/03/2022 11.59 PM    |
-| 2.4  |   Mustafa Atay, Kamil Korkut     |   Doing research on **W3C Standards** and documenting it on wiki  |     20/03/2022 11.59 PM    |
-| 2.5  |   Ahmet Yazıcı, Ece Sarkın     |   Doing research on **W3C Web Annotation Data Model** and documenting it on wiki  |     20/03/2022 11.59 PM    |
-| 2.6  |   Elif Nur Akalın, Osman Fehmi Albayrak     |   Doing research on **W3C GeoInfo** and documenting it on wiki  |     20/03/2022 11.59 PM    |
-| 3  |   Kadir Gökhan Sezer, Efekan Kavalcı     |   Preparing and uploading customer meeting notes  |     22/03/2022 10.00 AM    |
-| 4  |   Ege Onur Tağa     |   Listing requirements specifically and uploading the document  |     22/03/2022 10.00 AM    |
-| 5  |   Harun Sami | Updating personal wiki page | 22/03/2022 10.00 AM |
-| 6  |   Everyone   |  Adding Github username and an avatar to their personal wiki pages | 22/03/2022 10.00 AM |
+| 2  |   Harun Erkurt | Doing research on drawing tools for preparing mockups | 17/03/2022 11.59 PM |
+| 3.1  |   Harun Erkurt, Kadir Gökhan Sezer      |   Doing research on **KVKK Rules** and documenting it on wiki  |     20/03/2022 11.59 PM    |
+| 3.2  |   Mustafa Atay, Efekan Kavalcı     |   Doing research on **GDPR Rules** and documenting it on wiki  |     20/03/2022 11.59 PM    |
+| 3.3  |   Ege Onur Tağa, Ömer Özdemir     |   Doing research on **Semantic Search** and documenting it on wiki  |     20/03/2022 11.59 PM    |
+| 3.4  |   Mustafa Atay, Kamil Korkut     |   Doing research on **W3C Standards** and documenting it on wiki  |     20/03/2022 11.59 PM    |
+| 3.5  |   Ahmet Yazıcı, Ece Sarkın     |   Doing research on **W3C Web Annotation Data Model** and documenting it on wiki  |     20/03/2022 11.59 PM    |
+| 3.6  |   Elif Nur Akalın, Osman Fehmi Albayrak     |   Doing research on **W3C GeoInfo** and documenting it on wiki  |     20/03/2022 11.59 PM    |
+| 4  |   Kadir Gökhan Sezer, Efekan Kavalcı     |   Preparing and uploading customer meeting notes  |     22/03/2022 10.00 AM    |
+| 5  |   Ege Onur Tağa     |   Listing requirements specifically and uploading the document  |     22/03/2022 10.00 AM    |
+| 6  |   Harun Erkurt | Creating a homepage mockup and template for mockups | 21/03/2022 11.59 PM |
+| 7  |   Harun Sami | Updating personal wiki page | 22/03/2022 10.00 AM |
+| 8  |   Everyone   |  Adding Github username and an avatar to their personal wiki pages | 22/03/2022 10.00 AM |
 
 
 ### EXTRA
