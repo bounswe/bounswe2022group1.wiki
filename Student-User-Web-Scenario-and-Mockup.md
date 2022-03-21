@@ -21,12 +21,16 @@
 
 ## Goals
 * She wants to browse available Blockchain courses. 
-* She wants to inspect course contents from the browsed result
+* She wants to inspect the summary of course contents from the browsed result
 * Enroll the inspected course
 
 ## Acceptance Criteria
 * Users shall be able to login with their username and passwords. 
 * Users shall be able to search for courses by typing the course name, category etc. 
-* Users shall be able to inspect the course syllabus (content) without enrolling in them. 
+* Users shall be able to inspect the summary of the course content without enrolling in them. 
+* Users shall be able to enroll in a course
+
+## Scenario
+
 
 
