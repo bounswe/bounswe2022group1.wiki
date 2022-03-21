@@ -142,7 +142,7 @@ Therefore, we met with the customer and got answers for our questions.
 <\pre>
 
 
-<li>I researched what semantic search is. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour , Type:Research)<\b> </li>
+<li>I researched what semantic search is. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour , Type:Research)<\b> </li>
 <pre>
 By the help some various websites like wikipedia and w3.org, I modified our semantic search page.
 <a href="https://github.com/bounswe/bounswe2022group1/issues/62">Click for after and before of the page and related issue</a>
@@ -158,6 +158,14 @@ Current version of the navigator after the improvement is the following
 <img src="https://user-images.githubusercontent.com/62199007/158644228-3ac7fba2-5fc3-46b0-9f80-5a61f21c09cc.png">
 
 </pre>
+
+<li> Went over the slides <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour, Type:Research)<\b>  <\li>
+<pre>
+I studied the following two slides in order to get a perspective about how to our project.
+"Requirement Specification and Validation" <a href=https://github.com/bounswe/bounswe2022group1/issues/70>Click for the related issue</a>
+<\pre>
+
+
 
 </details>
 
