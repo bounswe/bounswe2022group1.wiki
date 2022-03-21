@@ -55,12 +55,15 @@ Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I 
 <details>
   <summary>Week 3</summary>
 
+
+
    |Task|Duration|Type|
   |----|---------|----------|
   |Attend the [meeting](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%233-(16.03.2022))|1h40m|Meeting|
   |Researching drawing tools for mockups|2h|Research|
   |Creating home page mockups for all scenarios and a template for mockups|5h|Task|
   |Preparing a [user scenario](/bounswe/bounswe2022group1/wiki/Teacher-User-Web-Scenario-and-Mockup) and mockup with my peers as a subgroup|4h30m|Task|
+  |Doing research on KVKK Rules and documenting it on [wiki](/bounswe/bounswe2022group1/wiki/KVKK-Rules)|4h30m|Documentation|
 
 </details>
 <details>
