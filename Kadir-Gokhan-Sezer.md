@@ -64,6 +64,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Organized the meeting notes I took and uploaded them into the corresponding [url](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-3)| 1.5h | Research |
 | Fixing the Navigator and some small changes | 2h | Check-Fix|
 | Arranged the costumer meeting notes and added to the [link](https://github.com/bounswe/bounswe2022group1/wiki/Consumer-Meeting-Notes) | 2.5h | Watching |
+| Another meeting with Ege,Elif and Ece for scenarios(user part) | 3h | Meeting |
 </ul>
 </details>
 
