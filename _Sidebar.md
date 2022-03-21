@@ -34,14 +34,14 @@
  ### Mockups and Scenarios
 
 <details>
-<summary>Mockup&Scenarios for Web</summary>
+<summary>for Web</summary>
 
 * [User Mode](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup)
 * [Guest Mode]()
 * [Teacher Mode]()
 </details>
 <details>
-<summary>Mockup&Scenarios for Mobile</summary>
+<summary>for Mobile</summary>
 
 * [User Mode]()
 * [Guest Mode]()
