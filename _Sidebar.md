@@ -30,10 +30,25 @@
 * [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Web-Annotation-Data-Model)
 * [W3C Standarts](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Standarts)
 * [W3C GeoInfo](https://github.com/bounswe/bounswe2022group1/wiki/W3C-GeoInfo)
+
  ### Mockups and Scenarios
-* [Mockup for Web](https://github.com/bounswe/bounswe2022group1/wiki/Mockup-for-Web)
-* [Mockup for Mobile](https://github.com/bounswe/bounswe2022group1/wiki/Mockup-for-Mobile)
-* [Student-User-Web-Scenario-and-Mockup](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup)
+
+<details>
+<summary>Mockup&Scenarios for Web</summary>
+
+* [User Mode](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup)
+* [Guest Mode]()
+* [Teacher Mode]()
+</details>
+<details>
+<summary>Mockup&Scenarios for Mobile</summary>
+
+* [User Mode]()
+* [Guest Mode]()
+* [Teacher Mode]()
+</details>
+
+
 
 ***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
