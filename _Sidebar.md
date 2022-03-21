@@ -33,13 +33,7 @@
  ### Mockups and Scenarios
 * [Mockup for Web](https://github.com/bounswe/bounswe2022group1/wiki/Mockup-for-Web)
 * [Mockup for Mobile](https://github.com/bounswe/bounswe2022group1/wiki/Mockup-for-Mobile)
-* [Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
-* [Sequence Diagrams](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)
-* [Test Cases](https://github.com/bounswe/bounswe2022group1/wiki/Test-cases)
-* [Activity Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Activity-Diagram)
-* [User Manual](https://github.com/bounswe/bounswe2022group1/wiki/User-Manual)
- ### Customer Meeting Notes
-* [Meeting #1](https://github.com/bounswe/bounswe2022group1/wiki/Customer-Meeting-%231-Notes)
+* [Student-User-Web-Scenario-and-Mockup](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup)
 
 ***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
