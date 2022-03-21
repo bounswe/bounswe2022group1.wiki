@@ -56,12 +56,12 @@
 12. She sees search results. 
 13. Each page contains three courses. 
 14. It is possible to pass to an another page by sliding forward or backward.
-14. She clicks "check it out" of "Blockchain for Business People" course to check its content out.
+15. She clicks "check it out" of "Blockchain for Business People" course to check its content out.
 
 <img src="https://live.staticflickr.com/65535/51953338549_6d840f2ab4_o.png" width="630"/>
 
-15. She sees a page explaining the content of the course. 
-16. In this page, she may examine syllabus and documentations. But access to videos are not permitted. 
-17. She sees the button to enroll the course.
-18. If she likes the course, she may enroll it.
+16. She sees a page explaining the content of the course. 
+17. In this page, she may examine syllabus and documentations. But access to videos are not permitted. 
+18. She sees the button to enroll the course.
+19. If she likes the course, she may enroll it.
 
