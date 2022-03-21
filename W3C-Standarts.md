@@ -14,12 +14,11 @@
 </p>
 
 ## What Checks For These Standards
-* The W3C also provides a validation process (conveniently named W3C Validation) that checks website code adheres to the formatting standards designed and implemented by the W3C. When planning a professional website, you need to understand the importance of having it W3C validated. If you fail to validate the pages of your website against W3C standards, your website will be affected by a higher rate of errors or poor traffic caused by poor visual formatting and readability.
-* [W3C validation](https://validator.w3.org/) provides tools for debugging and correcting code, ensuring websites are properly formatted according to the internationally recognized W3C standards. A validated website demonstrates the technical quality of every page.
-* W3C validation designed to automatically detect and highlight coding errors, the validation process checks the HTML, XHTML, and CSS code used in web pages to make sure they are well-formatted and well-structured according to W3C standards.
+* The W3C also provides a validation process, which is called W3C Validation, that controls the website if it obeys the rules that are stated in the W3C standards. While creating a website, importance of W3C validation should be taken into account. For example, if a website fails while validation, this website is affected negatively in the terms of having poor traffic or having errors while visiting the website. This is because this website has poor visual formatting and readability.
+* [W3C validation](https://validator.w3.org/) is a control mechanism that checks whether your website is properly prepared according to the W3C standards. W3C validation also has debugging and correcting features to help you. It automatically demonstrates coding errors in your HTML, XHTML and CSS code.
 
 ## What Happens If W3C Validation Fails
-* W3C validation allows website owners to simplify and improve the code used on their web pages, improving page load speeds. Search engine spiders crawl and index the content of each web page, and the code used in its construction, taking note of how quickly the page loads – the faster the page loads, the better the search engine ranks the site. As a result, W3C validation errors affect SEO negatively and website may be ranked lower in search rankings.
+* Search engines do not pay attention to your W3C validation errors. On the other hand, W3C validation provides you simplified and faster websites. Also, search engines are ranking websites according to their page load speed. As a result, if your website has W3C validation errors, it means that load speed of your website will be slower than other sites and your visitor will be decreasing.
 
 ## References
 * https://disenowebakus.net/en/web-standards
