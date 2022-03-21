@@ -38,4 +38,5 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 | --- | --- | --- |
 | Attending the third meeting of the group. | 2h | Meeting |
 | Researching for W3C Standards. | 3h | Research |
+| Preparing W3C Standards wiki page. | 2h | Documentation |
 </details>
