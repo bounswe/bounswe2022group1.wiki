@@ -31,14 +31,14 @@
 * Users shall be able to enroll in a course
 
 ## Scenario
-<img src="https://i.ibb.co/BPH9Trj/Home-Page-for-Guest.png" alt="Home Page" width="800"/>
+<img src="https://i.ibb.co/BPH9Trj/Home-Page-for-Guest.png" alt="Home Page" width=""/>
 
 1. She enters the website. 
 2. She is not logged in. 
 3. She sees the popular courses and button to log in, becoming a teacher, and join for free.
 4. She clicks the login button. 
 
-<img src="https://i.ibb.co/m4cFcKd/Login-page.png" alt="Login Page" width="800"/>
+<img src="https://i.ibb.co/m4cFcKd/Login-page.png" alt="Login Page" width=""/>
 
 5. She types her username and her password. 
 6. She sees the button "I forgot my password".
@@ -46,7 +46,7 @@
 8. She clicks the "Log in" button. 
 
 <img src="https://i.ibb.co/2PLHTZr/home-page-logged-in.png
-" width="800"/>
+" width=""/>
 
 9. She sees a page with a search bar, "Courses" button, "My Learning Button", notification button, favorite courses button with a button to her user page. 
 10. She sees the popular courses now. 
