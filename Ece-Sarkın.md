@@ -42,5 +42,8 @@ I'm a senior computer engineering student at Bogazici University. This semester 
   |----|---------|----------|
   |Attend the meeting|1h40m|Meeting|
   |Typing, editing, and uploading of the meeting notes|40m|Documentation|
+  |Preparing a [user scenario](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup) and mockup with my peers as a subgroup|4h30m|Task|
 
 </details>
+
+
