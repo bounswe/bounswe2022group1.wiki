@@ -65,7 +65,7 @@
 > 
 >*  1.1.1.4.1 A user shall sign in to utilize the portal fully.
 >*  1.1.1.4.2 A user shall enter her password correctly. If she fails to enter her password correctly six times, she shall be blocked from further retrying.  
->*  1.1.1.4.3 A user shall be able to recover her password if she is blocked from further retrying. 
+>*  1.1.1.4.3 A user shall recover her password if she is blocked from further retrying, for typing wrong password six times. 
 ></details>
 > <details>
 >
