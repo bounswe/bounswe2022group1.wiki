@@ -69,4 +69,5 @@ The following principles describe additional distinctions regarding the exact na
 * The SpecificResource refers to the source resource and the constraints that make it more specific.
 * The identity of the SpecificResource is separate from the descriptions of the constraints.
 * The Body resource may be a choice between multiple resources.
+
 The properties of external resources, such as Bodies and Targets, included in the Annotation document are intended as hints to the client, and are not to be considered authoritative information. This includes properties such as the created time, the creating agent, the modification time, any rights assertions, format, language or text direction of the external resource.
