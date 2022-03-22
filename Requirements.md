@@ -71,7 +71,7 @@
 >
 > <summary> 1.1.1.5  Password recovery </summary>
 > 
->* 1.1.1.5.1 A user shall be able to recover her password by a url sent to her e-mail account.  
+>* 1.1.1.5.1 A user shall enter the url sent to her e-mail account if she wants to recover her password.  
 ></details>
 </details>
 
