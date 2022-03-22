@@ -19,7 +19,7 @@
 ## Project Documentation
 * [Project Briefing](https://github.com/bounswe/bounswe2022group1/wiki/Online-Learning-Platform)
  ### Requirements
-* [Glossary](https://github.com/bounswe/bounswe2022group1/wiki/Glossary-of-the-Online-Learning-Platform-Project)
+* [Glossary & Requirements](https://github.com/bounswe/bounswe2022group1/wiki/Requirements)
 * [Fundamental Features](https://github.com/bounswe/bounswe2022group1/wiki/Fundamental-Features-of-the-Project)
 * [Scenarios](https://github.com/bounswe/bounswe2022group1/wiki/Scenarios)
 * [Use Cases](https://github.com/bounswe/bounswe2022group1/wiki/Use-Cases)
