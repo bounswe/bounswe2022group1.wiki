@@ -57,16 +57,21 @@
 >
 > <summary> 1.1.1.3  E-mail verification </summary>
 > 
+>*  1.1.1.3.1 A user shall verify their account creation process by clicking the link on the verification mail. 
 ></details>
 > <details>
 >
 > <summary> 1.1.1.4  Sign in </summary>
 > 
+>*  1.1.1.4.1 A user shall sign in to utilize the portal fully.
+>*  1.1.1.4.2 A user shall enter her password correctly. If she fails to enter her password correctly six times, she shall be blocked from further retrying.  
+>*  1.1.1.4.3 A user shall be able to recover her password if she is blocked from further retrying. 
 ></details>
 > <details>
 >
 > <summary> 1.1.1.5  Password recovery </summary>
 > 
+>* 1.1.1.5.1 A user shall be able to recover her password by a url sent to her e-mail account.  
 ></details>
 </details>
 
