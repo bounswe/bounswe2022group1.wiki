@@ -43,12 +43,15 @@
 > <details>
 > <summary> 1.1.1.1 Sign up </summary>
 >
->* çdklnfsdkjf
+>* 1.1.1.1.1 Users shall sign up to enroll the courses on the online learning platform.
+>* 1.1.1.1.2 Users shall specify their username, password and an e-mail in the sign-up process. 
 ></details>
 > <details>
 >
 > <summary> 1.1.1.2 Username, password </summary>
 > 
+>* 1.1.1.2.1 A user shall select a unique username.
+>* 1.1.1.2.1 A user shall select a password containing at least 8 letters. 
 ></details>
 > <details>
 >
