@@ -92,7 +92,9 @@
 
  <summary> 1.1.3 Guest </summary>
 
-</details>
+>* 1.1.3.1 Guests shall be able to see title and brief contents of a course. 
+>* 1.1.3.2 Guests shall sign up and create an account to enroll a course and see the full content. 
+></details>
 
 <details>
 
