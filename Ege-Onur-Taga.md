@@ -55,6 +55,7 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 | Researched semantic searching and prepared a wiki page for [Semantic Search](https://github.com/bounswe/bounswe2022group1/wiki/Semantic-Search).   | 5h | Research, Documentation |
 | Prepared [a student user scenario](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup) and mockup with peers. Summarized our contribution in this [issue comment.](https://github.com/bounswe/bounswe2022group1/issues/74#issuecomment-1074878380)	   | 4.30h | Research, Documentation |
 | Studied the basic concepts about mock-ups and scenarios. | 1h | Research| 
+| Prepared draft [requirements](https://github.com/bounswe/bounswe2022group1/wiki/Requirements) page with [Efekan](https://github.com/bounswe/bounswe2022group1/wiki/Efekan-Kavalci) and [Ece](https://github.com/bounswe/bounswe2022group1/wiki/Ece-Sarkın)	   | 3h | Task, Documentation |
 
 
 
