@@ -43,3 +43,18 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 | I tried to understand the project and prepared questions about it.    | 1.5h | Documentation, Research |
 | Studied the basic concepts about requirements from the course slides. | 1h | Research| 
 
+</details>
+
+<details>
+  <summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting in which we discussed the scenarios and mock-ups and prepared a draft for them. The draft is in our weekly [meeting notes](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%233-(16.03.2022)).     | 1.40h | Meeting |
+| Researched semantic searching and prepared a wiki page for [Semantic Search](https://github.com/bounswe/bounswe2022group1/wiki/Semantic-Search).   | 5h | Research, Documentation |
+| Prepared [a student user scenario](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup) and mockup with peers.	   | 4.30h | Research, Documentation |
+| Studied the basic concepts about mock-ups and scenarios. | 1h | Research| 
+
+
+
