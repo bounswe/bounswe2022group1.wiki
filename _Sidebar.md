@@ -57,6 +57,11 @@
 * [Meeting #3](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%233-(16.03.2022))
 ***
 
+***
+### Customer Meetings Notes
+* [Customer meeting #1](https://github.com/bounswe/bounswe2022group1/wiki/Customer-Meeting-%231-Notes)
+***
+
 
 ### ![](https://i.ibb.co/wYg5QVh/icons8-research-16.png) Research
 * [A brief information about Git](https://github.com/bounswe/bounswe2022group1/wiki/A-brief-information-about-Git)
