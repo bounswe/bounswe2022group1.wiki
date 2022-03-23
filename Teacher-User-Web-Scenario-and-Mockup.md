@@ -19,9 +19,9 @@
 * She is already teaching Spring Boot, Data Structures and Rest Api courses. 
 
 ## Goals
-* Ezgi wants to share her experience about OOP in the online learning platform
-* Ezgi wants to get prepared for her responsibilities as a teaching assistant 
-* She wants to empower students to achieve their goals and to create a valuable OOP course.
+* She wants to login to her account.
+* She wants to go to her courses.
+* She wants to look at the performance analysis of the courses she teaches
 
 ## Acceptance Criteria
 * 1.1.1.4.1 Users shall be able to login with their username and passwords.
