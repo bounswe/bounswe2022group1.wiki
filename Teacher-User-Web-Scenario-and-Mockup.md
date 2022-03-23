@@ -42,7 +42,7 @@
 5. She types her username and her password. 
 6. She clicks the "Log in" button. 
 
-![Home Page](https://user-images.githubusercontent.com/56485487/159793817-525ea308-0eb9-4355-9767-77de62f54703.png)
+![Home page](https://user-images.githubusercontent.com/56485487/159794813-32b8dbe2-88bf-474d-8b95-7c199eb283b1.png)
 
 7. She sees a page with a search bar, "Courses", "My Learning", Favorite Courses and Notification buttons.
 8. She clicks her photo.
