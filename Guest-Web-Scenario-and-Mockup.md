@@ -62,34 +62,31 @@
 
 ## **Scenario**
 
-![landing page](https://user-images.githubusercontent.com/46002371/159748272-ba8092e5-947e-4c4c-9e19-ae4e0a93838c.png)
 1. He enters the website
 2. He is not registered
 3. He clickes on "courses".
+![landing page](https://user-images.githubusercontent.com/46002371/159748272-ba8092e5-947e-4c4c-9e19-ae4e0a93838c.png)
 
-
-![courses](https://user-images.githubusercontent.com/46002371/159748442-eb28df22-a227-4e38-8332-bc13cacec4b0.png)
 4. He Searchs for a python class. In order to do this writes "Python" to the searchbar and clicks on search icon.
+![courses](https://user-images.githubusercontent.com/46002371/159748442-eb28df22-a227-4e38-8332-bc13cacec4b0.png)
 
-
-![search](https://user-images.githubusercontent.com/46002371/159748965-7f61927c-4c08-40ca-8489-5f176712f514.png)
 5. Likes "Python For Beginners" course and clicks on it for further information about the course.
+![search](https://user-images.githubusercontent.com/46002371/159748965-7f61927c-4c08-40ca-8489-5f176712f514.png)
 
 
+6. Reads further information about "Python For Beginners" course. Decides to enroll it. Clicks on the "Sign up to Enroll" button.
 ![course page](https://user-images.githubusercontent.com/46002371/159748466-80dcde85-10fc-4540-a648-3aaa01d7532e.png)
-5. Reads further information about "Python For Beginners" course. Decides to enroll it. Clicks on the "Sign up to Enroll" button.
 
-
+7. Fills the form to sign up. Clicks "Sign Up" button.
 ![sign up](https://user-images.githubusercontent.com/46002371/159749072-b25e5991-941f-494e-b4d6-d9dcb1a1044b.png)
-6. Fills the form to sign up. Clicks "Sign Up" button.
 
 
-![error](https://user-images.githubusercontent.com/46002371/159748800-634b64c2-74c8-4e07-981b-3be89cf9d485.png)
-7. The webpage shows an error saying "This user name is being used". Therefore, he tries another username and clicks "Sign Up" button again. 
+8. The webpage shows an error saying "This user name is being used". Therefore, he tries another username and clicks "Sign Up" button again.
+![error](https://user-images.githubusercontent.com/46002371/159748800-634b64c2-74c8-4e07-981b-3be89cf9d485.png) 
 
 
+9. An info message is shown saying "Succesfully Signed Up". Page is redirected to the course page.
 ![Guest](https://user-images.githubusercontent.com/46002371/159750469-80ccbe2d-abd4-49d4-9f5e-fb2c00189787.png)
-8. An info message is shown saying "Succesfully Signed Up". Page is redirected to the course page.
 
 
 
