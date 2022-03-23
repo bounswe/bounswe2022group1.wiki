@@ -280,6 +280,9 @@
 
 <details>
 <summary> 2.3 Accessability </summary>
+
+>* 2.3.1 The platform should be accessed via Android application and web interface which should be responsive and support Chrome, Firefox, Safari, Edge and Opera. 
+>* 2.3.2 The platform language should be English and support [UTF-8](https://en.wikipedia.org/wiki/UTF-8) character encoding.
  
 >* Requierment num1  
 >* Req num 2  
