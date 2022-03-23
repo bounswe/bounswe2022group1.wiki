@@ -15,7 +15,7 @@
 ## **Actions**
 
 * He Searchs for a python class because he wants to learn programming languages and he heard that python is the easiest to start with.
-* He is Investigating which class is better from feedbacks on the homepage to see which course is the most liked one.
+* He is investigating which class is better from feedbacks on the homepage to see which course is the most liked one.
 * He clicks the class to see what to do further.
 * Website warns him to register before continuing.
 * He then registers to the website.
@@ -33,9 +33,21 @@
 * Brad wants to browse available python courses
 
 ## **Acceptance Criteria**
-
-* Guest user should give information about themselves to create an account at the website ( name, username, password, birthday etc…)
-* Guest user’s e-mail and username should not be taken by another account beforehand.
+* Guest users should be able to sign-up
+* Guest users should be able to sign-in
+* Guest users should give the following information about themselves to create an account at the website
+  1. Username
+  2. Password
+  3. Confirm Password
+  4. E-mail address
+  5. Birthday
+  6. Location
+  7. Phone Number
+* Guest user’s e-mail address and username should not be taken by another account beforehand.
+* Guest users should be able to search for courses on the website
+* Guest users should be able to see feedbacks of any course
+* Guest users should be allowed to see content of the course
+* Guest users should be able to search for any course.
 
 ## **Scenario**
 
