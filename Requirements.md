@@ -234,14 +234,23 @@
 >* 1.2.6.1.3  System should put the username of the sender just above the message.
 >* 1.2.6.1.4  System should hide messages happening between two users from the others.
 >* 1.2.6.1.5  System should save the messages in the database for forever.
+>* 1.2.6.1.6  System should support sharing of resource like image.
+>* 1.2.6.1.7  System should support text messages for discussing ideas.
+>* 1.2.6.1.8  System should support asking and answering questions.
+>* 1.2.6.1.9  System should support sharing of notes with other users.
 >
 >  </details>
 >  <details>
 >
 > <summary> 1.2.6.2 Forum </summary> 
 >
->* 1.2.6.2.1 System should support leaving comment for the lecturer.
->* 1.2.6.2.2 System should support leaving comment for the course.
+>* 1.2.6.2.1 System must have communication channels support.
+>* 1.2.6.2.2 System should support leaving comment for the lecturer.
+>* 1.2.6.2.3 System should support leaving comment for the course.
+>* 1.2.6.2.4 System should support sharing of resource like image.
+>* 1.2.6.2.5 System should make everyone to be able to write into forum page for discussing ideas.
+>* 1.2.6.2.6 System should support asking and answering questions on the forum.
+>* 1.2.6.2.7 System should make lecturers be able to create pools in three modes: anonymous mode, multiple answers, and quiz mode.
 >
 >  </details>
 </details>
