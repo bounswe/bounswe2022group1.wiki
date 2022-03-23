@@ -278,7 +278,7 @@
 >* 2.2.3 The system shall encrypt passwords with [SHA-256](https://en.wikipedia.org/wiki/SHA-2) algorithm using a randomly generated salt. Passwords hashes and the respective salt shall be stored in the database.
 >* 2.2.4 Users cannot be able to perform actions without priveleges not defined for them. For example users should not access to data of other users.
 >* 2.2.5 New access tokens should be generated for every user and api endpoints should be protected with access tokens.
->* 2.2.6 All inputs should be validated in order to mitigate attacks like SQL injection.
+>* 2.2.6 All inputs should be validated in order to mitigate attacks like [SQL injection](https://en.wikipedia.org/wiki/SQL_injection).
 
 </details>
 
