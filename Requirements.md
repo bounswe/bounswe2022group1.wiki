@@ -265,8 +265,8 @@
 <details>
 <summary> 2.1 Privacy </summary>
  
->* Requierment num1  
->* Req num 2  
+>* The platform must comply with all rules regarding [KVKK](https://www.kvkk.gov.tr/) and [GDPR](https://gdpr.eu/).
+>* User should register only accepting the privacy policy based on KVKK and GDPR.
 
 </details>
 
