@@ -56,6 +56,7 @@
 
 **1.1.3.2** - Guest user shall be able to see title and brief contents of a course.
 
+**1.1.1.1.3** When guest user signs up, it automatically signs-in with the information given at sign-up step.
 
 ## **Scenario**
 
@@ -82,7 +83,7 @@
 ![error](https://user-images.githubusercontent.com/46002371/159748800-634b64c2-74c8-4e07-981b-3be89cf9d485.png) 
 
 
-9. An info message is shown saying "Succesfully Signed Up". Page is redirected to the course page.
+9. An info message is shown saying "Succesfully Signed Up". The guest user automatically signs-in and is redirected to the course page.
 ![Guest](https://user-images.githubusercontent.com/46002371/159750469-80ccbe2d-abd4-49d4-9f5e-fb2c00189787.png)
 
 
