@@ -180,6 +180,10 @@
 
  <summary> 1.2.4 Note Taking </summary>
 
+>
+>* Users should have access to taking note on classes that they are taking to track the content better.
+>
+
 </details>
 
 <details>
