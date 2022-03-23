@@ -61,9 +61,7 @@
 
 >   3.4. E-mail address
 
->   3.5. Birthday
-
->   3.6. Phone Number
+>   3.5. Phone Number
 
 4- Guest user’s e-mail address and username should not be taken by another account beforehand.
 
