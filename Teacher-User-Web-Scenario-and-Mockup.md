@@ -5,10 +5,10 @@
 * Expertise in data structures, OOP, Spring Boot, Hibernate, JavaScript, C/C++,  Rest API, Kafka, Git & Github. 
 
 ## Story
-* Ezgi is a daughter of an British woman and a Turkish father
-* She started her Master’s degree in BOUN CMPE after receiving her B.S. in Boğaziçi University 
-* She played an active role in clubs in her first years at university.
-* She has been to Buyak, buik, compec and sailing club. She loves sailing, especially windsurfing.
+* Ezgi is a daughter of a British mother and a Turkish father
+* She started her Master’s studies in BOUN CMPE after receiving her B.S. in the same university.
+* She played an active role in student clubs in her first years at university.
+* She has been to Büyak, BUIK, COMPEC and Sailing Club. She loves sailing, especially windsurfing.
 * She had made websites for many companies as a freelancer for a long time
 * She helped to develop an automation software in java language for educational institutions using Spring Boot.
 * She has been working as a contracted backend developer in Netflix for almost 1 year.
@@ -16,12 +16,12 @@
 ## Preconditions
 * Ezgi is already a registered teacher on online learning platform website.
 * She did not log in to the platform. 
-* She is already already teaches Spring Boot, Data Structures and Rest Api courses. 
+* She is already teaching Spring Boot, Data Structures and Rest Api courses. 
 
 ## Goals
 * Ezgi wants to share her experience about OOP in the online learning platform
-* Ezgi wants to prepare for her responsibilities as a teaching assistant 
-* She wants to empower students to achieve their goals, create a valuable OOP course.
+* Ezgi wants to get prepared for her responsibilities as a teaching assistant 
+* She wants to empower students to achieve their goals and to create a valuable OOP course.
 
 ## Acceptance Criteria
 * 1.1.1.4.1 Users shall be able to login with their username and passwords.
@@ -32,7 +32,7 @@
 
 ![elearning not login](https://user-images.githubusercontent.com/49256548/159714968-bdc74865-9544-4e6a-8f71-9e073acb594c.png)
 
-1. She enters the website. 
+1. She enters to the website. 
 2. She is not logged in. 
 3. She sees the popular courses and menu.
 4. She clicks the login button.
@@ -49,12 +49,12 @@
 
 ![My Courses Button](https://user-images.githubusercontent.com/49256548/159708907-cba3364f-152b-4efc-a54c-075276c795d1.png)
 
-9. A submenu opens under the picture and she sees a menu and clicks my courses button.
+9. A sub-menu opens under the picture and she sees a menu and clicks my courses button.
 
 ![Course statistics](https://user-images.githubusercontent.com/49256548/159708962-90855e5d-86b6-4d7e-9b21-345a81b07491.png)
 
-10. She sees a page which name is performance overview. 
-11. She sees some graphs about likes rate, certified students. She sees the total number views about the courses she has created.
+10. She sees a page of name performance overview. 
+11. She sees some graphs depicting rates of likes and certified students. She sees the total number of views that the courses she has created.
 
 
 
