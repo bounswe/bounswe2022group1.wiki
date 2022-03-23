@@ -30,3 +30,10 @@
 * Since her data structures is liked by the learners (Rating: 4.7, 1153 learners, 156 likes, 2 dislikes), Ezgi decides to open a new course about OOP
 * Ezgi records an introductory video and uploads it along with a simple C++ code.
 * After uploading the mentioned documents she logs out. 
+![Login Page](https://user-images.githubusercontent.com/49256548/159708768-c0c90c65-b065-4921-885b-21dcfee0147f.png)
+![Home Page for Teacher and Student](https://user-images.githubusercontent.com/49256548/159708834-7ed69147-dd6e-4550-8e97-6b60ec1826aa.png)
+![My Courses Button](https://user-images.githubusercontent.com/49256548/159708907-cba3364f-152b-4efc-a54c-075276c795d1.png)
+![Course statistics](https://user-images.githubusercontent.com/49256548/159708962-90855e5d-86b6-4d7e-9b21-345a81b07491.png)
+
+
+
