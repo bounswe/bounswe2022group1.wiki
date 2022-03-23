@@ -91,7 +91,7 @@
 >
 ><summary> 1.1.2.2 Privacy </summary>
 >
->* 1.1.2.2.1 Every user shall be able to hide her profile from the other user's accesses. If she hides herself, she shall be no longer >seen by other users by any means.  
+>* 1.1.2.2.1 Every user shall be able to hide her profile from the other user's accesses. If she hides herself, she shall be no longer seen by other users by any means.  
 >* 1.1.2.2.2 Every user shall be able to partially restrict access to her profile from the other user's accesses. That is, hiding her >courses, her followers, her badges etc. from other user's access.
 ></details>
 >
