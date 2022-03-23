@@ -181,7 +181,9 @@
  <summary> 1.2.4 Note Taking </summary>
 
 >
->* Users should have access to taking note on classes that they are taking to track the content better.
+>* Users should have a page to take notes while taking the course.
+>* Users should have access to different colors and fonts while taking notes.
+>* User notes should stay unchanged when user loggs off.
 >
 
 </details>
