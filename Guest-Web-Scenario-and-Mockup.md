@@ -62,13 +62,29 @@
 
 ## **Scenario**
 
+![landing page](https://user-images.githubusercontent.com/46002371/159748272-ba8092e5-947e-4c4c-9e19-ae4e0a93838c.png)
+
+![courses](https://user-images.githubusercontent.com/46002371/159748442-eb28df22-a227-4e38-8332-bc13cacec4b0.png)
+
 1- He Searchs for a python class because he wants to learn programming languages and he heard that python is the easiest to start with.
 
-2- He is investigating which class is better from feedbacks on the homepage to see which course is the most liked one.
+![search](https://user-images.githubusercontent.com/46002371/159748965-7f61927c-4c08-40ca-8489-5f176712f514.png)
+
+
+2- Likes "Python For Beginners" course and clicks on it for further information about the course.
+![course page](https://user-images.githubusercontent.com/46002371/159748466-80dcde85-10fc-4540-a648-3aaa01d7532e.png)
+
+![sign up](https://user-images.githubusercontent.com/46002371/159749072-b25e5991-941f-494e-b4d6-d9dcb1a1044b.png)
+
 
 3- He clicks the class to see what to do further.
 
+![error](https://user-images.githubusercontent.com/46002371/159748800-634b64c2-74c8-4e07-981b-3be89cf9d485.png)
+
 4- Website warns him to register before continuing.
+
+![enrolled course](https://user-images.githubusercontent.com/46002371/159748816-706b2524-a200-489d-8dca-b86b72b399ea.png)
+
 
 5- He then registers to the website.
 
