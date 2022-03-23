@@ -20,8 +20,23 @@ This is by far the largest violation in terms of the quantity of the fine, it is
 Irish Data Protection Commission fined Whatsapp $255 million just a few months after the collossal fine that Amazon received. The violation stems from an ambiguity in the explanation of its legal basis for certain data processing operations. The company must have provided a more clear and easily accesible privacy notice. 
 ### 3. Google Ireland ($102 million)
 The French data protection authority (the CNIL) fined Google Ireland with this huge amount on January 6, 2022. The reason of the violation is the lacking of a easy ignoring option for the cookies that Youtube sets on our devices to track our online activity for marketing purposes. According to GDPR consent must be "freely given", which also requires equally easy acceptance and refusion processes.
+
+## Suggested Steps to Ensure GDPR Complience [(Source: Digital Guardian)](https://digitalguardian.com/blog/what-gdpr-general-data-protection-regulation-understanding-and-complying-gdpr-data-protection)
+### 1. Reading and understanding GDPR rules
+It is probably the most straight forward but challenging part. Every person that can effected by GDPR rules should learn them.
+
+### 2. Inspecting what others do
+It is always good to make a research about what other similar people do in similar situations before actually doing something. GDPR rules isn't an exception. It is recommended every people who needs to comply with GDPR rules to inspect what similar people do. 
+
+### 3. Knowing what your product do
+Whatever your product is, you should know what kind of data your product can collect and what it can do with that data. Website cookies, opt-ins and data storage should be considered.
+
+### 4. Knowing what your data is
+For every product that collects data, Data should be checked to think about if there can be a discrepancy between the data and GDPR.
+
 ## List of Sources
 * https://gdpr.eu/
 * https://en.wikipedia.org/wiki/General_Data_Protection_Regulation
 * https://gdprinfo.eu/
 * https://www.tessian.com/blog/biggest-gdpr-fines-2020/
+* https://digitalguardian.com/blog/what-gdpr-general-data-protection-regulation-understanding-and-complying-gdpr-data-protection
