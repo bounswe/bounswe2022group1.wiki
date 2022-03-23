@@ -23,6 +23,11 @@
 * Ezgi wants to prepare for her responsibilities as a teaching assistant 
 * She wants to empower students to achieve their goals, create a valuable OOP course.
 
+## Acceptance Criteria
+* 1.1.1.4.1 Users shall be able to login with their username and passwords.
+* 1.1.5.5 Lecturer shall have a reputation based on the feedback they have obtained from students
+* 1.1.4.7 Student should be able to evaluate the lecturer. Evaluation shall be in two ways: from a rating in the range of 1-5, like or dislike
+
 ## Scenario
 
 ![elearning not login](https://user-images.githubusercontent.com/49256548/159714968-bdc74865-9544-4e6a-8f71-9e073acb594c.png)
@@ -49,7 +54,7 @@
 ![Course statistics](https://user-images.githubusercontent.com/49256548/159708962-90855e5d-86b6-4d7e-9b21-345a81b07491.png)
 
 10. She sees a page which name is performance overview. 
-11. She sees some graphs about likes rate, certified studens. She sees the total number views about the courses she has created.
+11. She sees some graphs about likes rate, certified students. She sees the total number views about the courses she has created.
 
 
 
