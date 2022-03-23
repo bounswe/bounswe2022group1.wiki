@@ -43,7 +43,8 @@
 > <details>
 > <summary> 1.1.1.1 Sign up </summary>
 >
->* 1.1.1.1.1 Users shall sign up to enroll the courses on the online learning platform by specifying their username, password and an e-mail in the sign-up process. 
+>* 1.1.1.1.1 Users shall sign up to enroll the courses on the online learning platform by specifying their username, password and an e-mail in the sign-up process.
+>* 1.1.1.1.2 Guest user’s e-mail address and username should not be taken by another account beforehand.
 ></details>
 > <details>
 >
