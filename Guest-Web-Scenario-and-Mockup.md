@@ -61,8 +61,6 @@
 
 >   3.4. E-mail address
 
->   3.5. Phone Number
-
 4- Guest user’s e-mail address and username should not be taken by another account beforehand.
 
 5- Guest users should be able to search for courses on the website
