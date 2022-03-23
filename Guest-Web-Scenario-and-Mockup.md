@@ -42,13 +42,13 @@
 **1.1.3.4**- Guest users should be able to sign-in
 
 **1.1.1.1.1**- Guest users should give the following information about themselves to create an account at the website
->   3.1. Username
+>    *Username*
 
->   3.2. Password
+>   *Password*
 
->   3.3. Confirm Password
+>   *Confirm Password*
 
->   3.4. E-mail address
+>   *E-mail address*
 
 **1.1.1.1.2**- Guest user’s e-mail address and username should not be taken by another account beforehand.
 
