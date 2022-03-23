@@ -233,7 +233,7 @@
 >* 1.2.6.1.2  System should mark up all messages with corresponding timestamp just right corner of the username.
 >* 1.2.6.1.3  System should put the username of the sender just above the message.
 >* 1.2.6.1.4  System should hide messages happening between two users from the others.
->* 1.2.6.1.5  Should should save the messages in the database for forever.
+>* 1.2.6.1.5  System should save the messages in the database for forever.
 >
 >  </details>
 >  <details>
