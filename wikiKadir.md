@@ -130,8 +130,8 @@
 
 <details>
 
- <summary> 1.2.1 Searching </summary>
->* 1.2.1.1 A user shall search any topic with the search box in top of the page.   
+<summary> 1.2.1 Searching </summary>
+>* 1.2.1.1 A user shall search any topic with the search box in top of the page.
 >* 1.2.1.2 Results of the search will be in order based on section 1.2.3 in [Requirements](https://github.com/bounswe/bounswe2022group1/wiki/Requirements).
 
 </details>
