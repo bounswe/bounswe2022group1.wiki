@@ -15,7 +15,6 @@
 
 ## Preconditions
 * Ezgi is already a registered teacher on online learning platform website.
-* Ezgi is already logged in.
 
 ## Goals
 * Ezgi wants to share her experience about OOP in the online learning platform
@@ -23,17 +22,32 @@
 * She wants to empower students to achieve their goals, create a valuable OOP course.
 
 ## Scenario
-* Ezgi clicks the “My Courses” button from the sidebar.
-* She sees one of her old courses about data structures and clicks it.
-* She monitors the course statistics (course rating, view count, etc.). 
-* She also sees some questions below the videos, and answers them.
-* Since her data structures is liked by the learners (Rating: 4.7, 1153 learners, 156 likes, 2 dislikes), Ezgi decides to open a new course about OOP
-* Ezgi records an introductory video and uploads it along with a simple C++ code.
-* After uploading the mentioned documents she logs out. 
+
+![elearning not login](https://user-images.githubusercontent.com/49256548/159714968-bdc74865-9544-4e6a-8f71-9e073acb594c.png)
+
+1. She enters the website. 
+2. She is not logged in. 
+3. She sees the popular courses and menu.
+4. She clicks the login button.
+
 ![Login Page](https://user-images.githubusercontent.com/49256548/159708768-c0c90c65-b065-4921-885b-21dcfee0147f.png)
-![Home Page for Teacher and Student](https://user-images.githubusercontent.com/49256548/159708834-7ed69147-dd6e-4550-8e97-6b60ec1826aa.png)
+
+5. She types her username and her password. 
+6. She clicks the "Log in" button. 
+
+![Home Page](https://user-images.githubusercontent.com/49256548/159715177-e07c109c-982a-4e99-a6a8-35042d109d52.png)
+
+7. She sees a page with a search bar, "Courses", "My Learning", Favorite Courses and Notification buttons.
+8. She clicks her photo.
+
 ![My Courses Button](https://user-images.githubusercontent.com/49256548/159708907-cba3364f-152b-4efc-a54c-075276c795d1.png)
+
+9. A submenu opens under the picture and she sees a menu and clicks my courses button.
+
 ![Course statistics](https://user-images.githubusercontent.com/49256548/159708962-90855e5d-86b6-4d7e-9b21-345a81b07491.png)
+
+10. She sees a page which name is performance overview. 
+11. She sees some graphs about likes rate, certified studens. She ssees the total number views about the courses she has created.
 
 
 
