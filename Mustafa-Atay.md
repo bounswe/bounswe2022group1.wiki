@@ -1,3 +1,5 @@
+<img src="https://i.ibb.co/SBRNcj8/foto.jpg" width="200"/>
+
 Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I like coding, dancing and chit chatting.
 
 # Skills
