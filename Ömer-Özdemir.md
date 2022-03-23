@@ -142,7 +142,7 @@ Therefore, we met with the customer and got answers for our questions.
 <\pre>
 
 
-<li>I researched what semantic search is. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour , Type:Research)<\b> </li>
+<li>I researched what semantic search is. <b>&nbsp;&nbsp;&nbsp;(Duration: 2 hour , Type:Research)<\b> </li>
 <pre>
 By the help some various websites like wikipedia and w3.org, I modified our semantic search page.
 <a href="https://github.com/bounswe/bounswe2022group1/issues/62">Click for after and before of the page and related issue</a>
@@ -166,6 +166,24 @@ I studied the following two slides in order to get a perspective about how to ou
 <\pre>
 
 
+
+<li> Created illustrations of member user scenerio on Canva. <b>&nbsp;&nbsp;&nbsp;(Duration: 3 hour, Type:Documentation)<\b>  <\li>
+<pre>
+<\pre>
+
+
+<li> Studied about mockups and scenerios. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type:Research)<\b>  <\li>
+<pre>
+<\pre>
+
+<li> Updated member user scenerio and mockup. <b>&nbsp;&nbsp;&nbsp;(Duration: 1.5 hour, Type:Documentation)<\b>  <\li>
+<pre>
+<\pre>
+
+<li> Created Communication Channels part of system requirements and other slight changes. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type:Documentation)<\b>  <\li>
+<pre>
+Despite creating communication channels, I realized some of the items are missing in the guest user under requirements. So, I added them in order to make it compatible with our guest user scenario and mockup.
+<\pre>
 
 </details>
 
