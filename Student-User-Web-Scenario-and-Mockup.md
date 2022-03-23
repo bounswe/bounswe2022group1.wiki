@@ -25,10 +25,10 @@
 3. Enroll the inspected course
 
 ## Acceptance Criteria
-1. Users shall be able to login with their username and passwords. 
-2. Users shall be able to search for courses by typing the course name, category etc. 
-3. Users shall be able to inspect the summary of the course content without enrolling in them. 
-4. Users shall be able to enroll in a course
+1.1.1.4.1 Users shall be able to login with their username and passwords. 
+1.1.7.1 Users shall be able to search for courses by typing the course name, category etc. 
+1.1.7.2 Users shall be able to inspect the summary of the course content without enrolling in them. 
+1.1.4.1 Users shall be able to enroll in a course
 
 ## Scenario
 <img src="https://live.staticflickr.com/65535/51953030786_e6c0ab301c_o.png" alt="Home Page" width="630"/>
