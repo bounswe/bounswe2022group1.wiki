@@ -18,17 +18,6 @@
 2- His friends suggest a website to him where he enjoyed learning python.
 
 3- Then, when he goes to home, he enters the website and starts to discover it.
-## **Actions**
-
-1- He Searchs for a python class because he wants to learn programming languages and he heard that python is the easiest to start with.
-
-2- He is investigating which class is better from feedbacks on the homepage to see which course is the most liked one.
-
-3- He clicks the class to see what to do further.
-
-4- Website warns him to register before continuing.
-
-5- He then registers to the website.
 
 ## **Preconditions**
 1- User should not be registered in to website or app.
@@ -73,4 +62,13 @@
 
 ## **Scenario**
 
+1- He Searchs for a python class because he wants to learn programming languages and he heard that python is the easiest to start with.
+
+2- He is investigating which class is better from feedbacks on the homepage to see which course is the most liked one.
+
+3- He clicks the class to see what to do further.
+
+4- Website warns him to register before continuing.
+
+5- He then registers to the website.
 
