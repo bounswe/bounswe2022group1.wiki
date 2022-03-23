@@ -58,6 +58,9 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 | --- | --- | --- |
 | Attended the weekly meeting on Zoom. Discussed the weekly topic and got tasks.  | 1.40h | Meeting |
 | Researched GDPR Rules and added to [GDPR Rules Page](https://github.com/bounswe/bounswe2022group1/wiki/GDPR-Rules). | 3h | Research, Documenation |
-| Contributed to creating senario and mock-ups. | 2h | Brainstorming, Documentation |
+| Updated member user scenerio and mockup | 1.5h | Brainstorming, Documentation |
+| Created illustrations of member user scenerio on Canva | 3h | Design |
+| Studied about mockups and scenerios | 1h | Research |
+| Created searching part of system requirements | 1h | Reserach |
 | Created [W3C Standards page](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Standarts) and linked it. | 15m | Documentation |
 </details>
