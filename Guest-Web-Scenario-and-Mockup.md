@@ -37,11 +37,11 @@
 3- Brad wants to browse available python courses
 
 ## **Acceptance Criteria**
-1- Guest users should be able to sign-up
+**1.1.3.3**- Guest users should be able to sign-up
 
-2- Guest users should be able to sign-in
+**1.1.3.4**- Guest users should be able to sign-in
 
-3- Guest users should give the following information about themselves to create an account at the website
+**1.1.1.1.1**- Guest users should give the following information about themselves to create an account at the website
 >   3.1. Username
 
 >   3.2. Password
@@ -50,15 +50,12 @@
 
 >   3.4. E-mail address
 
-4- Guest user’s e-mail address and username should not be taken by another account beforehand.
+**1.1.1.1.2**- Guest user’s e-mail address and username should not be taken by another account beforehand.
 
-5- Guest users should be able to search for courses on the website
+**1.1.3.1**- Guest users should be able to search for courses on the website
 
-6- Guest users should be able to see feedbacks of any course
+**1.1.3.2** - Guest user shall be able to see title and brief contents of a course.
 
-7- Guest users should be allowed to see content of the course
-
-8- Guest users should be able to search for any course.
 
 ## **Scenario**
 
