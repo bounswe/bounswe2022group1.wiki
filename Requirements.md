@@ -290,8 +290,8 @@
 <details>
 <summary> 2.1 Privacy </summary>
  
->* The platform must comply with all rules regarding [KVKK](https://www.kvkk.gov.tr/) and [GDPR](https://gdpr.eu/).
->* User should register only accepting the privacy policy based on KVKK and GDPR.
+>* 2.1.1 The platform must comply with all rules regarding [KVKK](https://www.kvkk.gov.tr/) and [GDPR](https://gdpr.eu/).
+>* 2.1.2 User should register only accepting the privacy policy based on KVKK and GDPR.
 
 </details>
 
