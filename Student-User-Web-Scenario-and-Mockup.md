@@ -15,20 +15,20 @@
 
 
 ## Preconditions
-* She already signed up but did not log in to the platform. 
-* She is already enrolled in a course on "Excel". 
-* There are already several Blockchain courses on platform.
+1. She already signed up but did not log in to the platform. 
+2. She is already enrolled in a course on "Excel". 
+3. There are already several Blockchain courses on platform.
 
 ## Goals
-* She wants to browse available Blockchain courses. 
-* She wants to inspect the summary of course contents from the browsed result
-* Enroll the inspected course
+1. She wants to browse available Blockchain courses. 
+2. She wants to inspect the summary of course contents from the browsed result
+3. Enroll the inspected course
 
 ## Acceptance Criteria
-* Users shall be able to login with their username and passwords. 
-* Users shall be able to search for courses by typing the course name, category etc. 
-* Users shall be able to inspect the summary of the course content without enrolling in them. 
-* Users shall be able to enroll in a course
+1. Users shall be able to login with their username and passwords. 
+2. Users shall be able to search for courses by typing the course name, category etc. 
+3. Users shall be able to inspect the summary of the course content without enrolling in them. 
+4. Users shall be able to enroll in a course
 
 ## Scenario
 <img src="https://live.staticflickr.com/65535/51953030786_e6c0ab301c_o.png" alt="Home Page" width="630"/>
