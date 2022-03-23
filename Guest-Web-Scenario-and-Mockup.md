@@ -30,7 +30,7 @@
 
 * Brad wants to enroll in a class that website provides.
 * Brad wants a good teacher to start with.
-* Brad wants to track his enrolled classes.
+* Brad wants to browse available python courses
 
 ## **Acceptance Criteria**
 
