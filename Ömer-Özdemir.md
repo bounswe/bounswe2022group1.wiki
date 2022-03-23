@@ -172,10 +172,6 @@ I studied the following two slides in order to get a perspective about how to ou
 <\pre>
 
 
-<li> Studied about mockups and scenerios. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type:Research)<\b>  <\li>
-<pre>
-<\pre>
-
 <li> Updated member user scenerio and mockup. <b>&nbsp;&nbsp;&nbsp;(Duration: 1.5 hour, Type:Documentation)<\b>  <\li>
 <pre>
 <\pre>
