@@ -43,15 +43,13 @@
 > <details>
 > <summary> 1.1.1.1 Sign up </summary>
 >
->* 1.1.1.1.1 Users shall sign up to enroll the courses on the online learning platform.
->* 1.1.1.1.2 Users shall specify their username, password and an e-mail in the sign-up process. 
+>* 1.1.1.1.1 Users shall sign up to enroll the courses on the online learning platform by specifying their username, password and an e-mail in the sign-up process. 
 ></details>
 > <details>
 >
 > <summary> 1.1.1.2 Username, password </summary>
 > 
->* 1.1.1.2.1 A user shall select a unique username.
->* 1.1.1.2.1 A user shall select a password containing at least 8 letters. 
+>* 1.1.1.2.1 A user shall select a unique username and a password containing at least 8 letters. 
 ></details>
 > <details>
 >
@@ -63,9 +61,8 @@
 >
 > <summary> 1.1.1.4  Sign in </summary>
 > 
->*  1.1.1.4.1 A user shall sign in to utilize the portal fully.
->*  1.1.1.4.2 A user shall enter her password correctly. If she fails to enter her password correctly six times, she shall be blocked from further retrying.  
->*  1.1.1.4.3 A user shall recover her password if she is blocked from further retrying, for typing wrong password six times. 
+>*  1.1.1.4.1 A user shall enter her password correctly. If she fails to enter her password correctly six times, she shall be blocked from further retrying.  
+>*  1.1.1.4.2 A user shall recover her password if she is blocked from further retrying, for typing wrong password six times. 
 ></details>
 > <details>
 >
