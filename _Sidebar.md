@@ -39,13 +39,7 @@
 * [Guest Mode](https://github.com/bounswe/bounswe2022group1/wiki/Guest-Web-Scenario-and-Mockup)
 * [Teacher Mode](https://github.com/bounswe/bounswe2022group1/wiki/Teacher-User-Web-Scenario-and-Mockup)
 </details>
-<details>
-<summary>for Mobile</summary>
 
-* [User Mode]()
-* [Guest Mode]()
-* [Teacher Mode]()
-</details>
 
 
 
