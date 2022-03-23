@@ -37,21 +37,22 @@
 3. She sees the popular courses and menu.
 4. She clicks the login button.
 
-![Login Page](https://user-images.githubusercontent.com/49256548/159708768-c0c90c65-b065-4921-885b-21dcfee0147f.png)
+![Login Page](https://user-images.githubusercontent.com/56485487/159793563-4eac2194-e678-4356-87c1-f8534489a17d.png)
 
 5. She types her username and her password. 
 6. She clicks the "Log in" button. 
 
-![Home Page](https://user-images.githubusercontent.com/49256548/159715177-e07c109c-982a-4e99-a6a8-35042d109d52.png)
+![Home Page](https://user-images.githubusercontent.com/56485487/159793817-525ea308-0eb9-4355-9767-77de62f54703.png)
 
 7. She sees a page with a search bar, "Courses", "My Learning", Favorite Courses and Notification buttons.
 8. She clicks her photo.
 
-![My Courses Button](https://user-images.githubusercontent.com/49256548/159708907-cba3364f-152b-4efc-a54c-075276c795d1.png)
+![My Courses Button](https://user-images.githubusercontent.com/56485487/159793859-b2ade61c-be05-4380-8ba4-49137fefa86f.png)
 
 9. A sub-menu opens under the picture and she sees a menu and clicks my courses button.
 
-![Course statistics](https://user-images.githubusercontent.com/49256548/159708962-90855e5d-86b6-4d7e-9b21-345a81b07491.png)
+![Course statistics](https://user-images.githubusercontent.com/56485487/159793904-37d1cee9-7cb7-4487-a68c-458966b3d4e1.png)
+
 
 10. She sees a page of name performance overview. 
 11. She sees some graphs depicting rates of likes and certified students. She sees the total number of views that the courses she has created.
