@@ -184,20 +184,32 @@
 >
 > <summary> 1.2.2.1 Profile Page </summary> 
 >
+>* 1.2.2.1.1 Profile page shall include profile picture, username and personal information considering user's privacy settings. 
+>* 1.2.2.1.2 System shall be able to allow users to edit their profile picture and personal information on their profile page.
+>* 1.2.2.1.3 There shall be a follow button on every user's profile page, which users use to follow other people.
+>
 >  </details>
 >  <details>
 >
 > <summary> 1.2.2.2 Main Page </summary> 
+>
+>* 1.2.2.2.1 Main page shall include timeline for logged in users and most popular courses for the guest users. 
 >
 >  </details>
 >  <details>
 >
 > <summary> 1.2.2.3 My Courses Page </summary> 
 >
+>* 1.2.2.3.1 My courses page shall show the courses that a user is enrolled or that a user created.  
+>
 >  </details>
 >  <details>
 >
 > <summary> 1.2.2.4 Course Pages </summary> 
+>
+>* 1.2.2.4.1 A course page shall include the course overview if a user is not enrolled yet, or the course content fully if a user is enrolled. 
+>* 1.2.2.4.2 A course page shall be able to be fully customizable by a teacher. 
+>* 1.2.2.4.3 A course page shall include a note-taking part. 
 >
 >  </details>
 
