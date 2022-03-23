@@ -106,6 +106,12 @@
 
  <summary> 1.1.5 Lecturer </summary>
 
+>* 1.1.5.1 Lecturer shall create the course page
+>* 1.1.5.2 Lecturer should upload video, image, or text material to the course page
+>* 1.1.5.3 Lecturer shall organize the course page
+>* 1.1.5.4 Lecturer should have good knowledge about the course
+>* 1.1.5.5 Lecturers shall have a reputation based on the feedback they have obtained from students 
+
 </details>
 
 <details>
