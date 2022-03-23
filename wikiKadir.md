@@ -131,6 +131,7 @@
 <details>
 
 <summary> 1.2.1 Searching </summary>
+
 >* 1.2.1.1 A user shall search any topic with the search box in top of the page.
 >* 1.2.1.2 Results of the search will be in order based on section 1.2.3 in [Requirements](https://github.com/bounswe/bounswe2022group1/wiki/Requirements).
 
@@ -166,7 +167,8 @@
 
 <details>
 
- <summary> 1.2.3 Recommendations </summary>
+<summary> 1.2.3 Recommendations </summary>
+
 >* 1.2.3.1 Users will see recomended courses in the homepage.
 >* 1.2.3.2 The recommeded courses will be decided based on their interests that they chose at the beginning, courses to which users enrolled, and what they searched.
 
