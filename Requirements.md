@@ -163,7 +163,10 @@
 
 <details>
 
- <summary> 1.2.1 Searching </summary>
+<summary> 1.2.1 Searching </summary>
+
+>* 1.2.1.1 A user shall search any topic with the search box in top of the page.
+>* 1.2.1.2 Results of the search will be in order based on section 1.2.3 in [Requirements](https://github.com/bounswe/bounswe2022group1/wiki/Requirements).
 
 </details>
 
@@ -197,7 +200,10 @@
 
 <details>
 
- <summary> 1.2.3 Recommendations </summary>
+<summary> 1.2.3 Recommendations </summary>
+
+>* 1.2.3.1 Users will see recomended courses in the homepage.
+>* 1.2.3.2 The recommeded courses will be decided based on their interests that they chose at the beginning, courses to which users enrolled, and what they searched.
 
 </details>
 
@@ -290,32 +296,22 @@
 
 </details>
 <details>
-<summary> 2.4 Reliability </summary>
+<summary> 2.4 Performance & Realiability </summary>
  
->* Requierment num1  
->* Req num 2  
-
+>* 2.4.1 At least 1.000 registered users with their actions should be satisfied simultaneosly.
+>* 2.4.2 At least 15.000 guest users should be able to inspect the system. 
+>* 2.4.3 A user should have a response in at most 1.5 seconds excluding the delay based on the machine that the user uses.
+>* 2.4.4 The system should back up every data related the project in every 1 hour.
+>* 2.4.5 Updates on the system are done at the time that usage of the system has least users. This time will be determined 2 months after the first start.
 </details>
 <details>
-<summary> 2.5 Performance </summary>
+<summary> 2.5 Standards </summary>
  
->* Requierment num1  
->* Req num 2  
+>* 2.5.1 The project should satisy the rules of W3C Standards.  
+>* 2.5.2 The semantic should be based on wikidata.org.
+
 
 </details>
-<details>
-<summary> 2.6 Robustness </summary>
- 
->* Requierment num1  
->* Req num 2  
 
-</details>
-<details>
-<summary> 2.7 Standards </summary>
- 
->* Requierment num1  
->* Req num 2  
-
-</details>
 
 
