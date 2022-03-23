@@ -228,8 +228,8 @@
 <details>
 <summary> 2.4 Performance & Realiability </summary>
  
->* 2.4.1 At least 1.000 registered users with their actions should be done simultaneosly.
->* 2.4.2 At least 15.000 guest users should be able to inpect the system. 
+>* 2.4.1 At least 1.000 registered users with their actions should be satisfied simultaneosly.
+>* 2.4.2 At least 15.000 guest users should be able to inspect the system. 
 >* 2.4.3 A user should have a response in at most 1.5 seconds excluding the delay based on the machine that the user uses.
 >* 2.4.4 The system should back up every data related the project in every 1 hour.
 >* 2.4.5 Updates on the system are done at the time that usage of the system has least users. This time will be determined 2 months after the first start.
