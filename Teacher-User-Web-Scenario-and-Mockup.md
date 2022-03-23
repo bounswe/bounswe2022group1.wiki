@@ -15,6 +15,8 @@
 
 ## Preconditions
 * Ezgi is already a registered teacher on online learning platform website.
+* She did not log in to the platform. 
+* She is already already teaches Spring Boot, Data Structures and Rest Api courses. 
 
 ## Goals
 * Ezgi wants to share her experience about OOP in the online learning platform
@@ -47,7 +49,7 @@
 ![Course statistics](https://user-images.githubusercontent.com/49256548/159708962-90855e5d-86b6-4d7e-9b21-345a81b07491.png)
 
 10. She sees a page which name is performance overview. 
-11. She sees some graphs about likes rate, certified studens. She ssees the total number views about the courses she has created.
+11. She sees some graphs about likes rate, certified studens. She sees the total number views about the courses she has created.
 
 
 
