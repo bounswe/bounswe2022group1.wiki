@@ -182,7 +182,8 @@ I studied the following two slides in order to get a perspective about how to ou
 
 <li> Created Communication Channels part of system requirements and other slight changes. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type:Documentation)<\b>  <\li>
 <pre>
-Despite creating communication channels, I realized some of the items are missing in the guest user under requirements. So, I added them in order to make it compatible with our guest user scenario and mockup.
+Despite creating communication channels, I realized some of the items are missing in the guest user under requirements.
+So, I added them in order to make it compatible with our guest user scenario and mockup.
 <\pre>
 
 </details>
