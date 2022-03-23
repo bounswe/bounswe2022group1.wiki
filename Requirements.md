@@ -118,11 +118,22 @@
 
  <summary> 1.1.6 Events </summary>
 
+>* 1.1.6.1  Users shall be able to create events by providing the following information:
+>    * online/in-person meeting
+>    * if there's going to be an entrance fee
+>    * amount of the entrance fee
+>    * date and time
+>    * location
+>* 1.1.6.2  Event holders shall be able to edit the related information fields (See 1.1.6.1) of their event. 
+>* 1.1.6.3  Event holders shall be able to cancel or postpone their events.
+
 </details>
 
 <details>
 
  <summary> 1.1.7 Browsing and Searching </summary>
+
+>* 1.1.7.1  Users shall type on the search bar, press enter or click on the search button in order to search for a tag, course, or profile.
 
 </details>
 
