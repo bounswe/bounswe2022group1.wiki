@@ -240,6 +240,9 @@
 >
 > <summary> 1.2.6.2 Forum </summary> 
 >
+>* 1.2.6.2.1 System should support leaving comment for the lecturer.
+>* 1.2.6.2.2 System should support leaving comment for the course.
+>
 >  </details>
 </details>
 
