@@ -150,6 +150,7 @@
  <summary> 1.1.7 Browsing and Searching </summary>
 
 >* 1.1.7.1  Users shall type on the search bar, press enter or click on the search button in order to search for a tag, course, or profile.
+>* 1.1.7.2 Users shall be able to inspect the summary of the course content without enrolling in them. 
 
 </details>
 
