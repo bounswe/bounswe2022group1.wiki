@@ -83,8 +83,7 @@
 
 4- Website warns him to register before continuing.
 
-![enrolled course](https://user-images.githubusercontent.com/46002371/159748816-706b2524-a200-489d-8dca-b86b72b399ea.png)
-
+![Guest](https://user-images.githubusercontent.com/46002371/159750469-80ccbe2d-abd4-49d4-9f5e-fb2c00189787.png)
 
 5- He then registers to the website.
 
