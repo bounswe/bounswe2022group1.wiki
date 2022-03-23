@@ -200,6 +200,13 @@
 
  <summary> 1.2.5 Annotations </summary>
 
+>
+>* 1.2.5.1 System shall support creating annotation on the screen.
+>* 1.2.5.2 System shall support to add text or images to the annotation.
+>* 1.2.5.3 System shall create hyperlink in the annotation if given text is a link.
+>
+
+
 </details>
 
 <details>
