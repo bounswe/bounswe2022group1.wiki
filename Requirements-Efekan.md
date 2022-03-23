@@ -3,8 +3,8 @@
  <summary> 1.1.3 Guest </summary>
 
 >* 1.1.3.1 Guest user shall be able to use the search feature and look for courses.
->* 1.1.3.1 Guest user shall be able to see title and brief contents of a course. 
->* 1.1.3.2 Guest user shall sign up and create an account to enroll a course and see the full content. 
+>* 1.1.3.2 Guest user shall be able to see title and brief contents of a course. 
+>* 1.1.3.3 Guest user shall sign up and create an account to enroll a course and see the full content. 
 ></details>
 
 <details>
