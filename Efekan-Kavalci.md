@@ -1,3 +1,6 @@
+<img src="https://user-images.githubusercontent.com/56485487/159777810-7f813b5e-e969-42a8-bcbb-f5cbafbbecfa.jpeg" width="200"/>
+ 
+# About me
 Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is minoring in computer engineering, at Boğaziçi University. This is my personal page. My motivation for doing a minor in CmpE is to apply machine learning techniques to chemical engineering related topics. I took the machine learning course CmpE462  last year, and did a sentiment analysis project about IMDb movie reviews. I use Python, C++ and MATLAB for my projects.
 
 # Contact
