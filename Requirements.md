@@ -165,12 +165,12 @@
 
 <summary> 1.2.1 Searching </summary>
 
->* 1.2.1.1 A user shall search any topic with the search box in top of the page.
+>* 1.2.1.1 A user shall be able to search any topic with the search box in top of the page.
 >* 1.2.1.2 Results of the search will be in order based on section 1.2.3 in [Requirements](https://github.com/bounswe/bounswe2022group1/wiki/Requirements).
 >* 1.2.1.3 Searching shall be based on semantic searching.
 >* 1.2.1.4 Courses shall be searched in search bar of search page.
->* 1.2.1.5 Users shall be searched. 
->* 1.2.1.6 Courses that user enrolled shall be searched.
+>* 1.2.1.5 Users shall be able to be searched. 
+>* 1.2.1.6 Courses that a user is enrolled shall be searched.
 
 
 
