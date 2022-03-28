@@ -60,3 +60,19 @@ I mostly spend my time outside with friend, i also love playing computer games a
 
 
 </details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended p.s for meeting. | 2h | Meeting |
+| Attended class and ps | 2h | Lecture |
+| Summarized w3c annotation | 1h | Study |
+
+### Weekly Effort:
+* We have attended ps session for meeting and asked questions about scenarios.
+
+
+</details>
