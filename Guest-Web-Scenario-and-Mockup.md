@@ -1,4 +1,5 @@
 # Guest Web Scenario and Mockup
+![69639132151419b7bae32c1ca138f053](https://user-images.githubusercontent.com/62199007/160880748-db587d6b-dce6-4e69-b71c-39763052007e.jpg)
 
 ## **Persona**
 
