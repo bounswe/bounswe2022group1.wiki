@@ -47,4 +47,24 @@ I'm a senior computer engineering student at Bogazici University. This semester 
 
 </details>
 
+<details>
+  <summary>Week 4</summary>
+
+   |Task|Duration|Type|
+  |----|---------|----------|
+  |Attend the meeting (PS)|1h40m|Meeting|
+  |Correcting some requirements, adding references to the requirements as Acceptance Criteria|5m|Documentation|
+
+</details>
+
+<details>
+  <summary>Week 5</summary>
+
+   |Task|Duration|Type|
+  |----|---------|----------|
+  |Attend the meeting (PS)|1h50m|Meeting|
+  |Typing, editing, and uploading of the meeting notes|50m|Documentation|
+
+</details>
+
 
