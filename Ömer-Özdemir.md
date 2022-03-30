@@ -169,13 +169,13 @@ I studied the following two slides in order to get a perspective about how to ou
 
 <li> Created illustrations of member user scenerio on Canva. <b>&nbsp;&nbsp;&nbsp;(Duration: 3 hour, Type:Documentation)<\b>  <\li>
 <pre>
-(Related issue)[https://github.com/bounswe/bounswe2022group1/issues/73]
+<a href=https://github.com/bounswe/bounswe2022group1/issues/73>Related issue</a>
 <\pre>
 
 
 <li> Updated member user scenerio and mockup. <b>&nbsp;&nbsp;&nbsp;(Duration: 1.5 hour, Type:Documentation)<\b>  <\li>
 <pre>
-(Related issue)[https://github.com/bounswe/bounswe2022group1/issues/73]
+<a href=https://github.com/bounswe/bounswe2022group1/issues/73>Related issue</a>
 <\pre>
 
 <li> Created Communication Channels part of system requirements and other slight changes. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour, Type:Documentation)<\b>  <\li>
