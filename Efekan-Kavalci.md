@@ -48,3 +48,14 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 * **Details:** I have attended to the meeting at which we decided the outline of the initial requirements. I have written requirements for [3 subsections](https://github.com/bounswe/bounswe2022group1/issues/63#issuecomment-1076495356). I also continued the GDPR search a little bit more and looked for large cases of GDPR violations; I added [three of the cases](https://github.com/bounswe/bounswe2022group1/wiki/GDPR-Rules#3-large-scale-cases-of-gdpr-violations-source-tessian). 
 
 </details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Group Meeting in P.S. | 1.5h | Meeting |
+| Requirement writing | 1h | Documentation |
+
+</details>
