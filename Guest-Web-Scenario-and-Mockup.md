@@ -14,11 +14,8 @@
 5- He is interested in becoming a really good engineer some day.
 
 ## **Story**
-1- He heard that some of his friends are coding.
-
-2- His friends suggest a website to him where he enjoyed learning python.
-
-3- Then, when he goes to home, he enters the website and starts to discover it.
+He heard that some of his friends are coding. Then, His friends suggest a website to him where he enjoyed learning python.
+Then, when he goes to home, he enters the website and starts to discover it.
 
 ## **Preconditions**
 1- User should not be registered in to website or app.
