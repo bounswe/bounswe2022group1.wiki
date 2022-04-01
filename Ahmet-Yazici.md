@@ -76,3 +76,19 @@ I mostly spend my time outside with friend, i also love playing computer games a
 
 
 </details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended p.s  | 2h | Meeting |
+| Attended class  | 2h | Lecture |
+| Studying UML | 1h | Study |
+
+### Weekly Effort:
+* We have attended ps session for meeting and i have checked what uml is.
+
+
+</details>
