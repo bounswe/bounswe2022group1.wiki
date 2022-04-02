@@ -58,5 +58,20 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 | Prepared draft [requirements](https://github.com/bounswe/bounswe2022group1/wiki/Requirements) page with [Efekan](https://github.com/bounswe/bounswe2022group1/wiki/Efekan-Kavalci) and [Ece](https://github.com/bounswe/bounswe2022group1/wiki/Ece-Sarkın)	   | 3h | Task, Documentation |
 | Taught how to edit [requirements](https://github.com/bounswe/bounswe2022group1/wiki/Requirements) page to team members, edited and contributed myself and managed team member's changes on the requirements. My efforts are summarized on this [issue](https://github.com/bounswe/bounswe2022group1/issues/63). | 4.30h | Task, Documentation |
 
+</details>
 
+<details>
+  <summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS in which we discussed our requirements with the customer and adapted our requirements accordingly.   | 1.40h | Meeting |
+| Revised the requirements page one more time and edited typos/misspellings/incorrect English usages.  | 1.20h | Task |
+| Studied system design from the course slides.   | 1.30h | Research |
+| Studied UML design patterns from [here](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/).   | 1h | Research |
+
+
+
+</details>
 
