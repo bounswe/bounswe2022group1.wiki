@@ -77,6 +77,8 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Working on Class Diagram (Specifically on the Note and the Achievement parts) | 3h | Visualization |
 | Research on Class Diagram [(a useful video)](https://www.youtube.com/watch?v=zid-MVo7M-E) [(a useful link)](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/)| 1h | Research |
 | Research on Use Diagram and Sequence Diagram| 3h | Research |
+| Meeting on Class Diagram| 3h | Meeting |
+
 
 </ul>
 </details>
