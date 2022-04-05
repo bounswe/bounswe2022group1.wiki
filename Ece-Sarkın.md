@@ -64,6 +64,7 @@ I'm a senior computer engineering student at Bogazici University. This semester 
   |----|---------|----------|
   |Attend the meeting (PS)|1h50m|Meeting|
   |Typing, editing, and uploading of the meeting notes|50m|Documentation|
+  |Working on the Class Diagram [#90](https://github.com/bounswe/bounswe2022group1/issues/90) and [#91](https://github.com/bounswe/bounswe2022group1/issues/91)|3h10m|Meeting, Task|
 
 </details>
 
