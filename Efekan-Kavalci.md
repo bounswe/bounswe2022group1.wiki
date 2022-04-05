@@ -59,3 +59,19 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 | Requirement writing | 1h | Documentation |
 
 </details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Group Meeting for Class Diagram | 4h | Meeting |
+| Forming Template and Base Use Cases for Use Case Diagram for Group Meeting | 1h | Documentation |
+| UML Research | 3h | Research |
+| Group Meeting for Use Case Diagram | 3h | Meeting |
+
+<img width="389" alt="image" src="https://user-images.githubusercontent.com/56485487/161846514-d932fe3d-7a5a-47bc-9b79-b0c245e5c30b.png">
+
+
+</details>
