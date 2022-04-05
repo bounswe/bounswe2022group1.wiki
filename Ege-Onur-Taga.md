@@ -75,3 +75,19 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 
 </details>
 
+<details>
+  <summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS and held a meeting with peers during the PS.   | 1.50h | Meeting |
+| Studied UML diagrams for the preparation of the class diagram from this [UML Class Diagram Tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/).   | 1h | Research |
+| Studied Use Case Diagram from [this tutorial](https://www.lucidchart.com/pages/uml-use-case-diagram).   | 1.30h | Research |
+| Met with peers and prepared, discussed and taken actions regarding the Class diagram on 05.03.2022  | 4h | Meeting, Task |
+| Met with peers and prepared, discussed and taken actions regarding the Use Case diagram on 06.03.2022  | 4.30h | Meeting, Task |
+
+
+
+</details>
+
