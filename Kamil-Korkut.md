@@ -40,6 +40,8 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 | Researching for W3C Standards. | 3h | Research |
 | Preparing W3C Standards wiki page. | 2h | Documentation |
 | Attending the group meeting for deciding teacher scenario. | 1h | Meeting |
+| Working on mockups. | 1h | Documentation |
+| Working on the requirements page. | 30m | Documentation |
 </details>
 
 <details>
@@ -48,6 +50,5 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 
 | Task | Duration | Type |
 | --- | --- | --- |
-| Working on mockups. | 1h | Documentation |
-| Working on the requirements page. | 30m | Documentation |
+| Studied [UML class diagram](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/) and [use case diagram](https://www.lucidchart.com/pages/uml-use-case-diagram) | 2h | Study |
 </details>
