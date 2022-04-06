@@ -197,7 +197,7 @@ So, I added them in order to make it compatible with our guest user scenario and
 <li> Studied <a href=https://github.com/bounswe/bounswe2022group1/issues/95> UML Class Diagram (Duration: 2 hour, Type:Research)<\a> <\li>
 <pre> <\pre>
 <li> Studied <a href=https://github.com/bounswe/bounswe2022group1/issues/96> UML Use-Case Diagram (Duration: 2 hour, Type:Research)<\a> <\li>
-
+<pre> <\pre>
 
 </details>
 
@@ -211,6 +211,7 @@ So, I added them in order to make it compatible with our guest user scenario and
 <pre> <\pre>
 
 <li> Met with peers and prepared, discussed and taken actions regarding the Use Case diagram on 06.03.2022 (Duration: 4 hour 30 min, Type:Meeting/Task) <\li>
+<pre> <\pre>
 
 </details>
 
