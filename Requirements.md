@@ -86,6 +86,7 @@
 >* 1.1.2.1.2 A user shall be able to upload a profile picture, specify their interests and location.  
 >* 1.1.2.1.3 A user shall be able to follow other users and be followed back. 
 >* 1.1.2.1.4 A user shall be able to see her followers. 
+>* 1.1.2.1.5 A user shall be able to see her courses. 
 ></details>
 >
 >
