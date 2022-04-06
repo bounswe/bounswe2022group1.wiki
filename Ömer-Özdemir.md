@@ -191,8 +191,6 @@ So, I added them in order to make it compatible with our guest user scenario and
 <summary>Week 4</summary>
 
 <li>Attended the PS in which we discussed our requirements with the customer and adapted our requirements accordingly. <b>&nbsp;&nbsp;&nbsp;(Duration: 1 hour 40 min, Type:Meeting)<\b>  <\li>
-<pre>
-<\pre>
 
 <li>Review the course slides. (Duration: 1 hour 30 min, Type:Meeting)<\li>
 
