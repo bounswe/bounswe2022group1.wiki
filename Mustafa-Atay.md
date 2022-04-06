@@ -75,3 +75,20 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 | Initialized diagram pages and linked them [#83](https://github.com/bounswe/bounswe2022group1/issues/83) | 15min |  Documentation |
 | Studied class diagrams from this [tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/)| 1h | Research |
 </details>
+
+
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended PS meeting   | 1.40h | Meeting |
+| Made a research about chart drawing applications and created a template for class diagram using Lucidchart [(#88)](https://github.com/bounswe/bounswe2022group1/issues/88)| 30min | Research |
+| Created a simple template for class diagram to bootstrap our discussion [(#86)](https://github.com/bounswe/bounswe2022group1/issues/86)| 1h | Brainstorming |
+| Attended a meeting with peers, discussed and created class diagram on 05.03.2022 | 4h | Meeting |
+| Studied use case diagrams from [this tutorial](https://www.lucidchart.com/pages/uml-use-case-diagram)| 1h | Research |
+| Attended a meeting with peers, discussed and created use case diagram on 06.03.2022 | 4.5h | Meeting |
+| Reviewed some issues of my peers, fixed some minor mistakes | 30min | Review |
+</details>
