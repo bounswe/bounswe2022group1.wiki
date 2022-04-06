@@ -57,10 +57,21 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 | Task | Duration | Type |
 | --- | --- | --- |
 | Attended the weekly meeting on Zoom. Discussed the weekly topic and got tasks.  | 1.40h | Meeting |
-| Researched GDPR Rules and added to [GDPR Rules Page](https://github.com/bounswe/bounswe2022group1/wiki/GDPR-Rules). | 3h | Research, Documenation |
+| Researched GDPR Rules and added to [GDPR Rules Page](https://github.com/bounswe/bounswe2022group1/wiki/GDPR-Rules). | 3h | Research, Documentation |
 | Updated member user scenerio and mockup | 1.5h | Brainstorming, Documentation |
 | Created illustrations of member user scenerio on Canva | 3h | Design |
 | Studied about mockups and scenerios | 1h | Research |
 | Created searching part of system requirements | 1h | Reserach |
 | Created [W3C Standards page](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Standarts) and linked it. | 15m | Documentation |
+</details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended PS meeting   | 1.40h | Meeting |
+| Initialized diagram pages and linked them [#83](https://github.com/bounswe/bounswe2022group1/issues/83) | 15min |  Documentation |
+| Studied class diagrams from this [tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/)| 1h | Research |
 </details>
