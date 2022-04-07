@@ -81,7 +81,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Meeting on Use Case Diagram | 2h | Meeting |
 | Research on Sequence Diagram | 1.5h | Research |
 | Completed 2 Sequence Diagram | 2h | Work |
-| Found the errors #117 #118 #124 and solved them | 2h | Check-Fix |
+| Found the errors [#117](https://github.com/bounswe/bounswe2022group1/issues/117) [#118](https://github.com/bounswe/bounswe2022group1/issues/118) [#124](https://github.com/bounswe/bounswe2022group1/issues/124) and solved them | 2h | Check-Fix |
 
 </ul>
 </details>
