@@ -194,9 +194,9 @@ So, I added them in order to make it compatible with our guest user scenario and
 <pre> <\pre>
 <li>Review the course slides. (Duration: 1 hour 30 min, Type:Meeting)<\li>
 <pre> <\pre>
-<li> Studied <a href=https://github.com/bounswe/bounswe2022group1/issues/95> UML Class Diagram (Duration: 2 hour, Type:Research)<\a> <\li>
+<li> Studied <a href=https://github.com/bounswe/bounswe2022group1/issues/95> UML Class Diagram</a> (Duration: 2 hour, Type:Research) <\li>
 <pre> <\pre>
-<li> Studied <a href=https://github.com/bounswe/bounswe2022group1/issues/96> UML Use-Case Diagram (Duration: 2 hour, Type:Research)<\a> <\li>
+<li> Studied <a href=https://github.com/bounswe/bounswe2022group1/issues/96> UML Use-Case Diagram </a> (Duration: 2 hour, Type:Research) <\li>
 <pre> <\pre>
 
 </details>
