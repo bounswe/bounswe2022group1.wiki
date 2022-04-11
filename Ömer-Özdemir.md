@@ -213,6 +213,9 @@ So, I added them in order to make it compatible with our guest user scenario and
 <li> Met with peers and prepared, discussed and taken actions regarding the Use Case diagram on 06.03.2022 (Duration: 4 hour 30 min, Type:Meeting/Task) <\li>
 <pre> <\pre>
 
+<li> Watched <a href=https://www.youtube.com/watch?v=5FtHfWS6Avc&list=PLh9ECzBB8tJOS7WQKdeUaAa5fmPLYAouD&index=7&ab_channel=BilgisayarKavramlari>a UML video</a> on youtube </li>
+<pre> </pre>
+
 </details>
 
 <details>
