@@ -52,3 +52,22 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 | --- | --- | --- |
 | Studied [UML class diagram](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/) and [use case diagram](https://www.lucidchart.com/pages/uml-use-case-diagram) | 2h | Study |
 </details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended lecture and ps. | 4h | Lecture |
+</details>
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Studied sequence diagrams. | 3h | Study |
+| I have prepared the sequence diagram for taking a note. | 1h30m | Task |
+</details>
