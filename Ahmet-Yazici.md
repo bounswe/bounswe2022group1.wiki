@@ -50,7 +50,7 @@ I mostly spend my time outside with friend, i also love playing computer games a
 
 | Task | Duration | Type |
 | --- | --- | --- |
-| Attended our second meeting. Reviewed our past issues and customer questions. | 2h | Meeting |
+| Attended our third meeting. Reviewed our past issues and customer questions. | 2h | Meeting |
 | Attended class and ps | 4h | Lecture |
 | Researched w3c annotation. | 1h | Research |
 | Reading and understanding the new paper given by professor. | 20m | Research |
