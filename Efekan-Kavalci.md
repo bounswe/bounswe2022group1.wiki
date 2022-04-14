@@ -77,3 +77,16 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 
 
 </details>
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Group Meeting in P.S. | 45min | Meeting |
+
+
+
+
+</details>
