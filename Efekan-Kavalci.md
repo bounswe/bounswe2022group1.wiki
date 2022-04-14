@@ -85,6 +85,9 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 | Task | Duration | Type |
 | --- | --- | --- |
 | Group Meeting in P.S. | 45min | Meeting |
+| Sequence Diagram Preparation & Related Modifications in UML | 3h | Documentation |
+| Group Meeting for Milestone 1 | 1h | Meeting |
+
 
 
 
