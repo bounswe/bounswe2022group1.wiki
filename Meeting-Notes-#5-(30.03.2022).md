@@ -28,3 +28,5 @@
 | 1  |   Ece Sarkın     |   Uploading meeting notes of this meeting and last meeting  |     30/03/2022 11.59 PM    |
 | 2  |   Ece Sarkın | Change requirements 1.1.6 such that it becomes a single sentence, separated by commas and without the bullet points. | 30/03/2022 11.59 PM |
 | 3  |   Ömer Özdemir      |  Editing the persona of the Guest Mode Scenario. A picture of Brad Pitt needs to be added, and numbers at the persona section will be removed  |     30/03/2022 11.59 PM    |
+| 4  |   Harun ERKURT      |  Researched the tools to create diagrams |     30/03/2022 11.59 PM    |
+
