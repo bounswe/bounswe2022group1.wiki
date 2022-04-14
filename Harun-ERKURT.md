@@ -68,12 +68,28 @@ Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I 
 </details>
 <details>
   <summary>Week 4</summary>
-
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS in which we discussed our requirements with the customer and adapted our requirements accordingly.   | 1.40h | Meeting |
+| Revised the requirements page one more time and added non-funtional requirements with Kadir  | 1.20h | Task |
+| Studied system design from the course slides.   | 2h | Research |
+| Studied UML design patterns from [here](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/).   | 1h | Research |
 </details>
+
 <details>
   <summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS and held a meeting with peers during the PS.   | 1.50h | Meeting |
+| Studied UML diagrams for the preparation of the class diagram from this [UML Class Diagram Tutorial](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/).   | 1h | Research |
+| Studied Use Case Diagram from [this tutorial](https://www.lucidchart.com/pages/uml-use-case-diagram).   | 1.30h | Research |
+| Met with peers and prepared, discussed and taken actions regarding the Class diagram on 05.04.2022  | 4h | Meeting, Task |
+| Met with peers and prepared, discussed and taken actions regarding the Use Case diagram on 06.04.2022  | 4h | Meeting, Task |
 
 </details>
+
 <details>
   <summary>Week 6</summary>
 
