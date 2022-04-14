@@ -21,7 +21,6 @@
  ### Requirements
 * [Glossary & Requirements](https://github.com/bounswe/bounswe2022group1/wiki/Requirements)
 * [Fundamental Features](https://github.com/bounswe/bounswe2022group1/wiki/Fundamental-Features-of-the-Project)
-* [Use Cases](https://github.com/bounswe/bounswe2022group1/wiki/Use-Cases)
  ### Research Topics
 * [Semantic Search](https://github.com/bounswe/bounswe2022group1/wiki/Semantic-Search)
 * [GDPR Rules](https://github.com/bounswe/bounswe2022group1/wiki/GDPR-Rules)
