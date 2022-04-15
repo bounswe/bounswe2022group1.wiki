@@ -30,6 +30,7 @@ I play video games and listen music in my spare time.
 | Attended weekly meeting. Discussion about issues and the new project. | 2h | Meeting |
 | I checked the project description. | 1h | Research |
 | Research over similar projects. | 2h | Research |
+| I studied git basics from [A Brief Information about Git](https://github.com/bounswe/bounswe2022group1/wiki/A-brief-information-about-Git). | 2h | Research |
 
 </details>
 
