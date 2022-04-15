@@ -26,3 +26,5 @@ Will be updated when all diagrams are done.
 ## Retrieving Statistics 
 ![Sequence diagram-2](https://user-images.githubusercontent.com/42147612/163548957-e7ded1a6-9a21-43e0-a009-6266c65b4b3b.png)
 
+## Create Course
+<img width="693" alt="Ekran Resmi 2022-04-15 17 21 55" src="https://user-images.githubusercontent.com/49256548/163582343-4516b309-55f4-4be0-8799-27c41b97bd4d.png">
