@@ -81,6 +81,9 @@ I'm a senior computer engineering student at Bogazici University. This semester 
   |Sequence diagram: follow user [#132](https://github.com/bounswe/bounswe2022group1/issues/132) |2h|Task|
   |Preparing RAM for the Milestone 1 Report [#141](https://github.com/bounswe/bounswe2022group1/issues/141) |3h|Task|
   |Reviewed some of my peers' issues: [#109](https://github.com/bounswe/bounswe2022group1/issues/109), [#137](https://github.com/bounswe/bounswe2022group1/issues/137) |30m|Task|
+  |Wrote down the summary of work done by me [#143](https://github.com/bounswe/bounswe2022group1/issues/143) |1h40m|Documentation|
+
+
 
 </details>
 
