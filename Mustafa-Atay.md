@@ -92,3 +92,17 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 | Attended a meeting with peers, discussed and created use case diagram on 06.03.2022 | 4.5h | Meeting |
 | Reviewed some issues of my peers, fixed some minor mistakes | 30min | Review |
 </details>
+
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended PS meeting   | 1.40h | Meeting |
+| Created Sequence Diagram for "Searching Courses" [(#137)](https://github.com/bounswe/bounswe2022group1/issues/137)| 2h | Task |
+| Created title page of Milestone1 Report [(#138)](https://github.com/bounswe/bounswe2022group1/issues/138)| 1h | Documentation |
+| Made a meeting with @ecesrkn and prepared responsibility assignment matrix (RAM) [(#141)](https://github.com/bounswe/bounswe2022group1/issues/141) | 3h | Meeting, Task |
+| Wrote my summary of work done part of Milestone1 Report [(#144)](https://github.com/bounswe/bounswe2022group1/issues/144) | 1h | Documentation |
+</details>
