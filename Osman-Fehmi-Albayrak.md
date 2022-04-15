@@ -83,5 +83,6 @@ I play video games and listen music in my spare time.
 | Prepared Sequence Diagram for "Sign up". | 2h | Task |
 | Wrote my summary of work done part of Milestone1 Report | 1.30h | Documentation |
 | Prepared Project Plan for Milestone 1 with some of my team members. | 5h | Task |
+| Introduced Project Repository for Milestone 1 with my team member. | 2h | Documentation |
 
 </details>
