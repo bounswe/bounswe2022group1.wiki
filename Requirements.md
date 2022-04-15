@@ -140,12 +140,7 @@
 
  <summary> 1.1.6 Events </summary>
 
->* 1.1.6.1  Users shall be able to create events by providing the following information:
->    * online/in-person meeting
->    * if there's going to be an entrance fee
->    * amount of the entrance fee
->    * date and time
->    * location
+>* 1.1.6.1  Users shall be able to create events by providing the information on whether the meeting is online/in-person, whether there's going to be an entrance fee, amount of the entrance fee, date, time, and location.
 >* 1.1.6.2  Event holders shall be able to edit the related information fields (See 1.1.6.1) of their event. 
 >* 1.1.6.3  Event holders shall be able to cancel or postpone their events.
 
