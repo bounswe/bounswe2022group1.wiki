@@ -28,7 +28,30 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 [Meeting #5.1 (01.04.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%235.1-(01.04.2022))  
 [Meeting #6 (14.04.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%236-(14.04.2022))  
 
+## Communication Plan
+You can see the details of our communication plan by clicking [this link](https://github.com/bounswe/bounswe2022group1/wiki/Communication-Plan)
 
+## Requirements
+* [Requirements](https://github.com/bounswe/bounswe2022group1/wiki/Requirements)
+* [Fundamental Features](https://github.com/bounswe/bounswe2022group1/wiki/Fundamental-Features-of-the-Project)
 
-## Favorite Github Repositories
-You can follow this [link](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories).
+## Research
+* [Semantic Search](https://github.com/bounswe/bounswe2022group1/wiki/Semantic-Search)
+* [GDPR Rules](https://github.com/bounswe/bounswe2022group1/wiki/GDPR-Rules)
+* [KVKK Rules](https://github.com/bounswe/bounswe2022group1/wiki/KVKK-Rules)
+* [W3C Web Annotation Data Model](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Web-Annotation-Data-Model)
+* [W3C Standarts](https://github.com/bounswe/bounswe2022group1/wiki/W3C-Standarts)
+* [W3C GeoInfo](https://github.com/bounswe/bounswe2022group1/wiki/W3C-GeoInfo)
+* Git Related
+  * [A brief information about Git](https://github.com/bounswe/bounswe2022group1/wiki/A-brief-information-about-Git)
+  * [Favorite Github Repositories](https://github.com/bounswe/bounswe2022group1/wiki/Favorite-Github-Repositories)
+
+## Scenarios & Mockups
+* [User Mode](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup)
+* [Teacher Mode](https://github.com/bounswe/bounswe2022group1/wiki/Teacher-User-Web-Scenario-and-Mockup)
+* [Guest Mode](https://github.com/bounswe/bounswe2022group1/wiki/Guest-Web-Scenario-and-Mockup)
+
+## Diagrams
+* [Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
+* [Use Case Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)
+* [Sequence Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)
