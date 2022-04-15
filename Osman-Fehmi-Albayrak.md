@@ -47,3 +47,15 @@ I play video games and listen music in my spare time.
 | Prepared a page about [W3C GeoInfo](https://github.com/bounswe/bounswe2022group1/wiki/W3C-GeoInfo) to inform others too. | 2h | Task |
 
 </details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Research over class diagrams. | 2h | Research |
+| Research over use case diagrams. | 2h | Research |
+| Research over use sequence diagrams. | 2h | Research |
+
+</details>
