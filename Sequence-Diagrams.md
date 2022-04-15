@@ -1,4 +1,3 @@
-Will be updated when all diagrams are done.
 ## Login 
 <img width="832" alt="kadirgokhan" src="https://user-images.githubusercontent.com/56485487/163564571-b03c07f4-4581-42d2-9602-91cb842282da.png">
 
