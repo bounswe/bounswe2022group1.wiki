@@ -45,10 +45,10 @@
 * [Use Case Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)
 
 
-## Project Plan
+### Project Plan
 * [Project Libre File]()
 
-## RAM
+### RAM
 * [Responsibility Assignment Matrix]()
 
 ***
