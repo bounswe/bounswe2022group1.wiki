@@ -68,6 +68,11 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Search and add non-functional requirements | 3h | Documentation |
 </ul>
 </details>
+
+
+
+
+<details>
 <summary>Week 4</summary>
 <ul>
 
@@ -86,6 +91,27 @@ When it comes to talk about the interests, if you call me in the time between Se
 </ul>
 </details>
 
+
+
+<details>
+<summary>Week 5</summary>
+<ul>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Regular class + PS hours | 4h | Watching |
+| Research on UML(a useful [link](https://tr.wikipedia.org/wiki/UML)) | 3h | Visualization |
+| Watching a [video](https://www.youtube.com/watch?v=WnMQ8HlmeXc) about UML  | 3h | Research |
+| Meeting on how to make Milestone 1  | 2h | Meeting |
+| Created sequence diagrams #120, #121 | 2h | Documentation |
+| Arranged notes on Meeting about Milestone 1 | 1h | Documentation |
+| Comunication Plan on Milestone 1 | 4h | Documentation |
+
+
+</ul>
+</details>
+
+</ul>
 
 
 
