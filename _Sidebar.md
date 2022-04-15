@@ -48,7 +48,7 @@
 ### Project Plan
 * [Project Libre File]()
 
-### RAM
+### RAM
 * [Responsibility Assignment Matrix]()
 
 ***
