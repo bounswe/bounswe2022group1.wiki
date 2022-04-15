@@ -1,1 +1,1 @@
-![UML class - main_page-0001](https://user-images.githubusercontent.com/62199007/163495166-4f2cd31b-873f-42d4-bd19-60723a27f62d.jpg)
+![UML class - main](https://user-images.githubusercontent.com/62199007/163495542-becf1d67-efe1-43be-bb66-f2de37db0b56.png)
