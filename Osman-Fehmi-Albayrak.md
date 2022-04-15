@@ -59,3 +59,16 @@ I play video games and listen music in my spare time.
 | Research over use sequence diagrams. | 2h | Research |
 
 </details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended P.S. and discussed with my team members. | 1.50h | Meeting | 
+| Attended meeting on Class Diagram, and prepared. | 3h | Meeting, Task |
+| Attended meeting on Use Case Diagram, and prepared. | 2h | Meeting, Task |
+| Research over use sequence diagrams. | 2h | Research |
+
+</details>
