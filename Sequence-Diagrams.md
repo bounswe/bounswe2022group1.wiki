@@ -1,7 +1,7 @@
 Will be updated when all diagrams are done.
 ## Login 
 ## Logout 
-![image](https://user-images.githubusercontent.com/62199007/163494793-821b8503-87d8-4f58-a971-c219fed8685e.png)
+![image](https://user-images.githubusercontent.com/62199007/163557405-9ed412b5-003e-4473-b528-718a3978bc6c.png)
 ## Sign Up
 ## Follow User
 ## Searching Courses
