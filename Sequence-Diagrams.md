@@ -3,9 +3,17 @@ Will be updated when all diagrams are done.
 ## Logout 
 ![image](https://user-images.githubusercontent.com/62199007/163557405-9ed412b5-003e-4473-b528-718a3978bc6c.png)
 ## Sign Up
+![osmanalbayrak](https://user-images.githubusercontent.com/56485487/163563686-dd3d3281-deaa-48eb-865b-8c5b64ccf187.png)
+
 ## Follow User
+![ecesarkin](https://user-images.githubusercontent.com/56485487/163563647-2f0b9b29-7975-4cc4-89f9-4c60f4945b1d.png)
+
 ## Searching Courses
+![mustafaatay](https://user-images.githubusercontent.com/56485487/163563618-370cf1dd-d85a-4a51-b982-1b8eccf424bf.png)
+
 ## Enrollment in Course
+![ahmetyazici](https://user-images.githubusercontent.com/56485487/163563543-f62cd0bf-28cc-4566-96cb-d2bebf3d4934.png)
+
 ## Creating Subject on Forum
 ![efekankavalci](https://user-images.githubusercontent.com/56485487/163553132-ee2aa801-fa99-4edd-96bd-032d00257c84.png)
 
