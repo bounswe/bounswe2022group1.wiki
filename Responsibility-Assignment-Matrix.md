@@ -1,1 +1,1 @@
-Will be updated
+Responsibility Assignment Matrix can be reached trough this [link](https://docs.google.com/spreadsheets/d/1jIVuSU-u8po3wn22pMUTEkHA2WL4e1T8ytSm-51tT-w/edit#gid=0).
