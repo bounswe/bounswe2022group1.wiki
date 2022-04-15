@@ -44,7 +44,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)
 
-### Milestones
+ ### Mockups and Scenarios
 * [Milestone 1](https://github.com/bounswe/bounswe2022group1/wiki/Milestone-1)
 
 ### Project Plan
@@ -52,6 +52,9 @@
 
 ### RAM
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2022group1/wiki/Responsibility-Assignment-Matrix)
+
+### Milestones
+* [Milestone 1]()
 
 ***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
