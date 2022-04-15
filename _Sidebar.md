@@ -44,7 +44,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)
 
- ### Mockups and Scenarios
+### Milestones
 * [Milestone 1](https://github.com/bounswe/bounswe2022group1/wiki/Milestone-1)
 
 ### Project Plan
