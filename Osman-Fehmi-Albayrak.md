@@ -17,14 +17,32 @@ I play video games and listen music in my spare time.
 | --- | --- | --- |
 | Created my personal wiki page. | 20m | Documentation |
 | Searched for my favorite GitHub repository. | 1h | Research |
+| Added my favorite GitHub repository. | 45h | Task |
 
 </details>
 
 <details>
-<summary>Week 1</summary>
+<summary>Week 2</summary>
 <br>
 
 | Task | Duration | Type |
 | --- | --- | --- |
-| Created my personal wiki page. | 20m | Documentation |
-| Searched for my favorite GitHub repository. | 1h | Research |
+| Attended weekly meeting. Discussion about issues and the new project. | 2h | Meeting |
+| I checked the project description. | 1h | Research |
+| Research over similar projects. | 2h | Research |
+
+</details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended weekly meeting. Discussion about scenarios and mockups. | 1.40h | Meeting |
+| Research over fundamentals of scenarios and mockups. | 2h | Research |
+| Prepared teacher scenario and mockup with my team members. | 4h | Task |
+| Research over W3C GeoInfo. | 2h | Research |
+| Prepared a page about [W3C GeoInfo](https://github.com/bounswe/bounswe2022group1/wiki/W3C-GeoInfo) to inform others too. | 2h | Task |
+
+</details>
