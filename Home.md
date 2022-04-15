@@ -55,3 +55,9 @@ You can see the details of our communication plan by clicking [this link](https:
 * [Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)
 * [Sequence Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)
+
+## Project Plan
+* [Project Libre File]()
+
+## RAM
+* Responsibility Assignment Matrix()
