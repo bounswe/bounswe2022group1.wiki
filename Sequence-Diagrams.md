@@ -28,3 +28,6 @@ Will be updated when all diagrams are done.
 
 ## Create Course
 <img width="693" alt="Ekran Resmi 2022-04-15 17 21 55" src="https://user-images.githubusercontent.com/49256548/163582343-4516b309-55f4-4be0-8799-27c41b97bd4d.png">
+
+## Create Event
+<img width="842" alt="Ekran Resmi 2022-04-15 17 22 08" src="https://user-images.githubusercontent.com/49256548/163582758-9d2de4ff-03fe-404d-8cf1-98849af39925.png">
