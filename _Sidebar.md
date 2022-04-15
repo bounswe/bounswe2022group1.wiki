@@ -45,6 +45,12 @@
 * [Use Case Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)
 
 
+## Project Plan
+* [Project Libre File]()
+
+## RAM
+* [Responsibility Assignment Matrix]()
+
 ***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
 * [Meeting #1](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231-(03.03.2022))
