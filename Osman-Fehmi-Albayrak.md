@@ -18,6 +18,8 @@ I play video games and listen music in my spare time.
 | Created my personal wiki page. | 20m | Documentation |
 | Searched for my favorite GitHub repository. | 1h | Research |
 
+</details>
+
 <details>
 <summary>Week 1</summary>
 <br>
