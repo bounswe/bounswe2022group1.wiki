@@ -70,4 +70,17 @@ I'm a senior computer engineering student at Bogazici University. This semester 
 
 </details>
 
+<details>
+  <summary>Week 6</summary>
+
+   |Task|Duration|Type|
+  |----|---------|----------|
+  |Attended the meeting (PS)|1h30m|Meeting|
+  |Attended the meeting for Milestone report 1|1h10m|Meeting|
+  |Taking notes and uploading them [#142](https://github.com/bounswe/bounswe2022group1/issues/142) |1h|Documentation, Task|
+  |Sequence diagram: follow user [#132](https://github.com/bounswe/bounswe2022group1/issues/132) |2h|Task|
+  |Preparing RAM for the Milestone 1 Report [#141](https://github.com/bounswe/bounswe2022group1/issues/141) |3h|Task|
+  |Reviewed some of my peers' issues: [#109](https://github.com/bounswe/bounswe2022group1/issues/109), [#137](https://github.com/bounswe/bounswe2022group1/issues/137) |30m|Task|
+
+</details>
 
