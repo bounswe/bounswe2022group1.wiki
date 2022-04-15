@@ -8,3 +8,4 @@ Will be updated when all diagrams are done.
 ## Enrollment in Course
 ## Creating Subject on Forum
 ## Taking a Note
+<img width="792" alt="352" src="https://user-images.githubusercontent.com/73702922/163540264-7c97ac0d-11bd-4ee6-94a6-d9bfd0306cdc.png">
