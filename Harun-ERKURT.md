@@ -68,9 +68,11 @@ Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I 
 </details>
 <details>
   <summary>Week 4</summary>
+<br>
+
 | Task | Duration | Type |
 | --- | --- | --- |
-| Attended the PS in which we discussed our requirements with the customer and adapted our requirements accordingly.   | 1.40h | Meeting |
+| Attended the PS in which we discussed our requirements with the customer and adapted our requirements accordingly. | 1.40h | Meeting |
 | Revised the requirements page one more time and added non-funtional requirements with Kadir  | 1.20h | Task |
 | Studied system design from the course slides.   | 2h | Research |
 | Studied UML design patterns from [here](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/uml-class-diagram-tutorial/).   | 1h | Research |
