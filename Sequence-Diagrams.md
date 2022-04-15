@@ -9,3 +9,8 @@ Will be updated when all diagrams are done.
 ## Creating Subject on Forum
 ## Taking a Note
 <img width="792" alt="352" src="https://user-images.githubusercontent.com/73702922/163540264-7c97ac0d-11bd-4ee6-94a6-d9bfd0306cdc.png">
+
+
+## Retrieving Statistics 
+![Sequence diagram-2](https://user-images.githubusercontent.com/42147612/163548957-e7ded1a6-9a21-43e0-a009-6266c65b4b3b.png)
+
