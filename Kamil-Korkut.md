@@ -70,4 +70,5 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 | --- | --- | --- |
 | Studied sequence diagrams. | 3h | Study |
 | I have prepared the sequence diagram for taking a note. | 1h30m | Task |
+| I have prepared my part of the work done part in the milestone 1 report.| 2h | Documentation/Task |
 </details>
