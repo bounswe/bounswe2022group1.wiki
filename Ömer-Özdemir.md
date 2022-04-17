@@ -224,7 +224,7 @@ So, I added them in order to make it compatible with our guest user scenario and
 <li> Attended the PS and held a meeting with peers during the PS. (Duration: 1 hour 40 min, Type:Meeting) <\li>
 <pre> <\pre>
 
-<li> Created Sequence Diagram for "Logout" <a href=https://github.com/bounswe/bounswe2022group1/issues/128> (#128)</a>. (Duration: 1 hour 40 min, Type:Meeting) <\li>
+<li> Created Sequence Diagram for "Logout" <a href=https://github.com/bounswe/bounswe2022group1/issues/128> (#128)</a>. (Duration: 2 hour, Type:Documentation) <\li>
 <pre> <\pre>
 
 <li> Prepared Project Plan for Milestone 1 with some of my team members. <a href=https://github.com/bounswe/bounswe2022group1/issues/136> (#136)</a>. (Duration: 5 hour, Type:Task) <\li>
