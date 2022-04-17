@@ -220,7 +220,25 @@ So, I added them in order to make it compatible with our guest user scenario and
 
 <details>
 <summary>Week 6</summary>
-This meeting has not done yet.
+
+<li> Attended the PS and held a meeting with peers during the PS. (Duration: 1 hour 40 min, Type:Meeting) <\li>
+<pre> <\pre>
+
+<li> Created Sequence Diagram for "Logout" <a href=https://github.com/bounswe/bounswe2022group1/issues/128> (#128)</a>. (Duration: 1 hour 40 min, Type:Meeting) <\li>
+<pre> <\pre>
+
+<li> Prepared Project Plan for Milestone 1 with some of my team members. <a href=https://github.com/bounswe/bounswe2022group1/issues/136> (#136)</a>. (Duration: 5 hour, Type:Task) <\li>
+<pre> <\pre>
+
+
+<li> Introduced Project Repository for Milestone 1 with my team member.	 <a href=https://github.com/bounswe/bounswe2022group1/issues/139> (#139)</a>. (Duration: 2 hour, Type:Documentation) <\li>
+<pre> <\pre>
+
+<li> Wrote my summary of work done part of Milestone1 Report <a href=https://github.com/bounswe/bounswe2022group1/issues/149> (#149)</a>. (Duration: 2 hour, Type:Documentation) <\li>
+<pre> <\pre>
+
+
+
 </details>
 
 <details>
