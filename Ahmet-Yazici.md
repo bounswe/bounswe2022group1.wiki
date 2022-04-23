@@ -121,3 +121,17 @@ I mostly spend my time outside with friend, i also love playing computer games a
 * Attended weekly meeting, met for 4 different meetings for sequence diagram, project plan, class diagram, use case diagram.
 
 </details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended p.s  | 2h | Meeting |
+| Attended class  | 2h | Lecture |
+
+### Weekly Effort:
+* We did not have meeting, just listened to lecture and p.s .
+
+</details>
