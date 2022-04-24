@@ -88,8 +88,16 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 | Sequence Diagram Preparation & Related Modifications in UML | 3h | Documentation |
 | Group Meeting for Milestone 1 | 1h | Meeting |
 
+</details>
 
+<details>
+<summary>Week 7</summary>
+<br>
 
+| Task | Duration | Type |
+| --- | --- | --- |
+| Participation to P.S. about Git | 2h | Meeting |
+| Research about Git | 2h | Research |
 
 
 </details>
