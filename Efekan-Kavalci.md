@@ -90,8 +90,8 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 | Adding UML Documents to the M1 report and Wiki Page | 1h | Documentation |
 
 
--I added UML documents to the M1 report and wiki pages: [Issue Link](https://github.com/bounswe/bounswe2022group1/issues/165)
--[Link for sequence diagram prepation issue](https://github.com/bounswe/bounswe2022group1/issues/129)
+- I added UML documents to the M1 report and wiki pages: [Issue Link](https://github.com/bounswe/bounswe2022group1/issues/165)
+- [Link for sequence diagram prepation issue](https://github.com/bounswe/bounswe2022group1/issues/129)
 
 </details>
 
