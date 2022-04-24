@@ -91,3 +91,25 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 
 </details>
 
+<details>
+  <summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS and held a meeting with peers during the PS.   | 1.30h | Meeting |
+| Attended the meeting with team members for the milestone 1 preparation.   | 1.10h | Task |
+| Prepared the Sequence Diagram: [Retrieve Statistics](https://github.com/bounswe/bounswe2022group1/issues/145).   | 2h | Task |
+| Prepared the [summary of work done by me](https://github.com/bounswe/bounswe2022group1/issues/147), which was further submitted in the milestone 1 report.  | 2h | Task |
+| Written the executive summary of Milestone 1 report [#162](https://github.com/bounswe/bounswe2022group1/issues/162).   | 2.30h | Task |
+| Prepared the glossary and requirements sections of Milestone 1 report [#162](https://github.com/bounswe/bounswe2022group1/issues/162).   | 1.30h | Task |
+| Made stylistic changes&edits on the Milestone 1 report for further submission.   | 1.30h | Task |
+| Prepared table of contents of the Milestone 1 report.  | 0.30h | Task |
+
+
+
+
+
+
+</details>
+
