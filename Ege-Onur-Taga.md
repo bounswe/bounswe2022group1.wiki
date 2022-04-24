@@ -104,7 +104,7 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 | Written the executive summary of Milestone 1 report [#162](https://github.com/bounswe/bounswe2022group1/issues/162).   | 2.30h | Task |
 | Prepared the glossary and requirements sections of Milestone 1 report [#162](https://github.com/bounswe/bounswe2022group1/issues/162).   | 1.30h | Task |
 | Made stylistic changes&edits on the Milestone 1 report for further submission.   | 1.30h | Task |
-| Prepared table of contents of the Milestone 1 report.  | 0.30h | Task |
+| Prepared the table of contents of the Milestone 1 report.  | 0.30h | Task |
 
 
 
