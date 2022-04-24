@@ -87,6 +87,11 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 | Group Meeting in P.S. | 45min | Meeting |
 | Sequence Diagram Preparation & Related Modifications in UML | 3h | Documentation |
 | Group Meeting for Milestone 1 | 1h | Meeting |
+| Adding UML Documents to the M1 report and Wiki Page | 1h | Documentation |
+
+
+-I added UML documents to the M1 report and wiki pages: [Issue Link](https://github.com/bounswe/bounswe2022group1/issues/165)
+-[Link for sequence diagram prepation issue](https://github.com/bounswe/bounswe2022group1/issues/129)
 
 </details>
 
