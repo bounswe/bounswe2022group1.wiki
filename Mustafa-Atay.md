@@ -106,3 +106,13 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 | Made a meeting with @ecesrkn and prepared responsibility assignment matrix (RAM) [(#141)](https://github.com/bounswe/bounswe2022group1/issues/141) | 3h | Meeting, Task |
 | Wrote my summary of work done part of Milestone1 Report [(#144)](https://github.com/bounswe/bounswe2022group1/issues/144) | 1h | Documentation |
 </details>
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended PS meeting | 1h | Meeting |
+| Studied Django | 3h | Study |
+</details>
