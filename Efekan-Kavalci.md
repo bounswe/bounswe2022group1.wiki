@@ -106,3 +106,15 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 
 
 </details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Installing and trying git | 2h | Preparation |
+| Resarch about APIs | 2h | Research |
+
+
+</details>
