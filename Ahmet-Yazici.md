@@ -149,3 +149,11 @@ I mostly spend my time outside with friend, i also love playing computer games a
 * We did not have meeting, just listened to lecture and p.s .
 
 </details>
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+Holiday
+
+</details>
