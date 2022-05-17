@@ -72,3 +72,15 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 | I have prepared the sequence diagram for taking a note. | 1h30m | Task |
 | I have prepared my part of the work done part in the milestone 1 report.| 2h | Documentation/Task |
 </details>
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the first group meeting of the week. | 1h | Meeting |
+| Studying git. | 2h | Study |
+| Studying django. | 4h | Study |
+| Writing the _teacher my courses_ part of the practice application. | 3h | Task |
+</details>
