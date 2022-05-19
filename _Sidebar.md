@@ -52,6 +52,7 @@
 
 ### Practice App
 * [Glossary&Requirements for Practice App](https://github.com/bounswe/bounswe2022group1/wiki/Glossary-and-Requirements-for-PracticeApp)
+* [Sequence Diagrams for Practice App](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams-for-the-Practice-App)
 
 ### RAM
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2022group1/wiki/Responsibility-Assignment-Matrix)
