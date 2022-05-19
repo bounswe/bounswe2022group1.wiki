@@ -4,3 +4,8 @@
 * ### Specify Preferences:POST - Ege Onur TAĞA
 ![Sequence diagram-practice app-4](https://user-images.githubusercontent.com/42147612/169379621-3fb84d6d-9927-43a7-a8cb-8661e505dd7c.png)
 
+* ### Give Rate:POST - Efekan Kavalci
+![Sequence diagram](https://user-images.githubusercontent.com/56485487/169406273-2bf25528-ef14-42f0-85fa-c596fe918098.jpeg)
+
+
+
