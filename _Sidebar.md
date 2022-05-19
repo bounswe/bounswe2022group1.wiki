@@ -50,6 +50,9 @@
 ### Project Plan
 * [Project Libre File](https://github.com/bounswe/bounswe2022group1/wiki/Project-Libre-File)
 
+### Practice App
+* [Glossary&Requirements for Practice App](https://github.com/bounswe/bounswe2022group1/wiki/Glossary-and-Requirements-for-PracticeApp)
+
 ### RAM
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2022group1/wiki/Responsibility-Assignment-Matrix)
 
