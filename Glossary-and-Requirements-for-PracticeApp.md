@@ -23,6 +23,8 @@
 
 11. **RESTful API:** An architectural style for distributed hypermedia [systems](https://restfulapi.net).
 
+12. **Preferences:** The learning preferences of a student consisting of the topics the student wants to learn and the level that the student wants to learn. 
+
 # Requirements 
 ### 1. Functional Requirements
 ### 1.1 User Requirements
