@@ -94,5 +94,24 @@ Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I 
 
 <details>
   <summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS and held a meeting with peers during the PS.   | 1.30h | Meeting |
+| Attended the meeting with team members for the milestone 1 preparation.   | 2h | Task |
+| Prepared the Sequence Diagrams   | 2h | Task |
+| Prepared the summary of work done by me, which was further submitted in the milestone 1 report.  | 2h | Task |
+| Written the executive summary of Milestone 1 report.   | 2.30h | Task |
+| Prepared the list and status of Deliverables sections of Milestone 1 report.   | 1.30h | Task |
+| Prepared the evaluation of tools sections of Milestone 1 report.   | 4h | Task |
+| Made stylistic changes&edits on the Milestone 1 report for further submission.   | 1.30h | Task |
+| Home wiki page edited   | 1h | Task |
+| Helped organize the entire milestone 1 report  | 3h | Task |
+
+
+
+
+
 
 </details>
