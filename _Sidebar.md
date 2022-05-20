@@ -73,6 +73,7 @@
 * [Meeting #6](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%236-(14.04.2022))
 * 
 * [Meeting #8](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%238-(16.05.2022))
+* [Meeting #9](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%239-(19.05.2022))
 ***
 
 ### Customer Meetings Notes
