@@ -55,6 +55,7 @@
 * [Sequence Diagrams for Practice App](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams-for-the-Practice-App)
 * [Class Diagram for the Practice App](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram-for-the-Practice-App)
 * [Use Case Diagram for the Practice App](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram-for-the-Practice-App)
+* [PracticeApp: API Documentation for Specify Preferences](https://github.com/bounswe/bounswe2022group1/wiki/Practice-App:-API-Documentation-for-Specify-Preferences)
 
 ### RAM
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2022group1/wiki/Responsibility-Assignment-Matrix)
