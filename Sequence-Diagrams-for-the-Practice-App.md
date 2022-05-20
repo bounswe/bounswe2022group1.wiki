@@ -18,4 +18,6 @@
 * ### Student My Courses: POST - Osman Fehmi Albayrak
 ![seq-post](https://user-images.githubusercontent.com/73769340/169602672-03dc22d9-fc3f-4a68-987e-7e529b6fc5de.png)
 
+* ### Teacher Add Course: POST - Ahmet Cemil YAZICI
+![sequence diagram milestone 2](https://user-images.githubusercontent.com/74719781/169603013-c1154802-403f-46ec-adc1-d5b343c5f324.PNG)
 
