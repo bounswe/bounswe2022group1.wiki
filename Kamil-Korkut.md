@@ -82,5 +82,5 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 | Attended the first group meeting of the week. | 1h | Meeting |
 | Studying git. | 2h | Study |
 | Studying django. | 4h | Study |
-| Writing the _teacher my courses_ part of the practice application. | 3h | Task |
+| Writing the _teacher my courses_ part of the practice application, get and post methods, html page and tests | 10h | Task |
 </details>
