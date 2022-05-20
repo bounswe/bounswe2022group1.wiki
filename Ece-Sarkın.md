@@ -87,3 +87,18 @@ I'm a senior computer engineering student at Bogazici University. This semester 
 
 </details>
 
+<details>
+  <summary>Week 7 - Practice App</summary>
+
+   |Task|Duration|Type|
+  |----|---------|----------|
+  |Attended the meetings on May 16 and May 19|5h|Meeting|
+  |Deploying the practice app on my computer and setting up the required tools|2h|Task|
+  |Uploading meeting notes to the Wiki|2h|Documentation|
+  |Writing API Methods for the practice app|3h|Task|
+  
+
+
+
+</details>
+
