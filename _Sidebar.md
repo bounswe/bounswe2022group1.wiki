@@ -46,6 +46,7 @@
 
  ### Mockups and Scenarios
 * [Milestone 1](https://github.com/bounswe/bounswe2022group1/wiki/Milestone-1)
+* [Milestone 2](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/M2-Group_Group2.pdf)
 
 ### Project Plan
 * [Project Libre File](https://github.com/bounswe/bounswe2022group1/wiki/Project-Libre-File)
