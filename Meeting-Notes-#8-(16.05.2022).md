@@ -1,6 +1,6 @@
 ##   * **Date and time:** 16/05/22 06.00PM
   * **Location:** Zoom & Student Lounge
-  * **Duration:** 2 hous
+  * **Duration:** 2 hours
   * **Topic/Reason of Meeting :**  Practice App
 
   ## **Attendees:**
@@ -18,7 +18,7 @@
 
   ## **Agenda:**
   1. Reviewing the code of the practice app
-  2. Setting deadlines for the unfinished parts (UML Charts, tests, project report)
+  2. Setting deadlines for the unfinished parts (Tests, project report)
   3. Deciding on the next meeting date and time
  
  ## **Discussions:**
