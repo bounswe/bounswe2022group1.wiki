@@ -12,3 +12,10 @@
 ![Sequence diagram](https://user-images.githubusercontent.com/56485487/169406273-2bf25528-ef14-42f0-85fa-c596fe918098.jpeg)
 
 
+* ### Student My Courses: GET - Osman Fehmi Albayrak
+![seq-get](https://user-images.githubusercontent.com/73769340/169602626-114a9555-5594-41ba-951d-846a9f77d1c1.png)
+
+* ### Student My Courses: POST - Osman Fehmi Albayrak
+![seq-post](https://user-images.githubusercontent.com/73769340/169602672-03dc22d9-fc3f-4a68-987e-7e529b6fc5de.png)
+
+
