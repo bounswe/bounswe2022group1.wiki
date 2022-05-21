@@ -27,7 +27,7 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 [Meeting #5 (30.03.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%235-(30.03.2022))  
 [Meeting #5.1 (01.04.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%235.1-(01.04.2022))  
 [Meeting #6 (14.04.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%236-(14.04.2022))  
-
+[Meeting #7 (14.04.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%237-(11.05.2022)) 
 [Meeting #8 (16.05.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%238-(16.05.2022))  
 [Meeting #9 (19.05.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%239-(19.05.2022))
 
