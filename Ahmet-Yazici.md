@@ -157,3 +157,19 @@ I mostly spend my time outside with friend, i also love playing computer games a
 Holiday
 
 </details>
+
+<details>
+<summary>Week1 11</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended p.s  | 2h | Meeting |
+| Attended class  | 2h | Lecture |
+| Research over the milestone 2  | 2h | Research |
+| I have worked on milestone 2 teacher_add_course part, i have created html files of student and teacher, view files of student and teacher, and teacher add course function. This took a lot of time considering the new templates i learned.  | 20h | Coding, Studying |
+
+### Weekly Effort:
+* A lot of studying and research took place this week for milestone 2.
+
+</details>
