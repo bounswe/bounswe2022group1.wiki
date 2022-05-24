@@ -109,7 +109,38 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 
 
 
+</details>
+
+
+<details>
+  <summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS.   | 2h | Meeting |
+| Studied WEB development in general and Flask in specific.    | 4h | Task |
+| Studied for the course content.   | 2h | Task |
+
+</details>
+
+
+<details>
+  <summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting where we discussed which web framework to choose for the practice application.  | 2h | Meeting |
+| Read and researched the practice app assignment description.    | 1.30h | Task |
+| Studied for the course content: Implementation-Configuration.   | 3h | Task |
+| Studied Django Framework.   | 3h | Task |
 
 
 </details>
 
+
+
+
+
+</details>
