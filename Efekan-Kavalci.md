@@ -118,3 +118,33 @@ Hello, I am Efekan Kavalci. I am a senior chemical engineering student who is mi
 
 
 </details>
+
+<details>
+<summary>Week 9</summary>
+<br>
+
+Spring Break
+
+
+</details>
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Django research | 5h | Preparation |
+| Resarch about APIs | 2h | Research |
+
+</details>
+
+<details>
+<summary>Week 11</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Practice App | - | Milestone |
+
+</details>
