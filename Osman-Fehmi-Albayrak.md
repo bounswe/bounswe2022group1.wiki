@@ -86,3 +86,51 @@ I play video games and listen music in my spare time.
 | Introduced Project Repository for Milestone 1 with my team member. | 2h | Documentation |
 
 </details>
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+
+</details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+
+</details>
+
+<details>
+<summary>Week 9</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+
+
+</details>
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+
+
+</details>
+
+<details>
+<summary>Week 11</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+
+
+</details>
