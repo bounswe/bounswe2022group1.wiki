@@ -93,6 +93,8 @@ I play video games and listen music in my spare time.
 
 | Task | Duration | Type |
 | --- | --- | --- |
+| Attended P.S. meeting. | 2h | Meeting | 
+| Research over git usage. | 2h | Research | 
 
 </details>
 
@@ -102,16 +104,16 @@ I play video games and listen music in my spare time.
 
 | Task | Duration | Type |
 | --- | --- | --- |
+| Attended P.S. meeting. | 2h | Meeting | 
+| I checked the project description. | 1h | Task |
+| Research over similar projects. | 2h | Research |
 
 </details>
 
 <details>
 <summary>Week 9</summary>
 <br>
-
-| Task | Duration | Type |
-| --- | --- | --- |
-
+Spring break.
 
 </details>
 
@@ -121,7 +123,8 @@ I play video games and listen music in my spare time.
 
 | Task | Duration | Type |
 | --- | --- | --- |
-
+| Learned django framework | 4h | Task |
+| Student my courses page implemented for the practiceapp | 15h | Task |
 
 </details>
 
