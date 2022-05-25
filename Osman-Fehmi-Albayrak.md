@@ -105,6 +105,7 @@ I play video games and listen music in my spare time.
 | Task | Duration | Type |
 | --- | --- | --- |
 | Attended P.S. meeting. | 2h | Meeting | 
+| Attended weekly meeting. Discussion about tools for the practiceapp. | 2h | Meeting |
 | I checked the project description. | 1h | Task |
 | Research over similar projects. | 2h | Research |
 
