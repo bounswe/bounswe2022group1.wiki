@@ -134,6 +134,7 @@ Spring break.
 
 | Task | Duration | Type |
 | --- | --- | --- |
-
+| Prepared Project Plan for Milestone 2 with some of my team members. | 5h | Task |
+| Bug fixes on practiceapp | 2h | Task |
 
 </details>
