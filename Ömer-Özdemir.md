@@ -243,10 +243,22 @@ So, I added them in order to make it compatible with our guest user scenario and
 
 <details>
 <summary>Week 7</summary>
-This meeting has not done yet.
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS.   | 2h | Meeting |
+| Studied Django and Python libraries for practice app   | 4h | Task |
+| Studied for the course content.   | 2h | Task |
+| Attend to the practice.app meeting with team members.   | 2h | Task |
 </details>
 
 <details>
 <summary>Week 8</summary>
-This meeting has not done yet.
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS.   | 2h | Meeting |
+| Implemented practice.app   | 5 days | Task |
+| Studied for the course content.   | 2h | Task |
+| Learned how to use External API, get and post methods   | 2h | Task |
 </details>
