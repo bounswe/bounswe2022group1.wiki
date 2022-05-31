@@ -111,6 +111,53 @@ When it comes to talk about the interests, if you call me in the time between Se
 </ul>
 </details>
 
+<details>
+<summary>Week 6</summary>
+<ul>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Regular class + PS hours | 4h | Watching |
+| (Continue)Research on UML(a useful [link](https://tr.wikipedia.org/wiki/UML)) | 3h | Visualization |
+| Meeting on how to make Milestone 1  | 2h | Meeting |
+| Working on sequence diagrams | 2h | Documentation |
+| Comunication Plan on Milestone 1 | 4h | Documentation |
+
+
+</ul>
+</details>
+
+<details>
+<summary>Week 7</summary>
+<ul>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Regular class + PS hours | 4h | Watching |
+| Learnt Django and Python libraries for practice app | 3h | Learn |
+| Meeting on practice app  | 4h | Meeting |
+| Study API's | 2h | Study |
+
+
+</ul>
+</details>
+
+<details>
+<summary>Week 8</summary>
+<ul>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Regular class + PS hours | 4h | Watching |
+| Writed the practice app | 7h | Work |
+| Writed the tests of the practice app  | 3h | Work |
+| Meetings on practice app | 7h | Meeting |
+| Writed the documentation of the practice app| 5h | Documentation |
+| Arranged notes on Milestone2 | 3h | Documentation |
+
+
+</ul>
+</details>
 </ul>
 
 
