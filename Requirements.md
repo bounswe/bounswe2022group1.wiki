@@ -300,7 +300,7 @@
 >* 2.2.4 Users cannot be able to perform actions without priveleges not defined for them. For example users should not access to data of other users.
 >* 2.2.5 New access tokens should be generated for every user and api endpoints should be protected with access tokens.
 >* 2.2.6 All inputs should be validated in order to mitigate attacks like [SQL injection](https://en.wikipedia.org/wiki/SQL_injection).
-
+>* 2.2.7 Login and Logout user interfaces shoud be hidden.
 </details>
 
 <details>
