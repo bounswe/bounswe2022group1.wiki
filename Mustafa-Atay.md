@@ -116,3 +116,46 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 | Attended PS meeting | 1h | Meeting |
 | Studied Django | 3h | Study |
 </details>
+
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended PS meeting | 2h | Meeting |
+| Attended group meeting and created a TODO list for practice app | 2h | Meeting |
+| Studied more about Django | 1h | Study |
+</details>
+
+
+<details>
+<summary>Week 9</summary>
+<br>
+Spring break.
+</details>
+
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Created code base for practice app | 6h | Coding |
+| Attended group meetings to show how to use code base | 2h | Meeting |
+</details>
+
+
+<details>
+<summary>Week 11</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Improved login, sign up pages of practice app | 3h | Coding |
+| Created unittests for those pages | 2h | Coding |
+| Prepared Milestone 2 individual report | 2h | Documentation |
+| Helped creating Milestone 2 group report | 3h | Documentation |
+</details>
