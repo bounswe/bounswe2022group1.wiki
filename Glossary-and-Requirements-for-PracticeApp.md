@@ -176,7 +176,7 @@
  
 >* 2.2.1 URL endpoints shouldn't be accessible to the guest user. 
 >* 2.2.2 The system should encrypt passwords with [SHA-256](https://en.wikipedia.org/wiki/SHA-2) algorithm using a randomly generated salt. Passwords hashes and the respective salt shall be stored in the database.
->* 2.2.3 Users cannot be able to perform actions without priveleges not defined for them. For example users should not access to data of 
+>* 2.2.3 Users cannot be able to perform actions without priveleges not defined for them. For example users should not access to data of another user.
 
 
 </details>
