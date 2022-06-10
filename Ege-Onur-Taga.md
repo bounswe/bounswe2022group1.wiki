@@ -173,8 +173,6 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 
 | Task | Duration | Type |
 | --- | --- | --- |
-| Attended the lecture.  | 2h | Lecture |
-| Attended the PS.    | 2h | Lecture |
 | Found a wikipedia API, which I will use as an endpoint in the project and learned how to use it.  | 1.30h | Implementation |
 | Implemented the front end of the specify preferences functionality in the practice app.  | 3h | Implementation |
 | Implemented the back-end parts of the API calls, write post and get methods.  | 7h | Implementation |
