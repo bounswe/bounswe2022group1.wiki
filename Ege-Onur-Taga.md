@@ -118,15 +118,16 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 
 | Task | Duration | Type |
 | --- | --- | --- |
+| Attended the lecture.   | 2h | Lecture |
 | Attended the PS.   | 2h | Meeting |
-| Studied WEB development in general and Flask in specific.    | 4h | Task |
+| Studied Web development in general and Flask in specific.    | 4h | Task |
 | Studied for the course content.   | 2h | Task |
 
 </details>
 
 
 <details>
-  <summary>Week 8</summary>
+  <summary>Week 8 - Spring Break</summary>
 <br>
 
 | Task | Duration | Type |
@@ -135,6 +136,63 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 | Read and researched the practice app assignment description.    | 1.30h | Task |
 | Studied for the course content: Implementation-Configuration.   | 3h | Task |
 | Studied Django Framework.   | 3h | Task |
+
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the lecture.  | 2h | Lecture |
+| Attended the PS.    | 2h | Lecture |
+| Practiced git and learned various GitHub functionalities.   | 2h | Task |
+
+</details>
+
+
+
+<details>
+  <summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the lecture.  | 2h | Lecture |
+| Attended the PS.    | 2h | Lecture |
+| Studied Docker and web development basics.   | 4h | Task |
+| Studied API development in general.   | 3h | Task |
+
+</details>
+
+<details>
+  <summary>Week 11 - Practice App</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the lecture.  | 2h | Lecture |
+| Attended the PS.    | 2h | Lecture |
+| Found a wikipedia API, which I will use as an endpoint in the project and learned how to use it.  | 1.30h | Implementation |
+| Implemented the front end of the specify preferences functionality in the practice app.  | 3h | Implementation |
+| Implemented the back-end parts of the API calls, write post and get methods.  | 7h | Implementation |
+| Made a connection with the front end.  | 1h | Implementation |
+| Wrote unit tests | 3h | Implementation |
+| Bug-fixed the project.  | 2h | Bug-fix |
+| Reviewed many codes and pull requests | 5h | Review |
+| Prepared the requirements for the practice application | 2h | Task |
+| Contributed to the use case and class diagrams | 1.30h | Task |
+| Prepared a sequence diagram for the practice app | 1.30h | Task |
+
+
+
+
+
+
+
+
 
 
 </details>
