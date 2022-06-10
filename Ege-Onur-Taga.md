@@ -188,6 +188,7 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 | Prepared the executive summary and requirements, diagrams parts of the milestone 2 report | 2h | Task |
 | Prepared API documentation | 1.30h | Task |
 | Prepared the individual report for the practice app. | 8h | Task |
+| Dockerized the application with Harun Erfurt. | 3h | Task |
 
 
 
