@@ -5,8 +5,8 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 ## Team Members
 
 
+- [Ege Onur TAĞA](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga) - Communicator
 - [Harun ERKURT](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Erkurt)
-- [Ege Onur TAĞA](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga)
 - [Ece SARKIN](https://github.com/bounswe/bounswe2022group1/wiki/Ece-Sarkın)
 - [Elif Nur AKALIN](https://github.com/bounswe/bounswe2022group1/wiki/Elif-Nur-Akalın)
 - [Efekan KAVALCI](https://github.com/bounswe/bounswe2022group1/wiki/Efekan-Kavalci)
