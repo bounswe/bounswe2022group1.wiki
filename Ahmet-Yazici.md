@@ -173,3 +173,19 @@ Holiday
 * A lot of studying and research took place this week for milestone 2.
 
 </details>
+
+# CMPE 451 Weekly Work
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended our first meeting. Discussed about the meeting time and place, decided to keep the discord page from last semester. | 2h | Meeting |
+| Edited this personal page, added personal information. | 10m | Documentation |
+
+### Weekly Effort:
+* Me and my team made our first group meeting for Cmpe 451 in lab session tuesday, planned the path for this semester.
+
+</details>
