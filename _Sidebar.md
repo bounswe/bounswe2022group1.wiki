@@ -11,6 +11,8 @@
 * [Ömer ÖZDEMİR](https://github.com/bounswe/bounswe2022group1/wiki/Ömer-Özdemir)
 * [Ahmet YAZICI](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
 * [Osman Fehmi ALBAYRAK](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak)
+* [Hüseyin Seyyid](https://github.com/bounswe/bounswe2022group1/wiki/Hüseyin-Seyyid)
+* [Kadir Kalkan](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Kalkan)
 
 ***
 ## Project Documentation
