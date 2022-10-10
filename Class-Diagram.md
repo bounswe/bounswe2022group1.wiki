@@ -1,1 +1,1 @@
-[UML class - Revised.pdf](https://github.com/bounswe/bounswe2022group1/files/9745821/UML.class.-.Revised.pdf)
+![UML class - Revised](https://user-images.githubusercontent.com/73769340/194864443-85918acf-053a-4af5-bdca-48e747b03381.png)
