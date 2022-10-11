@@ -110,8 +110,9 @@ I'm a senior computer engineering student at Bogazici University. This semester 
   |Task|Duration|Type|
   |----|---------|----------|
   |Attend the meeting|1h|Meeting|
-  |Typing, editing, and uploading of the meeting notes|50m|Documentation|
-  |Revising the use case diagram|1h30m|Task|
+  |Typing, editing, and uploading of the meeting notes #291|50m|Documentation|
+  |Revising the use case diagram #292|1h30m|Task|
+  |Reviewing some of my peers' issues #281|20m|Task|
 
 </details>
 
