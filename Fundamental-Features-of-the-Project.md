@@ -1,3 +1,5 @@
+Note: This page was a study we did before creating requirements to guide us. Because right now requirements are ready there is no need for this page. Please refer to [requirements page](https://github.com/bounswe/bounswe2022group1/wiki/Requirements).
+
 ### Features
 1. User:
     1. is a learner(2) or a lecturer(3).
