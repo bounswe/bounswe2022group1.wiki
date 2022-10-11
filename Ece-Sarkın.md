@@ -102,3 +102,16 @@ I'm a senior computer engineering student at Bogazici University. This semester 
 
 </details>
 
+
+## CmpE 451 Weekly effort
+<details>
+  <summary>Week 1</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Attend the meeting|1h|Meeting|
+  |Typing, editing, and uploading of the meeting notes|50m|Documentation|
+  |Revising the use case diagram|1h30m|Task|
+
+</details>
+
