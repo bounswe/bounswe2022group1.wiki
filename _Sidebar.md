@@ -65,6 +65,7 @@
 
 ***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
+#### CmpE 352
 * [Meeting #1](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231-(03.03.2022))
 * [Meeting #2](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%232-(09.03.2022))
 * [Meeting #3](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%233-(16.03.2022))
@@ -75,6 +76,7 @@
 * [Meeting #7](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%237-(11.05.2022))
 * [Meeting #8](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%238-(16.05.2022))
 * [Meeting #9](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%239-(19.05.2022))
+#### CmpE 451
 ***
 
 ### Customer Meetings Notes
