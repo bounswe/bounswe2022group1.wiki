@@ -46,4 +46,4 @@
 |16|Ahmet Yazıcı, Ömer Özdemir, Osman Fehmi Albayrak, Kadir Kalkan | Revising Porject Libre File|09/10/2022 11.59 PM|
 |17|Kadir Gökhan Sezer | Updating the Communication Plan|09/10/2022 11.59 PM|
 |18|Kadir Gökhan Sezer | Updating the Homepage|09/10/2022 11.59 PM|
-|19|Kadir Kalkan | Creatşng an issue template|09/10/2022 11.59 PM|
+|19|Kadir Kalkan | Creating an issue template|09/10/2022 11.59 PM|
