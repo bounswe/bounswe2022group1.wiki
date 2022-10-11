@@ -189,3 +189,18 @@ Holiday
 * Me and my team made our first group meeting for Cmpe 451 in lab session tuesday, planned the path for this semester.
 
 </details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended our second meeting, we distributed tasks and specialized. I took on mobile development part. | 2h | Meeting |
+| Edited this personal page. | 10m | Documentation |
+| Reviewed meeting notes and took initiative. | 10m | Review |
+
+### Weekly Effort:
+* Took on mobile development part and installed necessarry programs on my pc.
+
+</details>
