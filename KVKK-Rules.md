@@ -1,5 +1,6 @@
 ## Overview
 
+
 KVKK means Personal Data Protection Regulation. KVKK is similar to GDPR. As a difference, Kvkk was drafted and passed by Turkey. The Protection of Personal Data in Turkey came into force on 7 April 2016 and The Turkish Data Protection Authority (TDPA) was established as a financially and administratively independent supervisory authority according to its [official webpage](https://kvkk.gov.tr/). Difference from Gdpr, Data controllers have to enroll into VERBIS, the TDPA’s Data Controllers Registry Information System. Data controllers who violate KVKK rules face administrative fines of up to 1.5 million₺.
 
 ## Terms in KVKK
