@@ -1,6 +1,7 @@
 ## Overview
 The General Data Protection Regulation (GDPR), is a European Union law which "requires organizations to safeguard personal data and uphold the privacy rights of anyone in EU territory"; according to its [official webpage](https://gdpr.eu/). The GDPR was adopted after passing European Parliament in 2016; and as of May 25, 2018, all organizations were required to be compliant. Since GDPR affects any organization (whether an organization in EU or not) that processes the personal data of people in the EU, it has a massive world-wide impact. Violations of GDPR causes big problems for enterprises due to the high fines. Maximum penalty is €20 million or 4% of global revenue (whichever is higher). [This article](https://gdpr.eu/fines/) details the GDPR violation fines.
 
+
 <img src="https://user-images.githubusercontent.com/56485487/158475773-aca4c40a-0cc3-403f-bc83-de026c33f3db.png" alt="image" width="200"/>
 
 ## 7 Principles of GDPR
@@ -20,6 +21,7 @@ This is by far the largest violation in terms of the quantity of the fine, it is
 Irish Data Protection Commission fined Whatsapp $255 million just a few months after the collossal fine that Amazon received. The violation stems from an ambiguity in the explanation of its legal basis for certain data processing operations. The company must have provided a more clear and easily accesible privacy notice. 
 ### 3. Google Ireland ($102 million)
 The French data protection authority (the CNIL) fined Google Ireland with this huge amount on January 6, 2022. The reason of the violation is the lacking of a easy ignoring option for the cookies that Youtube sets on our devices to track our online activity for marketing purposes. According to GDPR consent must be "freely given", which also requires equally easy acceptance and refusion processes.
+
 
 ## Suggested Steps to Ensure GDPR Complience [(Source: Digital Guardian)](https://digitalguardian.com/blog/what-gdpr-general-data-protection-regulation-understanding-and-complying-gdpr-data-protection)
 ### 1. Reading and understanding GDPR rules
