@@ -43,6 +43,13 @@ A very advanced method which is not in use know. It makes use of all the data on
 # 3 - **How Semantic Search is Important to Online Learning Platform**
 As simple as it seems, the semantic search in such a platform should make use of context, location and synonyms that are available. In this respect, user interests, location and all the relevant data are important. Previously followed or queried courses are important in the upcoming queries.  
 
+## 3.1 - **Examples**
+Related to the OLP, below are some examples showing showing the purpose and role of the semantic search vividly:
+* When you search "Machine Learning", it should also show queries related to "Artificial Intelligence". 
+* When you search "MongoDB", it should also show queries related to "Database Systems".
+* When you search "elections", it should also show queries related to "elections" in your local place.
+
+
 ## References:
 https://towardsdatascience.com/semantic-search-73fa1177548f
 
