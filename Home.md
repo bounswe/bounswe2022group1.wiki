@@ -18,6 +18,7 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 - [Kadir Kalkan](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Kalkan)
 
 ## Meeting Notes 
+### CmpE 352
 [Meeting #1 (03.03.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%231-(03.03.2022))  
 [Meeting #2 (09.03.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%232-(09.03.2022))  
 [Meeting #3 (16.03.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%233-(16.03.2022))  
@@ -28,6 +29,7 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 [Meeting #7 (11.05.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%237-(11.05.2022))  
 [Meeting #8 (16.05.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-Notes-%238-(16.05.2022))  
 [Meeting #9 (19.05.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%239-(19.05.2022))  
+### CmpE 451
 
 ## Communication Plan
 You can see the details of our communication plan by clicking [this link](https://github.com/bounswe/bounswe2022group1/wiki/Communication-Plan)
