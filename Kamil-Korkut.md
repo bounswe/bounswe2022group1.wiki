@@ -1,4 +1,4 @@
-Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University. This page is for Cmpe352.
+Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University. This page is for Cmpe451.
 
 ## Contact
 
@@ -6,7 +6,9 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 
 * [GitHub/kamilkorkut](https://github.com/kamilkorkut)
 
-## Weekly works
+## Weekly works for Cmpe352
+
+<details> <summary> Week List </summary>
 
 <details>
 <summary>Week 1</summary>
@@ -83,4 +85,28 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 | Studying git. | 2h | Study |
 | Studying django. | 4h | Study |
 | Writing the _teacher my courses_ part of the practice application, get and post methods, html page and tests | 10h | Task |
+</details>
+
+</details>
+
+## Weekly works for Cmpe451
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending p.s. | 1h | Meeting |
+| Editing personal wiki page. | 15m | Documentation |
+</details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending p.s. | 2h | Meeting |
+| Researching and studying React | 0m | Researching |
 </details>
