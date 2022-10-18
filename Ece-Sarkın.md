@@ -115,4 +115,12 @@ I'm a senior computer engineering student at Bogazici University. This semester 
   |Reviewing some of my peers' issues [#281](https://github.com/bounswe/bounswe2022group1/issues/281)|20m|Task|
 
 </details>
+<details>
+  <summary>Week 2</summary>
 
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Attend the meeting|1h|Meeting|
+  |Practice React [#319](https://github.com/bounswe/bounswe2022group1/issues/319)|4h|Practice|
+
+</details>
