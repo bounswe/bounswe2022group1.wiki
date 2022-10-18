@@ -20,7 +20,11 @@ Hi, I am a 3rd degree Computer Engineering Student in Boğaziçi University. I l
 * [LinkedIn](https://www.linkedin.com/in/mustafa-atay-70b077173/)
 * GitHub: [mstfatay](https://github.com/mstfatay)
 
-# Weekly Work
+## CmpE 352 Weekly Work
+
+<details>
+<summary>Extend to see the content</summary>
+<br>
 
 <details>
 <summary>Week 1</summary>
@@ -158,4 +162,31 @@ Spring break.
 | Created unittests for those pages | 2h | Coding |
 | Prepared Milestone 2 individual report | 2h | Documentation |
 | Helped creating Milestone 2 group report | 3h | Documentation |
+</details>
+
+</details>
+
+
+## CmpE 451 Weekly Work
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting  | 1h | Meeting |
+| Reviewed fundamental features page [#304](https://github.com/bounswe/bounswe2022group1/issues/304) | 1h | Documentation |
+</details>
+
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting | 1h | Meeting |
+| Followed Django tutorial [#329](https://github.com/bounswe/bounswe2022group1/issues/329) | 3h | Learning |
+| Opened Udemy account and added 2 courses to it for the team [#328](https://github.com/bounswe/bounswe2022group1/issues/328) | 20min | Task |
 </details>
