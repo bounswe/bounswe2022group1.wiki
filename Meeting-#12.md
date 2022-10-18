@@ -1,0 +1,33 @@
+## **Date and time:**  11/10/2022 03.00PM
+  * **Location:** BM B5
+  * **Duration:** 2 hour
+  * **Topic/Reason of Meeting :**  
+
+  ## **Attendees:**
+  * Ege Onur TAĞA 
+  * Ece SARKIN 
+  * Mustafa ATAY 
+  * Kadir Gökhan SEZER 
+  * Ömer ÖZDEMİR 
+  * Hüseyin Seyyid KAPLAN 
+  * Osman Fehmi ALBAYRAK 
+  * Harun Erkurt
+  * Kadir KALKAN 
+
+  ## **Agenda:**
+
+
+ 
+ ## **Discussions:**
+  * Teams are as follows:
+
+
+  
+ 
+ ## **Action Items:**
+|**Id**|**To Whom**|**Task**|**Deadline**|
+| ---  |   ---     |   ---  |     ---    |
+| 1  |   Ece Sarkın     |   Uploading meeting notes of this meeting  |    20/10/2022 1.00 PM  |
+| 2  |   Front-end team    |   Authentication page without functionality  |    21/10/2022 1.00 PM  |
+
+
