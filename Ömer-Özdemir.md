@@ -265,11 +265,12 @@ So, I added them in order to make it compatible with our guest user scenario and
 
 
 ## CMPE 451 Weekly Work
+Week1:Meeting with the whole team.<br>
 Week1:https://github.com/bounswe/bounswe2022group1/issues/304
 Week1:https://github.com/bounswe/bounswe2022group1/issues/285 <br>
-Week1:Meeting with the whole team.<br>
 Week2:Meeting with the whole team to decide on Android,Front-end,Back-end members.<br>
 Week2:https://github.com/bounswe/bounswe2022group1/issues/311
 Week2:https://github.com/bounswe/bounswe2022group1/issues/316
+Week3:Meeting with the whole team. Decided which team will do what.
 Week3:https://github.com/bounswe/bounswe2022group1/issues/333
 Week3:https://github.com/bounswe/bounswe2022group1/issues/340
