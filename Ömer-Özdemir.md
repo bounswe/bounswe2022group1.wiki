@@ -271,3 +271,5 @@ Week1:Meeting with the whole team.<br>
 Week2:Meeting with the whole team to decide on Android,Front-end,Back-end members.<br>
 Week2:https://github.com/bounswe/bounswe2022group1/issues/311
 Week2:https://github.com/bounswe/bounswe2022group1/issues/316
+Week3:https://github.com/bounswe/bounswe2022group1/issues/333
+Week3:https://github.com/bounswe/bounswe2022group1/issues/340
