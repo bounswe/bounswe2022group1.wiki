@@ -227,8 +227,21 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 | --- | --- | --- |
 | Attended the weekly meeting  | 1h | Meeting |
 | Studied Django from a tutorial and through experimentation as can be followed in this issue [#320](https://github.com/bounswe/bounswe2022group1/issues/320)   | 6h | Research |
+</details>
 
 
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting  | 1h | Meeting |
+| Learning Django from a tutorial and by self experimentation [#320](https://github.com/bounswe/bounswe2022group1/issues/320)   | 4h | Research |
+| Meeting with the backend team in which we finished implementing a nicely structured Django project, which I deployed lates [#323](https://github.com/bounswe/bounswe2022group1/issues/323)   | 4h | Research |
+| Dockerizing the backbone architecture of our project  [#342](https://github.com/bounswe/bounswe2022group1/issues/342)   | 4h | Implementation |
+| Creating AWS EC2 instance and adjusting the settings for the deployment [#342](https://github.com/bounswe/bounswe2022group1/issues/342)   | 1h | Implementation |
+| Deploying the project on EC2 instance with various bug fixes [#342](https://github.com/bounswe/bounswe2022group1/issues/342)   | 3h | Implementation |
 
 
 </details>
