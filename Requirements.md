@@ -1,7 +1,7 @@
 
 
 # Glossary
-1. **Online Learning Platform:** An online platform that enables student to learn by their own without face-to-face communication. 
+1. **Online Learning Platform:** An online platform that enables student to learn on their own without face-to-face communication. 
 
 2. **Teacher:** Anyone who knows a topic well and willing to teach it to other people. 
 
@@ -166,7 +166,6 @@
 >* 1.2.1.3 Searching shall be based on semantic searching.
 >* 1.2.1.4 Courses shall be searched in search bar of search page.
 >* 1.2.1.5 Users shall be able to be searched. 
->* 1.2.1.6 Courses that a user is enrolled shall be searched.
 
 
 
