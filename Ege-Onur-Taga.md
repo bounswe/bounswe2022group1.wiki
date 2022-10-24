@@ -16,7 +16,7 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 
 [Github: egetaga](https://github.com/egetaga)
 
-## Weekly Effort
+## CMPE352 Weekly Effort
 
 <details>
 <summary>Week 1</summary>
@@ -197,6 +197,36 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 
 </details>
 
+
+
+
+
+</details>
+
+
+## CMPE451 Weekly Effort
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Met with the team in weekly meeting and discussed how to integrate new team members into the team   | 1h | Meeting |
+| Reviewed Glossary&Requirements Pages   | 30m | Documentation |
+| Reviewed Semantic Search page as indicated in this issue [#298](https://github.com/bounswe/bounswe2022group1/issues/298)   | 1h | Documentation |
+| Added communicator indicator as indicated in issue  [#299](https://github.com/bounswe/bounswe2022group1/issues/299)   | 20m | Documentation |
+
+
+</details>
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting  | 1h | Meeting |
+| Studied Django from a tutorial and through experimentation as can be followed in this issue [#320](https://github.com/bounswe/bounswe2022group1/issues/320)   | 6h | Research |
 
 
 
