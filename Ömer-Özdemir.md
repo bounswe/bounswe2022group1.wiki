@@ -278,7 +278,7 @@ Week3: [Sign-in and Sign-up pages for Android Application](https://github.com/bo
 Week3: [Sign up page for Android App](https://github.com/bounswe/bounswe2022group1/issues/340)<br>
 <br>
 Week4: [Review of Mustafa Atay's work](https://github.com/bounswe/bounswe2022group1/issues/352)<br>
-Week4: [Pull-request of Mustafa's work](https://github.com/bounswe/bounswe2022group1/pull/350)<br>
-Week4: [Pull-request of Osman's work](https://github.com/bounswe/bounswe2022group1/pull/353)<br>
+Week4: [Review of Pull-request of Mustafa's work](https://github.com/bounswe/bounswe2022group1/pull/350)<br>
+Week4: [Review of Pull-request of Osman's work](https://github.com/bounswe/bounswe2022group1/pull/353)<br>
 Week4: [Review of Ahmet's work](https://github.com/bounswe/bounswe2022group1/issues/349)<br>
 Week4: [Review of Sync of Android app](https://github.com/bounswe/bounswe2022group1/issues/346)
