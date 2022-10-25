@@ -204,3 +204,18 @@ Holiday
 * Took on mobile development part and installed necessarry programs on my pc.
 
 </details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended our third meeting, we have decided on how to proceed | 2h | Meeting |
+| Edited this personal page. | 10m | Documentation |
+| Reviewed meeting notes and took initiative. | 10m | Review |
+
+### Weekly Effort:
+* We have made several initiative work on android project.
+
+</details>
