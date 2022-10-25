@@ -268,7 +268,8 @@ So, I added them in order to make it compatible with our guest user scenario and
 Week1:Meeting with the whole team.<br>
 Week1:https://github.com/bounswe/bounswe2022group1/issues/304
 Week1:https://github.com/bounswe/bounswe2022group1/issues/285 <br>
-Week2:Meeting with the whole team to decide on Android,Front-end,Back-end members. <a href=https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2310> <\a><br>
+Week2: [Meeting with the whole team to decide on Android,Front-end,Back-end members.](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2310)
+<br>
 Week2:https://github.com/bounswe/bounswe2022group1/issues/311<br>
 Week2:https://github.com/bounswe/bounswe2022group1/issues/316<br>
 Week3:Meeting with the whole team. Decided which team will do what.<br>
