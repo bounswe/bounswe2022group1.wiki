@@ -190,3 +190,17 @@ Spring break.
 | Followed Django tutorial [#329](https://github.com/bounswe/bounswe2022group1/issues/329) | 3h | Learning |
 | Opened Udemy account and added 2 courses to it for the team [#328](https://github.com/bounswe/bounswe2022group1/issues/328) | 20min | Task |
 </details>
+
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting | 1h | Meeting |
+| Studied docker [#347](https://github.com/bounswe/bounswe2022group1/issues/347) | 3h | Learning |
+| Opened Udemy account and added 2 courses to it for the team [#328](https://github.com/bounswe/bounswe2022group1/issues/328) | 20min | Task |
+| Organized folder structure of the repo [#352](https://github.com/bounswe/bounswe2022group1/issues/352) | 20min | Task |
+| Created gitignore and pushed the project [#354](https://github.com/bounswe/bounswe2022group1/issues/354) | 20min | Task |
+</details>
