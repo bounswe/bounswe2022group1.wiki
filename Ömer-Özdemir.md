@@ -265,13 +265,15 @@ So, I added them in order to make it compatible with our guest user scenario and
 
 
 ## CMPE 451 Weekly Work
-Week1: Meeting with the whole team.<br>
-Week1: https://github.com/bounswe/bounswe2022group1/issues/304 <br>
-Week1: https://github.com/bounswe/bounswe2022group1/issues/285 <br>
-Week2: [Meeting with the whole team to decide on Android,Front-end,Back-end members.](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2310)
+Week1: [Review of Mustafa Atay's work](https://github.com/bounswe/bounswe2022group1/issues/304) <br>
+Week1: [Review of Semantic Search, Fundamental Features of the Project and Project Libre File]
+(https://github.com/bounswe/bounswe2022group1/issues/285) <br>
+Week1: [Creating Android Label](https://github.com/bounswe/bounswe2022group1/issues/332)
 <br>
-Week2: https://github.com/bounswe/bounswe2022group1/issues/311<br>
-Week2: https://github.com/bounswe/bounswe2022group1/issues/316<br>
+Week2: [Meeting with the whole team to decide on Android,Front-end,Back-end members.](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2310)<br>
+Week2: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/311)<br>
+Week2: [Initialization of Android Studio](https://github.com/bounswe/bounswe2022group1/issues/316)<br>
+<br>
 Week3: [Meeting with the whole team to decide which team will do what.](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2311)<br>
-Week3: https://github.com/bounswe/bounswe2022group1/issues/333<br>
-Week3: https://github.com/bounswe/bounswe2022group1/issues/340<br>
+Week3: [Sign-in and Sign-up pages for Android Application](https://github.com/bounswe/bounswe2022group1/issues/333)<br>
+Week3: [Sign up page for Android App](https://github.com/bounswe/bounswe2022group1/issues/340)<br>
