@@ -265,13 +265,13 @@ So, I added them in order to make it compatible with our guest user scenario and
 
 
 ## CMPE 451 Weekly Work
-Week1:Meeting with the whole team.<br>
-Week1:https://github.com/bounswe/bounswe2022group1/issues/304
-Week1:https://github.com/bounswe/bounswe2022group1/issues/285 <br>
+Week1: Meeting with the whole team.<br>
+Week1: https://github.com/bounswe/bounswe2022group1/issues/304
+Week1: https://github.com/bounswe/bounswe2022group1/issues/285 <br>
 Week2: [Meeting with the whole team to decide on Android,Front-end,Back-end members.](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2310)
 <br>
-Week2:https://github.com/bounswe/bounswe2022group1/issues/311<br>
-Week2:https://github.com/bounswe/bounswe2022group1/issues/316<br>
-Week3:Meeting with the whole team. Decided which team will do what.<br>
-Week3:https://github.com/bounswe/bounswe2022group1/issues/333<br>
-Week3:https://github.com/bounswe/bounswe2022group1/issues/340<br>
+Week2: https://github.com/bounswe/bounswe2022group1/issues/311<br>
+Week2: https://github.com/bounswe/bounswe2022group1/issues/316<br>
+Week3: [Meeting with the whole team to decide which team will do what.](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2311)<br>
+Week3: https://github.com/bounswe/bounswe2022group1/issues/333<br>
+Week3: https://github.com/bounswe/bounswe2022group1/issues/340<br>
