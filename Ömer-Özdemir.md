@@ -282,3 +282,4 @@ Week4: [Review of Pull-request of Mustafa's work](https://github.com/bounswe/bou
 Week4: [Review of Pull-request of Osman's work](https://github.com/bounswe/bounswe2022group1/pull/353)<br>
 Week4: [Review of Ahmet's work](https://github.com/bounswe/bounswe2022group1/issues/349)<br>
 Week4: [Review of Sync of Android app](https://github.com/bounswe/bounswe2022group1/issues/346)
+Week4: [Meeting with the Android team for milestone1](https://github.com/bounswe/bounswe2022group1/issues/356)
