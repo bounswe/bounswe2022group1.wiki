@@ -13,7 +13,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 * kadirgokhann@gmail.com
 * [Linkedin](https://www.linkedin.com/in/kadir-gökhan-sezer-363a09b5/)
 
-# Weekly Assesments
+# Weekly Assesments CMPE352
 <ul>
 
 
@@ -159,6 +159,85 @@ When it comes to talk about the interests, if you call me in the time between Se
 </ul>
 </details>
 </ul>
+
+
+# Weekly Assesments CMPE443
+<ul>
+
+
+<details>
+<summary>Week 1</summary>
+<ul>
+
+| Task | Duration | Type | Related Links |
+| --- | --- | --- | --- |
+|A weekly meeting was held with the group, new members of the team were met, and how we could make their process easier was discussed.   | 2h | Meeting | https://github.com/bounswe/bounswe2022group1/issues/281 https://github.com/bounswe/bounswe2022group1/issues/282 https://github.com/bounswe/bounswe2022group1/issues/283 https://github.com/bounswe/bounswe2022group1/issues/284 |
+| Controlling the issues remaining from the last year and closing the necessary ones  | 1.5h | Documentation | https://github.com/bounswe/bounswe2022group1/issues/271 |
+| Reviewed the personal page  | 0.5h | Documentation | https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer | 
+| Research on the topic KVKK and GDPR | 4h | Research |
+| Talked people who took this course last year, argued with them about what i am supposed to do in this course   | 1h | Documentation |
+| Checked the repository and whatsapp group regularly | 1.5h | Tracing | |
+| Regular class + PS hours | 4h | Learning | |
+| Keeping the meeting notes | 1h | Documentation | https://github.com/bounswe/bounswe2022group1/issues/281 |
+
+</ul>
+</details>
+<details>
+<summary>Week 2</summary>
+<ul>
+
+| Task | Duration | Type | Related Links |
+| --- | --- | --- | --- |
+| Regular meeting with the crew | 2h | Meeting | |
+| Research on Issue Templates and assigning automated templates to Alper Eroğlu. | 2h | Research | https://github.com/bounswe/bounswe2022group1/issues/288 |
+| Research on the topic KVKK and GDPR | 4h | Research |
+| Read the pdf of the project and reseaching how similar projects are done | 4h | Researching| https://about.udemy.com/ | 
+| Edited landing page in a more informative way | 0.5h | Documentation | | https://github.com/bounswe/bounswe2022group1
+| Rewiew the issue | 0.5h | Documentation | https://github.com/bounswe/bounswe2022group1/issues/289 |
+| Fixing small mistakes on the git | 1h | Check-Fix| |
+| Reviewed the GDPR rules| 3h | Reading | https://github.com/bounswe/bounswe2022group1/issues/294 | 
+| Reviewed the KVKK rules| 2h | Reading | https://github.com/bounswe/bounswe2022group1/issues/295 | 
+| Checked the repository and whatsapp group regularly | 1.5h | Tracing | |
+| Regular class + PS hours | 4h | Watching | |
+
+</ul>
+</details>
+<details>
+<summary>Week 3</summary>
+<ul>
+
+| Task | Duration | Type | Related Links |
+| --- | --- | --- | --- |
+| Regular meeting with the crew | 2h | Meeting | |
+| Regular class + PS hours | 4h | Watching | https://github.com/bounswe/bounswe2022group1/issues/296
+| Correcting an issue | 1h | Fix | https://github.com/bounswe/bounswe2022group1/issues/296 |
+| Fixing the Navigator and some small changes | 2h | Check-Fix|
+| Extra meeting with the frontend crew | 2h | Meeting | |
+</ul>
+</details>
+
+
+
+
+<details>
+<summary>Week 4</summary>
+<ul>
+
+| Task | Duration | Type | Related Links |
+| --- | --- | --- | --- |
+| Regular meeting with the crew | 2h | Meeting | |
+| Regular class + PS hours | 4h | Watching | |
+| Studied ReactJS | 4h | Learning | https://reactjs.org/ | 
+| Extra meeting with the frontend crew | 2h | Meeting | |
+
+</ul>
+</details>
+</ul>
+
+
+
+
+
 
 
 
