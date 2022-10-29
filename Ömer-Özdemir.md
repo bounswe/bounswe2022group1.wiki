@@ -277,6 +277,7 @@ Week3: [Meeting with the whole team to decide which team will do what.](https://
 Week3: [Sign-in and Sign-up pages for Android Application](https://github.com/bounswe/bounswe2022group1/issues/333)<br>
 Week3: [Sign up page for Android App](https://github.com/bounswe/bounswe2022group1/issues/340)<br>
 <br>
+Week4: Meeting with the whole team <br>
 Week4: [Review of Mustafa Atay's work](https://github.com/bounswe/bounswe2022group1/issues/352)<br>
 Week4: [Review of Pull-request of Mustafa's work](https://github.com/bounswe/bounswe2022group1/pull/350)<br>
 Week4: [Review of Pull-request of Osman's work](https://github.com/bounswe/bounswe2022group1/pull/353)<br>
