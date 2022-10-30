@@ -7,7 +7,71 @@ I play video games and listen music in my spare time.
 * gecemavisioa@hotmail.com
 * [Github](https://github.com/gecemavisioa): gecemavisioa
 
-# Weekly Assesments
+# CMPE451 Weekly Assesments
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type | Links |
+| --- | --- | --- | --- |
+| Reviewed and updated the Class Diagram. | 2h | Task | [Issue #290](https://github.com/bounswe/bounswe2022group1/issues/290) |
+| Attended to the group meeting. Decided communication channels and meeting times. | 1h | Meeting | [Meeting #10](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2310) |
+
+</details>
+
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type | Links |
+| --- | --- | --- | --- |
+| Attended to the group meeting. We splitted into sub-groups and I joined the android team. | 1h | Meeting | [Meeting #11](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2310) | 
+| Attended to the android group meeting.  | 4h | Meeting | [Issue #315](https://github.com/bounswe/bounswe2022group1/issues/315) |
+| Installed and prepared necessary techonologies and environments. | 2h | Task | - |
+
+</details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type | Links |
+| --- | --- | --- | --- |
+| Attended to the android group meeting. Planned what we are going to implement. | 4h | Meeting | [Issue #333](https://github.com/bounswe/bounswe2022group1/issues/333) |
+| Implemented the landing page of the android app. | 6h | Task | [Issue #339](https://github.com/bounswe/bounswe2022group1/issues/339) |
+
+</details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type | Links |
+| --- | --- | --- | --- |
+| Attended to the android group meeting. Planned what we are going to prepare until the Milestone 1. | 4h | Meeting | [Issue #356](https://github.com/bounswe/bounswe2022group1/issues/356) |
+| Attended to the android group meeting. Discussed git functionalities. | 1h | Meeting | [Issue #357](https://github.com/bounswe/bounswe2022group1/issues/357) |
+| Reviewed Ahmet's works | 30m | Review | [Issue #358](https://github.com/bounswe/bounswe2022group1/issues/358) |
+| Initialized new kotlin project and refactored our working directory. | 1h | Task | [Issue #341](https://github.com/bounswe/bounswe2022group1/issues/341) |
+| Made a pull request to merge master and reverted it since our branch is not compatible with master branch. | 1h | Task | [PR #337](https://github.com/bounswe/bounswe2022group1/pull/353) and [PR #338](https://github.com/bounswe/bounswe2022group1/pull/338)|
+| Arranged and merged our budemi_android_main branch to master | 1h | Task | [PR #353](https://github.com/bounswe/bounswe2022group1/pull/353) |
+
+</details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type | Links |
+| --- | --- | --- | --- |
+| Attended to the android group meeting. Tried to communicate with back-end. | 6h | Meeting | [Issue #385](https://github.com/bounswe/bounswe2022group1/issues/385) |
+| Attended to the android group meeting.  | - | Meeting | [Issue #386](https://github.com/bounswe/bounswe2022group1/issues/386) |
+| Implemented a swipe view compononent for android. | 4h | Task | [Issue #391](https://github.com/bounswe/bounswe2022group1/issues/391) |
+| Integrated the swipe view compononent to the landing page of android. | 2h | Task | [Issue #393](https://github.com/bounswe/bounswe2022group1/issues/393) |
+
+</details>
+
+# CMPE352 Weekly Assesments
 
 <details>
 <summary>Week 1</summary>
