@@ -232,6 +232,28 @@ When it comes to talk about the interests, if you call me in the time between Se
 
 </ul>
 </details>
+<details>
+<summary>Week 5</summary>
+<ul>
+
+| Task | Duration | Type | Related Links |
+| --- | --- | --- | --- |
+| Regular meeting with the crew | 2h | Meeting | |
+| Regular class + PS hours | 4h | Watching | |
+| Studied ReactJS | 3h | Learning | https://reactjs.org/ | 
+| Meeting with the frontend crew | 5h | Meeting | |
+| Learning data structure of ReactJS | 2h | Research | [373](https://github.com/bounswe/bounswe2022group1/issues/373) |
+| Understand what @Huseyyin Seyyid did on the signup and signin pages | 2h | Research | [375](https://github.com/bounswe/bounswe2022group1/issues/375) |
+| Work on Mui | 4h | Research | [373](https://github.com/bounswe/bounswe2022group1/issues/374) |
+| What is API over ReactJS?| 3h | Research | [376](https://github.com/bounswe/bounswe2022group1/issues/376) |
+| How to call a function from href | 0.5 | Research | [377](https://github.com/bounswe/bounswe2022group1/issues/377) |
+| Run ReactJS on any port | 0.5 | Research | [378](https://github.com/bounswe/bounswe2022group1/issues/378) |
+| Design a Logo | 2 | Design | [379](https://github.com/bounswe/bounswe2022group1/issues/379) |
+| Frontend: Research of the domain name | 0.5 | Research | [380](https://github.com/bounswe/bounswe2022group1/issues/380) |
+| Frontend: Frontend: What is CSS? | 4 | Study | [381](https://github.com/bounswe/bounswe2022group1/issues/381) |
+
+</ul>
+</details>
 </ul>
 
 
