@@ -285,7 +285,7 @@ Week4: [Review of Ahmet's work](https://github.com/bounswe/bounswe2022group1/iss
 Week4: [Review of Sync of Android app](https://github.com/bounswe/bounswe2022group1/issues/346)<br>
 Week4: [Meeting with the Android team for milestone1](https://github.com/bounswe/bounswe2022group1/issues/356)<br>
 Week4: [Android Studio gradle not working](https://github.com/bounswe/bounswe2022group1/issues/359)<br>
-Week4: [Final design of sign-up page for Android](https://github.com/bounswe/bounswe2022group1/issues/360)
-
-Week5: [Android sign-up page is connected to the backend](https://github.com/bounswe/bounswe2022group1/issues/384)
-Week5: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/385)
+Week4: [Final design of sign-up page for Android](https://github.com/bounswe/bounswe2022group1/issues/360)<br>
+<br>
+Week5: [Android sign-up page is connected to the backend](https://github.com/bounswe/bounswe2022group1/issues/384)<br>
+Week5: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/385)<br>
