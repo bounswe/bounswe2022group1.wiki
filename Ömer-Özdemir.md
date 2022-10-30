@@ -288,3 +288,4 @@ Week4: [Android Studio gradle not working](https://github.com/bounswe/bounswe202
 Week4: [Final design of sign-up page for Android](https://github.com/bounswe/bounswe2022group1/issues/360)
 
 Week5: [Android sign-up page is connected to the backend](https://github.com/bounswe/bounswe2022group1/issues/384)
+Week5: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/385)
