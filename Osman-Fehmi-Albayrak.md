@@ -5,7 +5,7 @@ I play video games and listen music in my spare time.
 ### Contact me
 
 * gecemavisioa@hotmail.com
-* [Github](https://github.com/gecemavisioa): gecemavisioa
+* Github: [gecemavisioa](https://github.com/gecemavisioa)
 
 # CMPE451 Weekly Assesments
 
