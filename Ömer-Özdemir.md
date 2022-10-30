@@ -289,3 +289,4 @@ Week4: [Final design of sign-up page for Android](https://github.com/bounswe/bou
 <br>
 Week5: [Android sign-up page is connected to the backend](https://github.com/bounswe/bounswe2022group1/issues/384)<br>
 Week5: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/385)<br>
+Week5: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/386)<br>
