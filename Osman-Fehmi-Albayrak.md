@@ -66,6 +66,7 @@ I play video games and listen music in my spare time.
 | --- | --- | --- | --- |
 | Attended to the android group meeting. Tried to communicate with back-end. | 6h | Meeting | [Issue #385](https://github.com/bounswe/bounswe2022group1/issues/385) |
 | Attended to the android group meeting.  | - | Meeting | [Issue #386](https://github.com/bounswe/bounswe2022group1/issues/386) |
+| Reviewed Ahmet's and Ömer's problem and the solution. | 30m | Review | [Issue #362](https://github.com/bounswe/bounswe2022group1/issues/362) |
 | Implemented a swipe view compononent for android. | 4h | Task | [Issue #391](https://github.com/bounswe/bounswe2022group1/issues/391) |
 | Integrated the swipe view compononent to the landing page of android. | 2h | Task | [Issue #393](https://github.com/bounswe/bounswe2022group1/issues/393) |
 
