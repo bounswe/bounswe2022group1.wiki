@@ -251,6 +251,8 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Design a Logo | 2 | Design | [379](https://github.com/bounswe/bounswe2022group1/issues/379) |
 | Frontend: Research of the domain name | 0.5 | Research | [380](https://github.com/bounswe/bounswe2022group1/issues/380) |
 | Frontend: Frontend: What is CSS? | 4 | Study | [381](https://github.com/bounswe/bounswe2022group1/issues/381) |
+| Frontend : Homepage v1 (template) | 6 | Code | [382](https://github.com/bounswe/bounswe2022group1/issues/382) |
+| Frontend: API iplementations of sign-up and sign-in pages | 1 | Code | [383](https://github.com/bounswe/bounswe2022group1/issues/383) |
 
 </ul>
 </details>
