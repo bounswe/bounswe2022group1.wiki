@@ -132,9 +132,6 @@ I introduced Android label to our repository.
 **Pull Requests:** 
 * Budemi android main: https://github.com/bounswe/bounswe2022group1/pull/397
 
-
-**Additional Information:**
-
 </details>
 <details>
 <summary>Ece SARKIN</summary>
