@@ -40,8 +40,8 @@
 </details>
 
 
-<summary>for Android</summary>
-* [Android mockup for milestone1](https://github.com/bounswe/bounswe2022group1/wiki/Android-mockup-page-for-milestone1)
+*for Android
+** [Android mockup for milestone1](https://github.com/bounswe/bounswe2022group1/wiki/Android-mockup-page-for-milestone1)
 
 
 
