@@ -44,7 +44,7 @@
 > <summary> 1.1.1.1 Sign up </summary>
 >
 >* 1.1.1.1.1 Users shall sign up to enroll the courses on the online learning platform by specifying their username, password and an e-mail in the sign-up process.
->* 1.1.1.1.2 Guest user’s e-mail address and username should not be taken by another account beforehand.
+>* 1.1.1.1.2 Guest user’s username should not be taken by another account beforehand.
 >* 1.1.1.1.3 When guest user signs up, it automatically signs-in with the information given at sign-up step.
 ></details>
 > <details>
@@ -57,7 +57,7 @@
 >
 > <summary> 1.1.1.3  E-mail verification </summary>
 > 
->*  1.1.1.3.1 A user shall verify their account creation process by clicking the link on the verification mail. 
+>*  1.1.1.3.1 A user shall be notified an account creation when they sign up to the system. 
 ></details>
 > <details>
 >
@@ -70,7 +70,7 @@
 >
 > <summary> 1.1.1.5  Password recovery </summary>
 > 
->* 1.1.1.5.1 A user shall enter the url sent to her e-mail account if she wants to recover her password.  
+>* 1.1.1.5.1 A user shall be given a random password when they click on recover password button and type in their email address with username.  
 ></details>
 </details>
 
