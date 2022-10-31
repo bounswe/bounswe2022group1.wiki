@@ -32,6 +32,7 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 ### CmpE 451
 [Meeting #10 (04.10.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2310)    
 [Meeting #11 (11.10.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2311)    
+[Meeting #12 (18.10.2022)](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2312)
 
 ## Communication Plan
 You can see the details of our communication plan by clicking [this link](https://github.com/bounswe/bounswe2022group1/wiki/Communication-Plan)
