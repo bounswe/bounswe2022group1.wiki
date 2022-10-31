@@ -15,17 +15,12 @@
   * Kadir KALKAN 
 
   ## **Agenda:**
- * Development teams should be finalized.
  * We should decide on what to deliver for the first Milestone.
  * Name of the product should be decided.
 
  
  ## **Discussions:**
-  * Teams are decided as follows: 
 
-* > Backend: Ege Onur Tağa, Mustafa Atay, Kadir Kalkan 
-* > Frontend: Kadir Gökhan Sezer, Ece Sarkın, Hüseyin Seyyid Kaplan, Kamil Korkut 
-* > Android: Ömer Özdemir, Ahmet Yazıcı, Osman Fehmi Albayrak, Harun Erkurt 
   * We will deliver sign-up, sign-in, and home pages for the first milestone.
   * We will deploy the project for the presentation.
   * Our product is going to be called "Budemi" from now on.
