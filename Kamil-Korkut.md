@@ -108,5 +108,17 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 | Task | Duration | Type |
 | --- | --- | --- |
 | Attending p.s. | 2h | Meeting |
-| Researching and studying React | 0m | Researching |
+| Researching and studying React | 1h | Researching |
+</details>
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending frontend meeting | 1h | Meeting |
+| Researching and studying React | 2h | Researching |
+| Implementing form validations for sign-in and sign-up pages | 2h | Researching |
+| Creating the forgot password page | 30m | Researching |
 </details>
