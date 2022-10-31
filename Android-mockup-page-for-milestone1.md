@@ -1,5 +1,7 @@
 ![android_mockup_page-0001](https://user-images.githubusercontent.com/62199007/199118290-630a6b60-4574-4089-8c55-92b86b772eb1.jpg)
 ![android_mockup_page-0002](https://user-images.githubusercontent.com/62199007/199118295-c14d692f-32f7-4603-bd11-e4f28faf00e0.jpg)
+![Milestone 1 - Group 1 Demo_page-0001](https://user-images.githubusercontent.com/62199007/199119929-d08d19a1-fa00-4a25-8bab-4a488ad3193f.jpg)
+![Milestone 1 - Group 1 Demo_page-0002](https://user-images.githubusercontent.com/62199007/199119948-e2e2460e-1c36-4323-ad91-04c1ff809c5a.jpg)
 ![android_mockup_page-0003](https://user-images.githubusercontent.com/62199007/199118302-1b3e98d9-5b4d-49a3-908a-419657593e24.jpg)
 ![android_mockup_page-0004](https://user-images.githubusercontent.com/62199007/199118305-6c2ce324-a2f8-4cc2-bff6-8690ce9772f6.jpg)
 ![android_mockup_page-0005](https://user-images.githubusercontent.com/62199007/199118307-368c09c0-f56e-4b43-8e7a-9e0490dab77a.jpg)
