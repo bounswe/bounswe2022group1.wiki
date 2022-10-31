@@ -52,6 +52,7 @@
 > <summary> 1.1.1.2 Username, password </summary>
 > 
 >* 1.1.1.2.1 A user shall select a unique username and a password containing at least 8 letters. 
+>* 1.1.1.2.2 A user shall be able to change her password. 
 ></details>
 > <details>
 >
