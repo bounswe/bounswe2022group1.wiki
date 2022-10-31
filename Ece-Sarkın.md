@@ -121,6 +121,27 @@ I'm a senior computer engineering student at Bogazici University. This semester 
   |Task|Duration|Type|
   |----|---------|----------|
   |Attend the meeting|1h|Meeting|
+  |Typing, editing, and uploading of the meeting notes [#325](https://github.com/bounswe/bounswe2022group1/issues/325)|50m|Documentation|
+  |Practice React [#319](https://github.com/bounswe/bounswe2022group1/issues/319)|4h|Practice|
+
+</details>
+<details>
+  <summary>Week 3</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Attend the meeting|3h|Meeting|
+ |Typing, editing, and uploading of the meeting notes [#326](https://github.com/bounswe/bounswe2022group1/issues/326)|50m|Documentation|
+  |Practice React [#319](https://github.com/bounswe/bounswe2022group1/issues/319)|4h|Practice|
+
+</details>
+<details>
+  <summary>Week 4</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Attend the meeting|1h|Meeting|
+ |Typing, editing, and uploading of the meeting notes [#400](https://github.com/bounswe/bounswe2022group1/issues/400)|50m|Documentation|
   |Practice React [#319](https://github.com/bounswe/bounswe2022group1/issues/319)|4h|Practice|
 
 </details>
