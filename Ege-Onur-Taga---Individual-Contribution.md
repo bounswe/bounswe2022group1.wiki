@@ -2,5 +2,25 @@
 
 **Responsibilities:** I was responsible for the dockerization and deployment for the OLP. Moreover, I have implemented login, logout, change-password functionalities, together with writing test cases for register, login and logout. Also, I was responsible for editing glossary and requirement pages. Additonally, I was responsible  presentation slides and also the scenarios for customer meeting. 
 
-**Main Contributions:** I have implemented login, logout and change password functionalities. Moreover, I dockerized the project and deployed into AWS EC2 instance. Additionally I prepared a presentation and a scenario for the customer meeting. Another important thing I did is to edit the glossary and requirements for the project. 
+**Main Contributions:** I have implemented login, logout and change password functionalities. Moreover, I dockerized the project and deployed into AWS EC2 instance. Additionally I prepared a presentation and a scenario for the customer meeting. Another important thing I did is to edit the glossary and requirements for the project. Moreover, I reviewed and edited the semantic searching page. 
+
+#### a. Code Related Significant Issues:
+* Dockerization and Deployment into AWS EC2: https://github.com/bounswe/bounswe2022group1/issues/342
+* Implementing login, logout and change-password functionalities: https://github.com/bounswe/bounswe2022group1/issues/368
+* Implementing unit tests for register, login and logout: https://github.com/bounswe/bounswe2022group1/issues/369
+* Learning Django: https://github.com/bounswe/bounswe2022group1/issues/320
+
+#### a. Management Related Significant Issues: 
+* Checking and updating Glossary and Requirements: https://github.com/bounswe/bounswe2022group1/issues/297
+* Reviewing Semantic Search Page: https://github.com/bounswe/bounswe2022group1/issues/298
+* Preparing a presentation and scenarios for Milestone 1 Customer Meeting: https://github.com/bounswe/bounswe2022group1/issues/405
+
+**Pull Requests:** 
+* Backend-dev Login, logout and change password functionalities: https://github.com/bounswe/bounswe2022group1/pull/364
+* Added test cases for login, logout and register: https://github.com/bounswe/bounswe2022group1/pull/367
+* Adding communicator in parentheses next to me: https://github.com/bounswe/bounswe2022group1/pull/300
+
+
+
+
 
