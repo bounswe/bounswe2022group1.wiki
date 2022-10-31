@@ -21,8 +21,36 @@
 <summary>Mustafa ATAY</summary>
 </details>
 <details>
+
 <summary>Harun ERKURT</summary>
+
+**Member:** Harun ERKURT, Group1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Erkurt)
+
+**Responsibilities:** I have dealt with Scenario & Mockups creating the Scenario and Mockup slides with my teammate Ömer Özdemir, Ahmet Yazıcı. I have also designed the sign-in page of the app, I have designed the login page, By assigning the token I received from the backend to a global value, I ensured that the user was logged in or not. I also took part in the reviewing process for some of my teammates’ pull requests and issues.
+
+**Main Contributions:** I have implemented the xml and activity file of sign-in page, found example png files on google and put on drawables. I enabled the user to login by sending a request to the back-end. I have reviewed and merged several files, made several pull requests for my own changes. I also bugfixed my friends code, solved the unexpected errors.
+
+#### a. Code Related Significant Issues:
+
+* [Collaborative Work on Android Studio](https://github.com/bounswe/bounswe2022group1/issues/406)
+* [Creating the Project](https://github.com/bounswe/bounswe2022group1/issues/335)
+* [Creating Sign-in Page](https://github.com/bounswe/bounswe2022group1/issues/439)
+* [Backend Connection and New Design for Signin Page](https://github.com/bounswe/bounswe2022group1/issues/442)
+
+#### b. Management Related Significant Issues:
+
+
+**Pull Requests:** 
+
+* [Testing merge conflicts for file system](https://github.com/bounswe/bounswe2022group1/pull/420)
+* [Migration to new branch system](https://github.com/bounswe/bounswe2022group1/pull/427)
+* [Pulling codes to master](https://github.com/bounswe/bounswe2022group1/pull/436)
+
+**Additional Information:**
+I have assumed several roles on top of my own to implement and bugfix several pages of my friends. Also helped to improve the designs, and codes. Checked other developer teams apps to get ideas and use on our project.
+
 </details>
+
 <details>
 <summary>Kadir KALKAN</summary>
 </details>
@@ -82,7 +110,7 @@ Although initially not my responsibility, I had taken more roles than assumed in
 
 **Member:** Ahmet Cemil YAZICI, Group1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
 
-**Responsibilities:** I have dealt with Scenario & Mockups creating the Scenario and Mockup slides with my teammate Ömer Özdemir. I have also designed the homepage of the app, I have designed the main page, changed the visibility of the buttons according to user token which is responsible for checking if the user is logged or guest. I also took part in the reviewing process for some of my teammates’ pull requests and issues.
+**Responsibilities:** I have dealt with Scenario & Mockups creating the Scenario and Mockup slides with my teammate Ömer Özdemir, Harun Erkurt. I have also designed the homepage of the app, I have designed the main page, changed the visibility of the buttons according to user token which is responsible for checking if the user is logged or guest. I also took part in the reviewing process for some of my teammates’ pull requests and issues.
 
 **Main Contributions:** I have implemented the xml and activity file of main page, found example png files on google and put on drawables. Used images for example main page and image buttons. I have also checked if user is logged or not and set visibility accordingly. I have reviewed and merged several files, made several pull requests for my own changes. I also bugfixed my friends code, solved the unexpected errors.
 
