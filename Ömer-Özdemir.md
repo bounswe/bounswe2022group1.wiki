@@ -291,3 +291,8 @@ Week5: [Android sign-up page is connected to the backend](https://github.com/bou
 Week5: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/385)<br>
 Week5: [Another Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/386)<br>
 Week5: [Making textview disappear after 2000ms](https://github.com/bounswe/bounswe2022group1/issues/388)<br>
+Week5: [Studying Kotlin Fundamentals - Ömer Özdemir](https://github.com/bounswe/bounswe2022group1/issues/407)
+Week5: [Studying Kotlin Retrofit- Ömer Özdemir](https://github.com/bounswe/bounswe2022group1/issues/408)
+Week5: [Studying Kotlin Retrofit- Ömer Özdemir](https://github.com/bounswe/bounswe2022group1/issues/408)
+Week5: [Studying Kenny Catch Game Kotlin - Ömer Özdemir](https://github.com/bounswe/bounswe2022group1/issues/410)
+Week5: [Studying OOP Kotlin - Ömer Özdemir](https://github.com/bounswe/bounswe2022group1/issues/411)
