@@ -219,3 +219,17 @@ Holiday
 * We have made several initiative work on android project.
 
 </details>
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended our fourth meeting, to prepare milestone 1 report | 8h | Meeting |
+| Coding and Management for Android Team. | 10h | Review |
+
+### Weekly Effort:
+* We have finished the Android part of the milestone 1.
+
+</details>
