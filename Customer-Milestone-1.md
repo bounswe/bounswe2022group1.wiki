@@ -16,6 +16,30 @@
 ### Individual Contribution Reports
 <details>
 <summary>Osman Fehmi ALBAYRAK</summary>
+**Member:** Osman Fehmi Albayrak, [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak), Group 1, Online Learning Project (OLP), 
+
+**Responsibilities:** I was responsible for reviewing and updating the Class Diagram of our application. Also, I am in the android sub-group, therefore, I was responsible for implementation of the android app with my team. Furthermore, I prepared a project plan for the android team, kept track of it and updated through the development process. Other than these, I was responsible for reviewing others issues and helping them.
+
+**Main Contributions:** I have created a Kotlin Project and pushed to our android branch. We followed that structure and updated it as needed. I have implemented a swipe view for the team, so this component can be used in other pages. Also implemented a Landing Page which gives general idea about fundamental features of our app. I have reviewed and updated the UML Class Diagram of the app. Prepared a project plan for android team.
+
+#### a. Code Related Significant Issues:
+* Implementing an initial Landing Page: [Issue #339](https://github.com/bounswe/bounswe2022group1/issues/339)
+* Implementing a swipe view for Landing Page and others: [Issue #391](https://github.com/bounswe/bounswe2022group1/issues/391)
+* Integrating the swipe view into the Landing Page: [Issue #393](https://github.com/bounswe/bounswe2022group1/issues/393)
+
+#### a. Management Related Significant Issues: 
+* Reviewing the Class Diagram: [Issue #290](https://github.com/bounswe/bounswe2022group1/issues/290)
+* Initializing and Structuring Project File: [Issue #341](https://github.com/bounswe/bounswe2022group1/issues/341)
+* Preparing the Project Plan for the Android Team: [Issue #441](https://github.com/bounswe/bounswe2022group1/issues/441)
+* Deliverable folder created and merged to the Master: [Issue #448](https://github.com/bounswe/bounswe2022group1/issues/448)
+* Updating Scenario & Mockups for Android: [Issue #443](https://github.com/bounswe/bounswe2022group1/issues/443)
+
+**Pull Requests:** 
+* Prepared deliverables file: [PR #447](https://github.com/bounswe/bounswe2022group1/pull/447)
+* Initial setup and the Landing Page: [PR #337](https://github.com/bounswe/bounswe2022group1/pull/337)
+* Helped initial design of sign in and sign up pages: [PR #353](https://github.com/bounswe/bounswe2022group1/pull/353)
+
+**Additional Information:** We had meetings constantly with the android team and helped each other a lot during the development.
 </details>
 <details>
 <summary>Mustafa ATAY</summary>
@@ -25,6 +49,7 @@
 <summary>Harun ERKURT</summary>
 
 **Member:** Harun ERKURT, Group1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Erkurt)
+
 
 **Responsibilities:** I have dealt with Scenario & Mockups creating the Scenario and Mockup slides with my teammate Ömer Özdemir, Ahmet Yazıcı. I have also designed the sign-in page of the app, I have designed the login page, By assigning the token I received from the backend to a global value, I ensured that the user was logged in or not. I also took part in the reviewing process for some of my teammates’ pull requests and issues.
 
