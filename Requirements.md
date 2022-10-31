@@ -189,7 +189,7 @@
 >
 > <summary> 1.2.2.2 Main Page </summary> 
 >
->* 1.2.2.2.1 Main page shall include timeline for logged in users and most popular courses for the guest users. 
+>* 1.2.2.2.1 Main page shall include most popular courses for the guest users. 
 >
 >  </details>
 >  <details>
