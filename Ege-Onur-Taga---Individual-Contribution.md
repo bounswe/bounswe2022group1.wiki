@@ -20,6 +20,10 @@
 * Added test cases for login, logout and register: https://github.com/bounswe/bounswe2022group1/pull/367
 * Adding communicator in parentheses next to me: https://github.com/bounswe/bounswe2022group1/pull/300
 
+**Additional Information:**
+Although initially not my responsibility, I had taken more roles than assumed in the implementation and in the deployment parts. I should have been responsible for deployment and a one back-end functionality only. Yet, since one of our friends in the backend team had a family related urgency, I had assumed most of the implementation parts. 
+
+
 
 
 
