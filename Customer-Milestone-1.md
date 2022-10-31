@@ -92,23 +92,23 @@ I have assumed several roles on top of my own to implement and bugfix several pa
 **Member:** Ömer Özdemir, Group 1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/%C3%96mer-%C3%96zdemir)
 
 **Responsibilities:** 
-I was responsible for designing sign-up page. 
-I was responsible for setting up group meetings with Android team members.
-I was responsible for reviewing my team member's work.
-I was responsible for distribution of the work to be done each member. (sign-up,login,landing page,home page etc.)
+* I was responsible for designing sign-up page. 
+* I was responsible for setting up group meetings with Android team members.
+* I was responsible for reviewing my team member's work.
+* I was responsible for distribution of the work to be done each member. (sign-up,login,landing page,home page etc.)
 
 
 
 **Main Contributions:** 
-I have implemented sign-up page for Android.
-I introduced retrofit library for our use from now on for api requests. 
-I introduced nice front-end designs to the team for our own use from now on.
-I introduced model-service-view pattern into our android repository.
-I participated in writing the android mockup scenario for milestone 1.
-I participated into the all group meetings both Android and overall team.
-I reviewed my team member's work.
-I solved my team member's problems that they encounter in Android Studio.
-I introduced Android label to our repository.
+* I have implemented sign-up page for Android.
+* I introduced retrofit library for our use from now on for api requests. 
+* I introduced nice front-end designs to the team for our own use from now on.
+* I introduced model-service-view pattern into our android repository.
+* I participated in writing the android mockup scenario for milestone 1.
+* I participated into the all group meetings both Android and overall team.
+* I reviewed my team member's work.
+* I solved my team member's problems that they encounter in Android Studio.
+* I introduced Android label to our repository.
 
 
 #### a. Code Related Significant Issues:
