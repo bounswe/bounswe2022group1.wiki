@@ -77,7 +77,7 @@
 * [Pulling codes to master](https://github.com/bounswe/bounswe2022group1/pull/436)
 
 **Additional Information:**
-I have assumed several roles on top of my own to implement and bugfix several pages of my friends. Also helped to improve the designs, and codes. Checked other developer teams apps to get ideas and use on our project.
+I have assumed several roles on top of my own to implement and bugfix several pages of my friends. I helped to improve the designs, and codes. Checked other developer teams apps to get ideas and use on our project. I gave ideas to the backend team for endpoints. I did research on the use of git and github in project development and determined the code development process of the whole group on github.
 
 </details>
 
