@@ -4,6 +4,7 @@
   * **Topic/Reason of Meeting :**  Deciding the technologies
 
   ## **Attendees:**
+  * Harun ERKURT
   * Ege Onur TAĞA 
   * Ece SARKIN 
   * Mustafa ATAY 
