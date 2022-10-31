@@ -88,7 +88,7 @@ I have assumed several roles on top of my own to implement and bugfix several pa
 <details>
 <summary>Ömer ÖZDEMİR</summary>
 </details>
-**Member:** Ömer Özdemir, Group 1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga)
+**Member:** Ömer Özdemir, Group 1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/%C3%96mer-%C3%96zdemir)
 
 **Responsibilities:** 
 I was responsible for designing sign-up page. 
