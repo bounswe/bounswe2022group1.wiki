@@ -40,10 +40,10 @@
 </details>
 
 
-<details>
+
 ### Android
 * [Android mockup for milestone1](https://github.com/bounswe/bounswe2022group1/wiki/Android-mockup-page-for-milestone1)
-</details>
+
 
 ### ![](https://i.ibb.co/qB1P08r/icons8-plan-17.png) API
 * [Budemi API Documentation](https://github.com/bounswe/bounswe2022group1/wiki/API-Documentation)
