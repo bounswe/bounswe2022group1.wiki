@@ -2,9 +2,7 @@
 [Requirements and the glossary](https://github.com/bounswe/bounswe2022group1/wiki/Requirements)
 ### Software Design (UML)
 [Class diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
-
 [Use case diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)   
-
 [Sequence diagrams](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)  
 ### Scenarios and Mockups
 [Android mockup for milestone1](https://github.com/bounswe/bounswe2022group1/wiki/Android-mockup-page-for-milestone1)
@@ -86,9 +84,34 @@ Although initially not my responsibility, I had taken more roles than assumed in
 
 **Responsibilities:** I have dealt with Scenario & Mockups creating the Scenario and Mockup slides with my teammate Ömer Özdemir. I have also designed the homepage of the app, I have designed the main page, changed the visibility of the buttons according to user token which is responsible for checking if the user is logged or guest. I also took part in the reviewing process for some of my teammates’ pull requests and issues.
 
-**Main Contributions:** 
+**Main Contributions:** I have implemented the xml and activity file of main page, found example png files on google and put on drawables. Used images for example main page and image buttons. I have also checked if user is logged or not and set visibility accordingly. I have reviewed and merged several files, made several pull requests for my own changes. I also bugfixed my friends code, solved the unexpected errors.
 
+#### a. Code Related Significant Issues:
 
+* [Collaborative Work on Android Studio](https://github.com/bounswe/bounswe2022group1/issues/346)
+* [Initial Homepage Commits](https://github.com/bounswe/bounswe2022group1/issues/349)
+* [View Binding Decision](https://github.com/bounswe/bounswe2022group1/issues/358)
+* [Buttons for Homepage](https://github.com/bounswe/bounswe2022group1/issues/366)
+* [Visibility Change on Guest](https://github.com/bounswe/bounswe2022group1/issues/417)
+
+#### b. Management Related Significant Issues:
+
+* [Sequence Diagram Revisions](https://github.com/bounswe/bounswe2022group1/issues/309)
+* [Android Team Meeting](https://github.com/bounswe/bounswe2022group1/issues/357)
+* [Modifying Requirements](https://github.com/bounswe/bounswe2022group1/issues/421)
+* [Creating Individual Report Template for Milestone 1](https://github.com/bounswe/bounswe2022group1/issues/421)
+* [Scenario & Mockups](https://github.com/bounswe/bounswe2022group1/issues/421)
+
+**Pull Requests:** 
+
+* [First Pull for Homepage](https://github.com/bounswe/bounswe2022group1/pull/348)
+* [Buttons added on Homepage](https://github.com/bounswe/bounswe2022group1/pull/365)
+* [Finalized Budemi Android Team](https://github.com/bounswe/bounswe2022group1/pull/418)
+* [Creating a Fresh Branch for Working Code](https://github.com/bounswe/bounswe2022group1/pull/429)
+* [Deleting Android from Master Because of an Error](https://github.com/bounswe/bounswe2022group1/pull/432)
+
+**Additional Information:**
+I have assumed several roles on top of my own to implement and bugfix several pages of my friends. Also helped to improve the designs, and codes. Checked other developer teams apps to get ideas and use on our project.
 
 </details>
 
