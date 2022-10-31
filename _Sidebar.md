@@ -39,6 +39,9 @@
 * [Teacher Mode](https://github.com/bounswe/bounswe2022group1/wiki/Teacher-User-Web-Scenario-and-Mockup)
 </details>
 
+### ![](https://i.ibb.co/qB1P08r/icons8-plan-17.png) API
+* [Budemi API Documentation](https://github.com/bounswe/bounswe2022group1/wiki/API-Documentation)
+
 ### Design
 * [Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)
