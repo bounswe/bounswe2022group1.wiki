@@ -253,6 +253,10 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Frontend: What is CSS? | 4 | Study | [381](https://github.com/bounswe/bounswe2022group1/issues/381) |
 | Frontend : Homepage v1 (template) | 6 | Code | [382](https://github.com/bounswe/bounswe2022group1/issues/382) |
 | Frontend: API iplementations of sign-up and sign-in pages | 1 | Code | [383](https://github.com/bounswe/bounswe2022group1/issues/383) |
+| Frontend: Profile Page | 2 | Code | [430](https://github.com/bounswe/bounswe2022group1/issues/430) |
+| Frontend: Token on local storage | 2 | Code | [433](https://github.com/bounswe/bounswe2022group1/issues/433) |
+| Frontend: Logout page  | 2 | Code | [435](https://github.com/bounswe/bounswe2022group1/issues/435) |
+
 
 </ul>
 </details>
