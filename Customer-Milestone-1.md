@@ -16,7 +16,9 @@
 ### Individual Contribution Reports
 <details>
 <summary>Osman Fehmi ALBAYRAK</summary>
-**Member:** Osman Fehmi Albayrak, [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak), Group 1, Online Learning Project (OLP), 
+**Member:** Osman Fehmi Albayrak, Group 1, Online Learning Project (OLP), 
+
+[Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak)
 
 **Responsibilities:** I was responsible for reviewing and updating the Class Diagram of our application. Also, I am in the android sub-group, therefore, I was responsible for implementation of the android app with my team. Furthermore, I prepared a project plan for the android team, kept track of it and updated through the development process. Other than these, I was responsible for reviewing others issues and helping them.
 
