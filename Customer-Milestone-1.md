@@ -9,6 +9,8 @@
 [Guest mode](https://github.com/bounswe/bounswe2022group1/wiki/Guest-Web-Scenario-and-Mockup)  
 [Teacher mode](https://github.com/bounswe/bounswe2022group1/wiki/Teacher-User-Web-Scenario-and-Mockup)  
 ### Project Plan
+[Project Plan for Android Team](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Android-Team)
+
 ### Individual Contribution Reports
 <details>
 <summary>Osman Fehmi ALBAYRAK</summary>
