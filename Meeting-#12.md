@@ -1,4 +1,4 @@
-## **Date and time:**  11/10/2022 03.00PM
+## **Date and time:**  18/10/2022 03.00PM
   * **Location:** BM B5
   * **Duration:** 2 hour
   * **Topic/Reason of Meeting :**  Milestone 1 next week's plan
