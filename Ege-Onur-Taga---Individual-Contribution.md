@@ -14,6 +14,7 @@
 * Checking and updating Glossary and Requirements: https://github.com/bounswe/bounswe2022group1/issues/297
 * Reviewing Semantic Search Page: https://github.com/bounswe/bounswe2022group1/issues/298
 * Preparing a presentation and scenarios for Milestone 1 Customer Meeting: https://github.com/bounswe/bounswe2022group1/issues/405
+* Editing authentication related requirements slightly: https://github.com/bounswe/bounswe2022group1/issues/437
 
 **Pull Requests:** 
 * Backend-dev Login, logout and change password functionalities: https://github.com/bounswe/bounswe2022group1/pull/364
