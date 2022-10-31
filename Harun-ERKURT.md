@@ -109,8 +109,135 @@ Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I 
 | Home wiki page edited   | 1h | Task |
 | Helped organize the entire milestone 1 report  | 3h | Task |
 
+<details>
+  <summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the lecture.   | 2h | Lecture |
+| Attended the PS.   | 2h | Meeting |
+| Studied Web development in general   | 4h | Task |
+| Studied for the course content.   | 2h | Task |
+
+</details>
 
 
+<details>
+  <summary>Week 8 - Spring Break</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting where we discussed which web framework to choose for the practice application.  | 2h | Meeting |
+| Read and researched the practice app assignment description.    | 1.30h | Task |
+| Studied for the course content: Implementation-Configuration.   | 3h | Task |
+| Studied Django Framework.   | 3h | Task |
+
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the lecture.  | 2h | Lecture |
+| Attended the PS.    | 2h | Lecture |
+| Practiced git and learned various GitHub functionalities.   | 2h | Task |
+
+</details>
+
+
+
+<details>
+  <summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the lecture.  | 2h | Lecture |
+| Attended the PS.    | 2h | Lecture |
+| Studied Docker and web development basics.   | 4h | Task |
+| Studied API development in general.   | 3h | Task |
+
+</details>
+
+<details>
+  <summary>Week 11 - Practice App</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Found a wikipedia API, which I will use as an endpoint in the project and learned how to use it.  | 1.30h | Implementation |
+| Implemented the front end of the specify preferences functionality in the practice app.  | 3h | Implementation |
+| Implemented the back-end parts of the API calls, write post and get methods.  | 7h | Implementation |
+| Made a connection with the front end.  | 1h | Implementation |
+| Wrote unit tests | 3h | Implementation |
+| Bug-fixed the project.  | 2h | Bug-fix |
+| Reviewed many codes and pull requests | 5h | Review |
+| Prepared the requirements for the practice application | 2h | Task |
+| Contributed to the use case and class diagrams | 1.30h | Task |
+| Prepared a sequence diagram for the practice app | 1.30h | Task |
+| Prepared the executive summary and requirements, diagrams parts of the milestone 2 report | 2h | Task |
+| Prepared API documentation | 1.30h | Task |
+| Prepared the individual report for the practice app. | 8h | Task |
+| Dockerized the application. | 6h | Task |
+
+
+
+
+
+
+
+
+</details>
+
+
+
+
+
+</details>
+
+
+## CMPE451 Weekly Effort
+
+<details>
+<summary>Week 1</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Met with the team in weekly meeting and discussed how to integrate new team members into the team   | 1h | Meeting |
+| Reviewed Glossary&Requirements Pages   | 30m | Documentation |
+| Reviewed Semantic Search page   | 1h | Documentation |
+
+</details>
+<details>
+<summary>Week 2</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting  | 1h | Meeting |
+| Studied Android Studio from a tutorial and through experimentation as can be followed in this issue [#409](https://github.com/bounswe/bounswe2022group1/issues/409)   | 6h | Research |
+</details>
+
+
+<details>
+<summary>Week 3</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting  | 1h | Meeting |
+| Learning Android Studio from a tutorial and by self experimentation [#409](https://github.com/bounswe/bounswe2022group1/issues/409)   | 4h | Research |
+| Meeting with the android team in which we finished implementing a nicely structured Android project, which I deployed lates [#406](https://github.com/bounswe/bounswe2022group1/issues/406)   | 12h | Meeting |
+| determining how we should develop code and opening related branches  [#334](https://github.com/bounswe/bounswe2022group1/issues/334)   | 4h | Implementation |
+
+
+</details>
 
 
 
