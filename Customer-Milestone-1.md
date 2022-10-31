@@ -51,10 +51,9 @@
 
 **Member:** Harun ERKURT, Group1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Erkurt)
 
+**Responsibilities:** I Defined sdk version, android studio version and creating the first project from template. I defined new branches name and creating new branches to speed up the development process and develop more stable codes. I created 3 new branches for this: android_main, android_test, and android_dev. I have dealt with Scenario & Mockups creating the Scenario and Mockup slides with my teammate Ömer Özdemir, Ahmet Yazıcı. I have also designed the sign-in page of the app, I have designed the login page, By assigning the token I received from the backend to a global value, I ensured that the user was logged in or not. I also took part in the reviewing process for some of my teammates’ pull requests and issues. 
 
-**Responsibilities:** I have dealt with Scenario & Mockups creating the Scenario and Mockup slides with my teammate Ömer Özdemir, Ahmet Yazıcı. I have also designed the sign-in page of the app, I have designed the login page, By assigning the token I received from the backend to a global value, I ensured that the user was logged in or not. I also took part in the reviewing process for some of my teammates’ pull requests and issues.
-
-**Main Contributions:** I have implemented the xml and activity file of sign-in page, found example png files on google and put on drawables. I enabled the user to login by sending a request to the back-end. I have reviewed and merged several files, made several pull requests for my own changes. I also bugfixed my friends code, solved the unexpected errors.
+**Main Contributions:** Determining which tools to use while doing the project. I have implemented the xml and activity file of sign-in page, found example png files on google and put on drawables. I enabled the user to login by sending a request to the back-end. I have reviewed and merged several files, made several pull requests for my own changes. I also bugfixed my friends code, solved the errors. I defined new branches name and creating new branches to speed up the development process and develop more stable codes. 
 
 #### a. Code Related Significant Issues:
 
@@ -65,6 +64,11 @@
 
 #### b. Management Related Significant Issues:
 
+* [Learning Android Studio and Kotlin](https://github.com/bounswe/bounswe2022group1/issues/409)
+* [Defining and Creating New Branches](https://github.com/bounswe/bounswe2022group1/issues/334)
+* [Meeting with the Android team for milestone1](https://github.com/bounswe/bounswe2022group1/issues/440)
+* [Group meeting with the Android Team](https://github.com/bounswe/bounswe2022group1/issues/445)
+* [Preparation of milestone 1](https://github.com/bounswe/bounswe2022group1/issues/446)
 
 **Pull Requests:** 
 
