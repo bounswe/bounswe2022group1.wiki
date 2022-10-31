@@ -75,8 +75,19 @@ Although initially not my responsibility, I had taken more roles than assumed in
 
 
 </details>
+
 <details>
+
 <summary>Ahmet YAZICI</summary>
+
+**Member:** Ahmet Cemil YAZICI, Group1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
+
+**Responsibilities:** I have dealt with Scenario & Mockups creating the Scenario and Mockup slides with my teammate Ömer Özdemir. I have also designed the homepage of the app, I have designed the main page, changed the visibility of the buttons according to user token which is responsible for checking if the user is logged or guest. I also took part in the reviewing process for some of my teammates’ pull requests and issues.
+
+**Main Contributions:** 
+
+
+
 </details>
 
 ### Customer Milestone 1 Group Review
