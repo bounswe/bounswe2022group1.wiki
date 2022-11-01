@@ -306,6 +306,7 @@ I have attended Lectures, Problem Sessions, all the team meetings and frontend t
 * Frontend: API iplementations of sign-up and sign-in pages: https://github.com/bounswe/bounswe2022group1/issues/383
 * Frontend: for the v0.2, needs : https://github.com/bounswe/bounswe2022group1/issues/387
 * Frontend: Group meeting: https://github.com/bounswe/bounswe2022group1/issues/389
+* Frontend: Forgot password: https://github.com/bounswe/bounswe2022group1/issues/474
 * Frontend: Content of the Homepage: https://github.com/bounswe/bounswe2022group1/issues/394
 * Frontend: Profile Page: https://github.com/bounswe/bounswe2022group1/issues/430
 * Frontend: Token on local storage: https://github.com/bounswe/bounswe2022group1/issues/433
