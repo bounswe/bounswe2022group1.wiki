@@ -90,7 +90,36 @@ I have assumed several roles on top of my own to implement and bugfix several pa
 <summary>Hüseyin Seyyid KAPLAN</summary>
 </details>
 <details>
-<summary>Kamil KORKUT</summary>
+<summary>Kamil Korkut</summary>
+
+**Member:** Kamil Korkut, Group 1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Kamil-Korkut)
+
+**Responsibilities:** 
+* I was responsible for implementing form validations for sign-in and sign-up pages.
+* I was responsible for designing and implementing the forgot password page.
+* I was responsible for reviewing issues.
+
+
+**Main Contributions:** 
+* I have implemented form validations to sing-in and sign-up pages.
+* I have designed and implemented the forgot password page.
+* I have reviewed some issues.
+
+
+#### a. Code Related Significant Issues:
+* Frontend: Form Validation: [#396](https://github.com/bounswe/bounswe2022group1/issues/396)
+* Frontend: Creating Forgot Password Page: [#399](https://github.com/bounswe/bounswe2022group1/issues/399)
+
+
+#### a. Management Related Significant Issues: 
+* Updating Personal Wiki Page [#310](https://github.com/bounswe/bounswe2022group1/issues/310)
+* Kamil Korkut - Individual Contribution Report [#461](https://github.com/bounswe/bounswe2022group1/issues/461)
+
+
+**Pull Requests:** 
+* React authentication page [PR #395](https://github.com/bounswe/bounswe2022group1/pull/395)
+(This is Hüseyin’s pull request, but I have worked on his branch so I could not open a pull request. But my work is here.)
+
 </details>
 <details>
 <summary>Ömer ÖZDEMİR</summary>
