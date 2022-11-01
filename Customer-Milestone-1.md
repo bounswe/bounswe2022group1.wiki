@@ -136,6 +136,7 @@ I have assumed several roles on top of my own to implement and bugfix several pa
 **Pull Requests:** 
 
 * After Implementing register functionality changing some paramater names:https://github.com/bounswe/bounswe2022group1/pull/469
+* Individual Contribution report is added: https://github.com/bounswe/bounswe2022group1/pull/479 
 
 </details>
 <details>
