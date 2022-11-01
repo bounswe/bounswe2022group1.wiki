@@ -12,6 +12,7 @@
 [Teacher mode](https://github.com/bounswe/bounswe2022group1/wiki/Teacher-User-Web-Scenario-and-Mockup)  
 ### Project Plan
 [Project Plan for Android Team](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Android-Team)
+[Project Plan for Backend Team](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Backend-Team)
 
 ### Individual Contribution Reports
 <details>
