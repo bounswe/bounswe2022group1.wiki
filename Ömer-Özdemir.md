@@ -296,3 +296,5 @@ Week5: [Studying Kotlin Retrofit- Ömer Özdemir](https://github.com/bounswe/bou
 Week5: [Studying Kotlin Retrofit- Ömer Özdemir](https://github.com/bounswe/bounswe2022group1/issues/408)<br>
 Week5: [Studying Kenny Catch Game Kotlin - Ömer Özdemir](https://github.com/bounswe/bounswe2022group1/issues/410)<br>
 Week5: [Studying OOP Kotlin - Ömer Özdemir](https://github.com/bounswe/bounswe2022group1/issues/411)<br>
+Week5: [Bug fix for user logout page. (user_token is set to "")](https://github.com/bounswe/bounswe2022group1/pull/452)<br>
+Week5: [Milestone .md files are added)](https://github.com/bounswe/bounswe2022group1/pull/451)<br>
