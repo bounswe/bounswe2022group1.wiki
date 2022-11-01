@@ -237,6 +237,80 @@ I have attended Lectures, Problem Sessions, all the team meetings and frontend t
 </details>
 <details>
 <summary>Kadir Gökhan SEZER</summary>
+
+
+**Responsibilities:** 
+* I was responsible for designing homepage page. 
+* I was responsible for deployment of the project.
+* I was responsible for reviewing my team member's work.
+* I was responsible for distribution of the work to be done each member. 
+* I was responsible to help my team if they needed.
+
+
+
+**Main Contributions:** 
+* I have implemented home-page for Web.
+* I struggled with understanding the login and sign up part. I fixed them.
+* I made the api connections of the login,logout,register and sign up pages.
+* I did research to show my teammates beautiful website designs.
+* I compared website designs and chose the most suitable one with my group friends.
+* I participated into the all group meetings both Frontend and overall team.
+* I built the Reactjs project structure. I designed the folder structure. I adjusted the project accordingly.
+* I also handled the token based system. 
+* I reviewed my team member's work.
+* I helped my friends with reactjs. I helped them when they had problems.
+* I introduced Frontend,Android and Backend label to our repository.
+* I created the profile page. When I log in, I set it to go to the profile page with that token. With that token, I set it to logout and go to the homepage again. I set the profile page checking for the existence of the token. Ece filled out the profile part.
+* I made the necessary preparations for the deployment part. I worked it from this [site](https://jsramblings.com/dockerizing-a-react-app/). I asked my friends to fulfill their responsibilities. I waited for them to do it. If they won't, I told them to tell me that I would do the deployment part accordingly. There was no answer. I wrote the Dockerfile. @Ege did the deployment part. During this process, we had these problems because of my teammates not helping us.
+
+
+#### a. Code Related Significant Issues:
+* Know-how about Docker: https://github.com/bounswe/bounswe2022group1/issues/307
+* React Learning : https://github.com/bounswe/bounswe2022group1/issues/322
+* Frontend: ReactJS Folder Structure: https://github.com/bounswe/bounswe2022group1/issues/373
+* Frontend: Usage of Mui: https://github.com/bounswe/bounswe2022group1/issues/374
+* Frontend: Sync with the Huseyyin Seyyid: https://github.com/bounswe/bounswe2022group1/issues/375
+* Frontend: What is API over ReactJS?: https://github.com/bounswe/bounswe2022group1/issues/376
+* Frontend: Onclick funtion over href: https://github.com/bounswe/bounswe2022group1/issues/377
+* Frontend: How to run react on other parts: https://github.com/bounswe/bounswe2022group1/issues/378
+* Frontend: Create temporary logo: https://github.com/bounswe/bounswe2022group1/issues/379
+* Frontend: Domain of the project: https://github.com/bounswe/bounswe2022group1/issues/380
+* Frontend: What is CSS?: https://github.com/bounswe/bounswe2022group1/issues/381
+* Frontend: Homepage template: https://github.com/bounswe/bounswe2022group1/issues/382
+* Frontend: API iplementations of sign-up and sign-in pages: https://github.com/bounswe/bounswe2022group1/issues/383
+* Frontend: for the v0.2, needs : https://github.com/bounswe/bounswe2022group1/issues/387
+* Frontend: Group meeting: https://github.com/bounswe/bounswe2022group1/issues/389
+* Frontend: Content of the Homepage: https://github.com/bounswe/bounswe2022group1/issues/394
+* Frontend: Profile Page: https://github.com/bounswe/bounswe2022group1/issues/430
+* Frontend: Token on local storage: https://github.com/bounswe/bounswe2022group1/issues/433
+* Frontend: Logout page: https://github.com/bounswe/bounswe2022group1/issues/435
+* Frontend: with the help of @egetaga, Dockerfile: https://github.com/bounswe/bounswe2022group1/issues/464
+* Frontend: Data structure of webpage: https://github.com/bounswe/bounswe2022group1/issues/468
+
+#### a. Management Related Significant Issues: 
+* Group work distribution: https://github.com/bounswe/bounswe2022group1/issues/281
+* Adding Labels: https://github.com/bounswe/bounswe2022group1/issues/321
+* Checking group members: https://github.com/bounswe/bounswe2022group1/issues/282
+* Reviewing GDPR Rules: https://github.com/bounswe/bounswe2022group1/issues/294
+* Reviewing KVKK Rules: https://github.com/bounswe/bounswe2022group1/issues/295
+* Correcting the ambiguity on the issue: https://github.com/bounswe/bounswe2022group1/issues/296
+* Reviewing Contribution Plan: https://github.com/bounswe/bounswe2022group1/issues/301
+* Reviewing Homepage: https://github.com/bounswe/bounswe2022group1/issues/303
+* Outcomes of the meeting on 11.10.2022: https://github.com/bounswe/bounswe2022group1/issues/308
+* Frontend Team Meeting: https://github.com/bounswe/bounswe2022group1/issues/318
+* We need labels like Frontend,Backend, etc.:https://github.com/bounswe/bounswe2022group1/issues/321
+* Group mail: https://github.com/bounswe/bounswe2022group1/issues/324
+* Issue Template V2: https://github.com/bounswe/bounswe2022group1/issues/330
+* Meeting with the team: https://github.com/bounswe/bounswe2022group1/issues/374
+* Review of requirements: https://github.com/bounswe/bounswe2022group1/issues/470
+* User requirements is reviewed. : https://github.com/bounswe/bounswe2022group1/issues/479
+* Glossary and Requirements for Practice.app is reviewed.: https://github.com/bounswe/bounswe2022group1/issues/471
+
+
+**Pull Requests:** 
+** I created the frontend-v0.2 branch. The whole project is based on that brach. All of the team worked on that. 
+
+
 </details>
 <details>
 <summary>Ege Onur TAĞA</summary>
