@@ -141,6 +141,39 @@ I have assumed several roles on top of my own to implement and bugfix several pa
 </details>
 <details>
 <summary>Ece SARKIN</summary>
+
+**Member:** Ece Sarkın, Group 1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Ece-Sarkın)
+
+**Responsibilities:** 
+* I was responsible for sharing meeting notes with my team.  
+* I was responsible for designing and implementing the profile page on Web.  
+* I was responsible for creating Milestone 1 report outline.
+* I was responsible for creating the project plan for the Front-end team.
+I have attended Lectures, Problem Sessions, all the team meetings and frontend team meetings.  
+
+
+
+**Main Contributions:** 
+* I have uploaded each week's meeting notes on our Wiki.
+* I have designed and implemented the profile page of the Web application.
+* I have created an outline for Customer Milestone 1 report.
+* I have revised last semester's Use case diagram.
+* I have reviewed my friends' issues.
+
+
+#### a. Code Related Significant Issues:
+* Profile page: [#450](https://github.com/bounswe/bounswe2022group1/issues/450)
+
+#### a. Management Related Significant Issues: 
+* Review Use case [#292](https://github.com/bounswe/bounswe2022group1/issues/292)
+* Meeting notes  [#291](https://github.com/bounswe/bounswe2022group1/issues/291), [#325](https://github.com/bounswe/bounswe2022group1/issues/325), [#326](https://github.com/bounswe/bounswe2022group1/issues/326), [#400](https://github.com/bounswe/bounswe2022group1/issues/400)
+* Frontend project plan [#458](https://github.com/bounswe/bounswe2022group1/issues/458)
+* Customer Milestone 1 report outline [#401](https://github.com/bounswe/bounswe2022group1/issues/401)
+
+
+**Pull Requests:** 
+* Profile page [PR #449](https://github.com/bounswe/bounswe2022group1/pull/449)
+
 </details>
 <details>
 <summary>Kadir Gökhan SEZER</summary>
