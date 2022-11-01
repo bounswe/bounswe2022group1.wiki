@@ -256,6 +256,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Profile Page | 2 | Code | [430](https://github.com/bounswe/bounswe2022group1/issues/430) |
 | Frontend: Token on local storage | 2 | Code | [433](https://github.com/bounswe/bounswe2022group1/issues/433) |
 | Frontend: Logout page  | 2 | Code | [435](https://github.com/bounswe/bounswe2022group1/issues/435) |
+| Frontend: with the help of @egetaga, Dockerfile | 1 | Code | [464](https://github.com/bounswe/bounswe2022group1/issues/464) |
 
 
 </ul>
