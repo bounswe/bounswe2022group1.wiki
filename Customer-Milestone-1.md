@@ -268,6 +268,8 @@ I have attended Lectures, Problem Sessions, all the team meetings and frontend t
 * I was responsible for reviewing my team member's work.
 * I was responsible for distribution of the work to be done each member. 
 * I was responsible to help my team if they needed.
+* I was responsible to follow what the rest of the team has done.
+
 
 
 
@@ -290,6 +292,7 @@ I have attended Lectures, Problem Sessions, all the team meetings and frontend t
 #### a. Code Related Significant Issues:
 * Know-how about Docker: https://github.com/bounswe/bounswe2022group1/issues/307
 * React Learning : https://github.com/bounswe/bounswe2022group1/issues/322
+* Frontend: NPM: https://github.com/bounswe/bounswe2022group1/issues/473
 * Frontend: ReactJS Folder Structure: https://github.com/bounswe/bounswe2022group1/issues/373
 * Frontend: Usage of Mui: https://github.com/bounswe/bounswe2022group1/issues/374
 * Frontend: Sync with the Huseyyin Seyyid: https://github.com/bounswe/bounswe2022group1/issues/375
