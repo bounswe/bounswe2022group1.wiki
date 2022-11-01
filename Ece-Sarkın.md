@@ -132,7 +132,6 @@ I'm a senior computer engineering student at Bogazici University. This semester 
   |----|---------|----------|
   |Attend the meeting|3h|Meeting|
  |Typing, editing, and uploading of the meeting notes [#326](https://github.com/bounswe/bounswe2022group1/issues/326)|50m|Documentation|
-  |Practice React [#319](https://github.com/bounswe/bounswe2022group1/issues/319)|4h|Practice|
 
 </details>
 <details>
@@ -140,8 +139,11 @@ I'm a senior computer engineering student at Bogazici University. This semester 
 
   |Task|Duration|Type|
   |----|---------|----------|
-  |Attend the meeting|1h|Meeting|
+  |Attend the team meetings|3h|Meeting|
  |Typing, editing, and uploading of the meeting notes [#400](https://github.com/bounswe/bounswe2022group1/issues/400)|50m|Documentation|
-  |Practice React [#319](https://github.com/bounswe/bounswe2022group1/issues/319)|4h|Practice|
+  |Implement Profile Page for Frontend [](url)|5h|Implementation|
+ |Project plan [#458](https://github.com/bounswe/bounswe2022group1/issues/458)|2h|Documentation|
+ |Meeting for deployment [#426](https://github.com/bounswe/bounswe2022group1/issues/462)|1h|Meeting|
+ |Review code and issues|30m|Task|
 
 </details>
