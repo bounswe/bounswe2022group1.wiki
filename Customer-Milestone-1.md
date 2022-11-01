@@ -1,8 +1,8 @@
 ### Software Requirements Specification
 [Requirements and the glossary](https://github.com/bounswe/bounswe2022group1/wiki/Requirements)
 ### Software Design (UML)
-[Class diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
-[Use case diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)   
+[Class diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)\
+[Use case diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)\
 [Sequence diagrams](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)  
 ### Scenarios and Mockups
 [Android mockup for milestone1](https://github.com/bounswe/bounswe2022group1/wiki/Android-mockup-page-for-milestone1)
