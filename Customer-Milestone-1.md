@@ -309,6 +309,7 @@ I have attended Lectures, Problem Sessions, all the team meetings and frontend t
 * Frontend: Logout page: https://github.com/bounswe/bounswe2022group1/issues/435
 * Frontend: with the help of @egetaga, Dockerfile: https://github.com/bounswe/bounswe2022group1/issues/464
 * Frontend: Data structure of webpage: https://github.com/bounswe/bounswe2022group1/issues/468
+* Frontend: Final version: https://github.com/bounswe/bounswe2022group1/issues/472
 
 #### a. Management Related Significant Issues: 
 * Group work distribution: https://github.com/bounswe/bounswe2022group1/issues/281
