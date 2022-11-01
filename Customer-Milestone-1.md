@@ -337,7 +337,7 @@ I have attended Lectures, Problem Sessions, all the team meetings and frontend t
 
 **Pull Requests:** 
 ** I created the frontend-v0.2 branch. The whole project is based on that brach. All of the team worked on that. 
-
+* 0.1.0-alpha #475: https://github.com/bounswe/bounswe2022group1/pull/475
 
 </details>
 <details>
