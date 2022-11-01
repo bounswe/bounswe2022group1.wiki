@@ -139,8 +139,10 @@ I have assumed several roles on top of my own to implement and bugfix several pa
 * Individual Contribution report is added: https://github.com/bounswe/bounswe2022group1/pull/479 
 
 </details>
+
 <details>
 <summary>Hüseyin Seyyid KAPLAN</summary>
+
 **Member:** Hüseyin Seyyid KAPLAN, Group1, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/H%C3%BCseyin-Seyyid-Kaplan)
 
 **Responsibilities:** 
