@@ -61,6 +61,7 @@
 * [Project Libre File](https://github.com/bounswe/bounswe2022group1/wiki/Project-Libre-File)
 * [Project Plan for Android Team](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Android-Team)
 * [Project Plan for Frontend Team](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Frontend-Team)
+* [Project Plan for Backend Team](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Backend-Team)
 
 ### Practice App
 * [Glossary&Requirements for Practice App](https://github.com/bounswe/bounswe2022group1/wiki/Glossary-and-Requirements-for-PracticeApp)
