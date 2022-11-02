@@ -273,7 +273,7 @@ Week2: [Participated to Meeting #10](https://github.com/bounswe/bounswe2022group
 Week2: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/311)<br>
 Week2: [Initialization of Android Studio](https://github.com/bounswe/bounswe2022group1/issues/316)<br>
 <br>
-Week3: [Participated to Meeting #11](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2312)]<br>(https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2311)<br>
+Week3: [Participated to Meeting #11](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2312)<br>(https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2311)<br>
 Week3: [Sign-in and Sign-up pages for Android Application](https://github.com/bounswe/bounswe2022group1/issues/333)<br>
 Week3: [Sign up page for Android App](https://github.com/bounswe/bounswe2022group1/issues/340)<br>
 <br>
