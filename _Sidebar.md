@@ -74,7 +74,7 @@
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2022group1/wiki/Responsibility-Assignment-Matrix)
 
 ### Milestones
-* [CMPE451 - Milestone 1 - Group Review](https://github.com/bounswe/bounswe2022group1/wiki/(CMPE451---Milestone-1)-Group-1-Group-Review)
+* [CMPE451 Group Review (Milestone 1)](https://github.com/bounswe/bounswe2022group1/wiki/(CMPE451---Milestone-1)-Group-1-Group-Review)
 
 ***
 ### ![](https://img.icons8.com/external-microdots-premium-microdot-graphic/16/000000/external-notes-communication-multimedia-vol2-microdots-premium-microdot-graphic.png) Meeting Notes
