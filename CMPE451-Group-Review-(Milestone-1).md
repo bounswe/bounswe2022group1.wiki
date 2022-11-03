@@ -37,6 +37,7 @@
 ---------
 
 ## Summary of Individual Work
+
 - **Ömer Özdemir:**
 |Issue Title|Link|
 |-----|:--------:|
