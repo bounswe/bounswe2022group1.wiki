@@ -15,6 +15,22 @@
 
 ## List and Status of Deliverables
 
+|Deliverable|Status|Date Delivered| 
+|-----|:--------:|:------:| 
+|[Software Requirements Specification](https://github.com/bounswe/bounswe2022group1/wiki/Requirements)| Delivered |01/11/2022 |
+|[Software Design (UML):Use-Case Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)|Delivered|01/11/2022|
+|[Software Design (UML):Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)|Delivered|01/11/2022|
+|[Software Design (UML):Sequence Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)|Delivered|01/11/2022|
+|Scenarios and Mockups ([1](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup),   [2](https://github.com/bounswe/bounswe2022group1/wiki/Guest-Web-Scenario-and-Mockup),  [3](https://github.com/bounswe/bounswe2022group1/wiki/Teacher-User-Web-Scenario-and-Mockup), [Android](https://github.com/bounswe/bounswe2022group1/wiki/Android-mockup-page-for-milestone1))| Delivered | 01/11/2022|
+|[Project Plan Android](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Android-Team)|Delivered|01/11/2022|
+|[Project Plan Frontend](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Frontend-Team)|Delivered|01/11/2022|
+|[Project Plan Backend](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Backend-Team)|Delivered|01/11/2022|
+|[Individual Contribution Reports](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_1/Customer_Milestone_1.md)|Delivered|01/11/2022|
+|[Android Software](https://github.com/bounswe/bounswe2022group1/tree/master/deliverables/CMPE451_Customer_Presentation_Milestone_1/android) | Delivered | 01/11/2022| 
+|[Backend Software](https://github.com/bounswe/bounswe2022group1/tree/master/deliverables/CMPE451_Customer_Presentation_Milestone_1/backend) | Delivered | 01/11/2022| 
+|[Frontend Software ](https://github.com/bounswe/bounswe2022group1/tree/master/frontend) | Delivered | 01/11/2022| 
+|Group Review (This Document) | Delivered | 04/11/2022|
+
 ---------
 
 ## Evaluation of Deliverables
