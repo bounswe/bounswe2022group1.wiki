@@ -41,7 +41,8 @@
 - **Ömer Özdemir:**
   |Issue Title|Link|
   |-----|:--------:|
-  |deneme1|[Issue Link](deneme.com)|
+  |Review of Semantic Search, Fundamental Features of the Project and Project Libre File |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/285)|
+  |Creating project plan|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/286)|
 
 
   |Pull Request Title|Link|
