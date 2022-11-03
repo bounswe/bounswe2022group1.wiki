@@ -33,6 +33,13 @@
 
 ## Responsibilities
 
+**Member:** Ömer Özdemir
+
+**Responsibilities:** 
+* I was responsible for designing sign-up page. 
+* I was responsible for setting up group meetings with Android team members.
+* I was responsible for reviewing my team member's work.
+* I was responsible for distribution of the work to be done each member. (sign-up,login,landing page,home page etc.)
 
 ---------
 
