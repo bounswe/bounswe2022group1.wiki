@@ -41,7 +41,7 @@
 - **Ömer Özdemir:**
   |Issue Title|Link|
   |-----|:--------:|
-|Topic|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/350)|
+|deneme2|[Issue](https://github.com/bounswe/bounswe2022group1/issues/380)|
 
 
   |Pull Request Title|Link|
