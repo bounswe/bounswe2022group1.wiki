@@ -1,4 +1,4 @@
-# Group 1 - Milestone 1 - Group Review
+# CMPE451 - Group Review (Milestone 1)
 
 1. [Executive Summary](#executive-summary)
 2. [List and status of deliverables](#list-and-status-of-deliverables)
