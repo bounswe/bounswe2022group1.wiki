@@ -74,6 +74,7 @@
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2022group1/wiki/Responsibility-Assignment-Matrix)
 
 ### Milestones
+* [CMPE451 - Customer Milestone 1](https://github.com/bounswe/bounswe2022group1/wiki/Customer-Milestone-1)
 * [CMPE451 Group Review (Milestone 1)](https://github.com/bounswe/bounswe2022group1/wiki/CMPE451-Group-Review-(Milestone-1))
 
 ***
