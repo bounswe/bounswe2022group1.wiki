@@ -65,4 +65,6 @@
 
   |Pull Request Title|Link|
   |-----|:--------:|
-  |Pull topic|[#354](https://github.com/bounswe/bounswe2022group1/pull/354)|
+  |Bug fix for user logout page. (user_token is set to "") |[#452](https://github.com/bounswe/bounswe2022group1/pull/452)|
+  |Milestone 1 report added) |[#451](https://github.com/bounswe/bounswe2022group1/pull/451)|
+  |Budemi Android partially completed.) |[#397](https://github.com/bounswe/bounswe2022group1/pull/397)|
