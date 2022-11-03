@@ -29,30 +29,20 @@
 
 ## Requirements
 
-### 1. Functional Requirements
-### 1.1 User Requirements
-<details>
-  <summary> 1.1.1 Authentication </summary>
+##### 1.1.1.1 Sign up
+* 1.1.1.1.1 Users shall sign up to enroll the courses on the online learning platform by specifying their username, password and an e-mail in the sign-up process.
+* 1.1.1.1.2 Guest user’s username should not be taken by another account beforehand.
+* 1.1.1.1.2 E-mail, password and username in the Android version can be at most 25 letters.
+* 1.1.1.1.3 When guest user signs up, it automatically signs-in with the information given at sign-up step.
 
-> <details>
-> <summary> 1.1.1.1 Sign up </summary>
->
->* 1.1.1.1.1 Users shall sign up to enroll the courses on the online learning platform by specifying their username, password and an e-mail in the sign-up process.
->* 1.1.1.1.2 Guest user’s username should not be taken by another account beforehand.
->* 1.1.1.1.2 E-mail, password and username in the Android version can be at most 25 letters.
->* 1.1.1.1.3 When guest user signs up, it automatically signs-in with the information given at sign-up step.
-</details>
-
-> <details>
->
-> <summary> 1.1.1.2 Username, password </summary>
-> 
->* 1.1.1.2.1 A user shall select a unique username and a password containing at least 8 letters. 
->* 1.1.1.2.2 A user shall be able to change her password. 
-></details>
+##### 1.1.1.2 Username, password
+* 1.1.1.2.1 A user shall select a unique username and a password containing at least 8 letters.
+* 1.1.1.2.2 A user shall be able to change her password.
 
 
-</details> <!-- end of functional requirements --->
+##### 1.1.1.4 Sign in
+* 1.1.1.4.1 A user shall enter her password correctly. If she fails to enter her password correctly six times, she shall be blocked from further retrying.
+* 1.1.1.4.2 A user shall recover her password if she is blocked from further retrying, for typing wrong password six times.
 
 
 ## Responsibilities
