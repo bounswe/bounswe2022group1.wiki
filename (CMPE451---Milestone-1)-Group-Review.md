@@ -1,4 +1,4 @@
-# Group 2 - Milestone 1 - Group Review
+# Group 1 - Milestone 1 - Group Review
 
 1. [Executive Summary](#executive-summary)
 2. [List and status of deliverables](#list-and-status-of-deliverables)
