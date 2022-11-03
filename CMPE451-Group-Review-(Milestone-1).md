@@ -42,7 +42,6 @@
   |Issue Title|Link|
   |-----|:--------:|
 |Topic|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/350)|
-|Topic2|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/350)|
 
 
   |Pull Request Title|Link|
