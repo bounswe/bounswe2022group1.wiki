@@ -39,11 +39,11 @@
 ## Summary of Individual Work
 
 - **Ömer Özdemir:**
-|Issue Title|Link|
-|-----|:--------:|
+  |Issue Title|Link|
+  |-----|:--------:|
 |Topic|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/350)|
 |Topic2|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/350)|
 
-|Pull Request Title|Link|
-|-----|:--------:|
+  |Pull Request Title|Link|
+  |-----|:--------:|
 |Pull topic|[#354](https://github.com/bounswe/bounswe2022group1/pull/354)|
