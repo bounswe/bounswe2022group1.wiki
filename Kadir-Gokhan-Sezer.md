@@ -257,13 +257,41 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Token on local storage | 2 | Code | [433](https://github.com/bounswe/bounswe2022group1/issues/433) |
 | Frontend: Logout page  | 2 | Code | [435](https://github.com/bounswe/bounswe2022group1/issues/435) |
 | Frontend: with the help of @egetaga, Dockerfile | 1 | Code | [464](https://github.com/bounswe/bounswe2022group1/issues/464) |
+| Changes according to the new term #302| 2 | PR |[PR#302](https://github.com/bounswe/bounswe2022group1/pull/302)|
+| addition of newcomers #305 | 2 | PR |[PR#305](https://github.com/bounswe/bounswe2022group1/pull/305)|
 
 
 </ul>
 </details>
+<details>
+<summary>Week 6</summary>
+<ul>
+
+| Task | Duration | Type | Related Links |
+| --- | --- | --- | --- |
+| Regular meeting with the crew | 2h | Meeting | |
+| Regular class + PS hours | 4h | Watching | |
+| Studied ReactJS | 3h | Learning | https://reactjs.org/ | 
+| Meeting with the frontend crew | 5h | Meeting | |
+| Work on Mui | 2h | Research | [373](https://github.com/bounswe/bounswe2022group1/issues/374) |
+| Frontend: Data structure of webpage #468 | 3h | Research-Code | [#468](https://github.com/bounswe/bounswe2022group1/issues/468)|
+| Frontend: Review of requirements #470 | 2h | Documentation | [#470](https://github.com/bounswe/bounswe2022group1/issues/470)|
+| Frontend: Review of glossary #471 | 2h | Documentation | [#471](https://github.com/bounswe/bounswe2022group1/issues/471)|
+| Frontend: Final version #472 | 1h | Research | [#472](https://github.com/bounswe/bounswe2022group1/issues/472)|
+| Frontend: NPM #473 | 2h | Research | [#473](https://github.com/bounswe/bounswe2022group1/issues/473)|
+| Frontend: Forgot password #474 | 1h | Code | [#474](https://github.com/bounswe/bounswe2022group1/issues/474)|
+| Frontend: Open AWS account #488 | 2h | Research | [#488](https://github.com/bounswe/bounswe2022group1/issues/488)|
+| Frontend: Learn how to decorize a react project #490| 2h | Research | [#490](https://github.com/bounswe/bounswe2022group1/issues/490)|
+| Frontend: How to deploy an dockerized project #491 | 2h | Research | [#491](https://github.com/bounswe/bounswe2022group1/issues/491)|
+| Customer Milestone 1 : Individual work #492 | 2h | documentation |[#492](https://github.com/bounswe/bounswe2022group1/issues/492)|
+| 0.1.0-alpha #475| 2h | PR | [PR#475](https://github.com/bounswe/bounswe2022group1/pull/475)|
+| All the contributions are added #476 | 1h | PR | [PR#476](https://github.com/bounswe/bounswe2022group1/pull/476)|
+| Added my last issues #478 | 1.5h | PR | [PR#478](https://github.com/bounswe/bounswe2022group1/pull/478)|
+| deliverables are okay now #480 | 1h | PR | [PR#480](https://github.com/bounswe/bounswe2022group1/pull/480)|
+
 </ul>
-
-
+</details>
+</ul>
 
 
 
