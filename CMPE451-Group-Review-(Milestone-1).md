@@ -56,9 +56,11 @@ We had Scenarios and Mockups at the last semester. However, we needed to also ma
 As Android team, we have created our project plan gradually instead of over a night. We first choose our communication channel which is discord. Secondly, we choose which language is best in slot for android studio. We decided on kotlin. We then started distributing tasks (main page, landing, logoff...). We made a plan for reviewing and bugfixing the code. And at last moving on to deliverables.
 #### *Project Plan Frontend*
 #### *Project Plan Backend*
+We started by deciding who would be on the backend team. We conducted weekly meetings to finish the work in the project's backend. The tasks that needed to be completed were assigned to each group member. All group members completed their tasks, and we created a deployed backend application.
 #### *Individual Contribution reports*
 Individual Contribution Reports have been completed with every one of our group members' efforts since the beginning of the semester. All the team members provided the necessary hyperlinks and references to their works including issues' links and pull requests' links. It includes a detailed summary of the work completed so far this semester.
 #### *Backend Software*
+As the backend team, we developed our project using Django. We have used the Django Rest Framework feature to create REST API. Additionally, we used Docker to containerize our backend application. Finally, we deployed the backend application using an AWS EC2 instance. 
 #### *Frontend Software*
 #### *Android Software*
 #### *Group Review*
