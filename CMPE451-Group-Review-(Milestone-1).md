@@ -310,6 +310,7 @@ For this milestone, we have focused on the authentication part of requirements a
   |Implementing register functionality |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/370)|
   |Individual Contribution Report|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/453)|
   |Individual contribution to group report (Customer Milestone 1)|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/494)|
+  |Contribute to Evaluation of Deliverables part of Milestone 1)|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/497)|
 
 
 - **Kamil KORKUT:**
