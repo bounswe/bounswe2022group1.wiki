@@ -129,7 +129,7 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for studying Kotlin.
 * I was responsible for introducing model/service/view design pattern.
 * I was responsible for introducing Android app of Online Learning Platform.
-* I was responsible for learning retrofit library for POST/GET requests.
+* I was responsible for learning retrofit library for POST/GET/PUT requests.
 * I was responsible for Reviewing Semantic Search/Fundamentals of the Project/Project libre file.
 * I was responsible for introducing new labels (Android label).
 * I was responsible for attending to the lectures.
