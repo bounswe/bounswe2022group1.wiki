@@ -52,7 +52,7 @@ We also have done Use-Case Diagram, Class Diagram, Sequence Diagram before we st
 #### **Software Design (UML):Scenarios and Mockups**
 We had Scenarios and Mockups at the last semester. However, we needed to also make a new one because we now have an android app as well. Definitions, requirements have also changed and improved. We have created a new persona, showed it on presentation, and made a new mockup for the parts of the project we have finished for Milestone 1.
 
-#### **Project Plan Android**
+#### *Project Plan Android*
 As Android team, we have created our project plan gradually instead of over a night. We first choose our communication channel which is discord. Secondly, we choose which language is best in slot for android studio. We decided on kotlin. We then started distributing tasks (main page, landing, logoff...). We made a plan for reviewing and bugfixing the code. And at last moving on to deliverables.
 
 #### *Project Plan Frontend*
