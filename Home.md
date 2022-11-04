@@ -1,4 +1,4 @@
-## 2022 Spring CMPE 352 Group 1
+## 2022 Spring CMPE 352-451 Group 1
 We are junior developers and computer engineering students taking CMPE 352 (Fundamentals of Software Engineering) course at Boğaziçi University.
 
 
