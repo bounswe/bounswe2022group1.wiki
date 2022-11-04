@@ -347,6 +347,9 @@ For this milestone, we have focused on the authentication part of requirements a
   |Preparing individual contribution report|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/416)|
   |Editing Requirements about authentication slightly|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/437)|
   |Dockerization and deployment of the frontend app |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/462)|
+  |Writing the executive summary of our group review|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/495)|
+  |Explaining the meaning of requirements for Milestone 1 in group review|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/496)|
+
 
 
   |Pull Request Title|Link|
