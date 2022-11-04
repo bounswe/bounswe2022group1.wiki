@@ -121,6 +121,7 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for Scenario & Mockup of Android.
 * I was responsible for sign-up page of Android app.
 * I was responsible for studying Kotlin.
+* I was responsible for introducing model/service/view design pattern.
 
 **Member:** Ece Sarkın
 
