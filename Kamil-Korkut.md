@@ -1,4 +1,4 @@
-Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University. This page is for Cmpe451.
+Hi, I'm Kamil Korkut. I'm a senior computer engineering student at Bogazici University. This page is for Cmpe451.
 
 ## Contact
 
