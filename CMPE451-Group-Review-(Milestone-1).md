@@ -144,7 +144,7 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for deploying the frontend application to AWS EC2 instance
 * I was responsible for reviewing and approving pull requests. 
 * I was responsible for reviewing and contributing to my group member's issues. 
-
+* I was responsible for writing the executive summary in the group review. 
 
 **Member:** Kadir Gökhan SEZER
 
