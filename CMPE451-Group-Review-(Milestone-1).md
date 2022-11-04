@@ -92,6 +92,18 @@ As the frontend team, we decided to develop the Web application with React. The 
 - I was responsible for reviewing my teammates issues and pull requests.
 - I was responsible for attending overall and android team meetings.
 
+**Member:** Mustafa Atay
+
+* I was responsible for creating inital Django project
+* I was responsible for dockerization of project
+* I was responsible for organizing the file structure
+* I was responsible for reviewing my team member's work.
+* I was responsible for updating fundamental features page
+* I was responsible for adding Udemy coureses to group account
+* I was responsible for preparing project plan
+* I was responsible for preparing API Documentation
+* I was responsible for adding evaluation of Django and Docker
+
 **Member:** Kamil KORKUT
 
 * I was responsible for implementing form validations for sign-in and sign-up pages.
@@ -162,6 +174,27 @@ I was responsible to follow what the rest of the team has done.
   | Prepared folder for Milestone1 deliverables         | [PR#447](https://github.com/bounswe/bounswe2022group1/pull/447) |
   | Initial setup and the landing page                  | [PR#337](https://github.com/bounswe/bounswe2022group1/pull/337) |
   | Helped initial design of sign in and sign up pages: | [PR#353](https://github.com/bounswe/bounswe2022group1/pull/353) |
+
+
+- **Mustafa Atay:**
+  |Issue/Pull Request Title|Link|
+  |-----|:--------:|
+  |Review of Semantic Search, Fundamental Features of the Project and Project Libre File |[Link](https://github.com/bounswe/bounswe2022group1/issues/285)|
+  |Checking and updating fundamental features page|[Link](https://github.com/bounswe/bounswe2022group1/issues/304)|
+  |Adding courses to Udemy account|[Link](https://github.com/bounswe/bounswe2022group1/issues/328)|
+  |Learn Django - Mustafa Atay|[Link](https://github.com/bounswe/bounswe2022group1/issues/329)|
+  |Dockerization and deployment of project|[Link](https://github.com/bounswe/bounswe2022group1/issues/345)|
+  |Mustafa Atay - Learn dockerization|[Link](https://github.com/bounswe/bounswe2022group1/issues/347)|
+  |Organize The Folder Structure|[Link](https://github.com/bounswe/bounswe2022group1/pull/350)|
+  |Organizing file structure|[Link](https://github.com/bounswe/bounswe2022group1/issues/352)|
+  |Pushing initial Django proect|[Link](https://github.com/bounswe/bounswe2022group1/pull/354)|
+  |Preparing API documentation|[Link](https://github.com/bounswe/bounswe2022group1/issues/403)|
+  |Mustafa Atay - individual contribution report|[Link](https://github.com/bounswe/bounswe2022group1/issues/404)|
+  |Preparing project plan|[Link](https://github.com/bounswe/bounswe2022group1/issues/459)|
+  |Evaluation of tools and processes: Django, Docker|[Link](https://github.com/bounswe/bounswe2022group1/issues/486)|
+  |Mustafa Atay - Individual contribution to group report (Customer Milestone 1)|[Link](https://github.com/bounswe/bounswe2022group1/issues/487)|
+
+
 
 - **Kamil KORKUT:**
   |Issue Title|Link|
