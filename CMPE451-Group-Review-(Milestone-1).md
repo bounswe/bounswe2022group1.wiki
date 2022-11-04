@@ -67,6 +67,8 @@ As the frontend team, we decided to develop the Web application with React. The 
 
 ## Requirements
 
+For this milestone, we have focused on the authentication part of requirements and also run the app both on the backend, mobile and the frontend. We have implemented all of them except the password recovery, which is addressed in 1.1.1.4.2.  
+
 ##### 1.1.1.1 Sign up
 * 1.1.1.1.1 Users shall sign up to enroll the courses on the online learning platform by specifying their username, password and an e-mail in the sign-up process.
 * 1.1.1.1.2 Guest user’s username should not be taken by another account beforehand.
