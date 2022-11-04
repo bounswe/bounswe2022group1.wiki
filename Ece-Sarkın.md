@@ -147,3 +147,12 @@ I'm a senior computer engineering student at Bogazici University. This semester 
  |Review code and issues|30m|Task|
 
 </details>
+<details>
+  <summary>Week 5</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Evaluation of tools for Milestone 1 Group report [#484](https://github.com/bounswe/bounswe2022group1/issues/484)|2h|Documentation|
+ 
+
+</details>
