@@ -63,6 +63,12 @@ GitHub is the most important tool for our project in so many aspects. First, we 
 #### **4. React.JS**
 As the frontend team, we decided to develop the Web application with React. The reasons were manyfold. Its simplicity allowed us to learn it in a short amount of time. None of us had experience in React before, but we were able to learn it following some courses on other learning platforms. Before jumping right into developing Budemi, we all prepared React demo project and told each other about the setup and development processes. It being component-based made it easy to comprehend as well. Since it is a widely-used library by the front-end community, there are many resources to learn, and also refer to, when we encounter a difficulty.
 
+#### **5. Django**
+As the backend team, we developed our project using Django. We made such a decision because we were overall more experienced in Django than in other frameworks. We knew that starting a project in Django requires more work than an average framework (we considered Flask mainly). However, because learning a new framework is a cost too, we selected Django. As we predicted, starting a new project and app in Django takes effort. However, Django's oficial documentation is very well written (while very long) and following the steps in documentation is enough to build the project without a problem. Since Django is written in Python, it is developer friendly. Adding a new functionality takes less lines, time and effort. Moreover, it is a pretty mature freamwork. It is less likely not to be able to do something in Django.
+
+#### **6. Docker**
+Docker is one of the must-be technologies for software development. In our project, it made our job easier while deploying the project. While initializing the project we used local development but after dockerize the project, we switched to Docker development. Docker development helps run the same project without unexpected problems on every (team member's and server) computer. That prevents lots of "it was working on my computer" kinds of problems and is very beneficial in the long run.
+
 ---------
 
 ## Requirements
