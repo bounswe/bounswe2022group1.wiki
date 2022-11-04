@@ -122,6 +122,8 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for sign-up page of Android app.
 * I was responsible for studying Kotlin.
 * I was responsible for introducing model/service/view design pattern.
+* I was responsible for introducing Android app of Online Learning Platform.
+* I was responsible for learning retrofit library for POST/GET requests.
 
 **Member:** Ece Sarkın
 
