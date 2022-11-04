@@ -132,6 +132,9 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for learning retrofit library for POST/GET requests.
 * I was responsible for Reviewing Semantic Search/Fundamentals of the Project/Project libre file.
 * I was responsible for introducing new labels (Android label).
+* I was responsible for attending to the lectures.
+* I was responsible for Initialization of Android Studio.
+* I was responsible for updating [my weekly effort](https://github.com/bounswe/bounswe2022group1/wiki/%C3%96mer-%C3%96zdemir) each week.
 
 **Member:** Ece Sarkın
 
