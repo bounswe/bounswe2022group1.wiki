@@ -119,6 +119,8 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for reviewing my team member's work.
 * I was responsible for distribution of the work to be done each member. (sign-up,login,landing page,home page etc.)
 * I was responsible for Scenario & Mockup of Android.
+* I was responsible for sign-up page of Android app.
+* I was responsible for studying Kotlin.
 
 **Member:** Ece Sarkın
 
