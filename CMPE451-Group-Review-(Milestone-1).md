@@ -288,7 +288,7 @@ For this milestone, we have focused on the authentication part of requirements a
   |Frontend: What is API over ReactJS? #376|[#376](https://github.com/bounswe/bounswe2022group1/issues/376)|
   |Frontend: How to run reactjs on other ports? #378|[#378](https://github.com/bounswe/bounswe2022group1/issues/378)|
   |Frontend: Create temporary logo #379|[#379](https://github.com/bounswe/bounswe2022group1/issues/379)|
-  |Frontend: Research of the domain name #380|[#380](https://github.com/bounswe/bounswe2022group1/issues/380|
+  |Frontend: Research of the domain name #380|[#380](https://github.com/bounswe/bounswe2022group1/issues/380)|
   |Frontend: What is CSS? #381|[#381](https://github.com/bounswe/bounswe2022group1/issues/381)|
   |Frontend: Homepage v1 (template) #382|[#382](https://github.com/bounswe/bounswe2022group1/issues/382)|
   |Frontend: API iplementations of sign-up and sign-in pages #383|[#383](https://github.com/bounswe/bounswe2022group1/issues/383)|
@@ -298,7 +298,7 @@ For this milestone, we have focused on the authentication part of requirements a
   |Frontend: Profile Page #430|[#430](https://github.com/bounswe/bounswe2022group1/issues/430)|
   |Frontend: Token on local storage #433|[#433](https://github.com/bounswe/bounswe2022group1/issues/433)|
   |Frontend: Logout page #435|[#435](https://github.com/bounswe/bounswe2022group1/issues/435)|
-  |Frontend: with the help of @egetaga, Dockerfile #464|[#464](https://github.com/bounswe/bounswe2022group1/issues/464|
+  |Frontend: with the help of @egetaga, Dockerfile #464|[#464](https://github.com/bounswe/bounswe2022group1/issues/464)|
   |Frontend: Data structure of webpage #468|[#468](https://github.com/bounswe/bounswe2022group1/issues/468)|
   |Frontend: Review of requirements #470|[#470](https://github.com/bounswe/bounswe2022group1/issues/470)|
   |Frontend: Review of glossary #471|[#471](https://github.com/bounswe/bounswe2022group1/issues/471)|
@@ -308,7 +308,7 @@ For this milestone, we have focused on the authentication part of requirements a
   |Frontend: Open AWS account #488|[#488](https://github.com/bounswe/bounswe2022group1/issues/488)|
   |Frontend: Learn how to decorize a react project #490|[#490](https://github.com/bounswe/bounswe2022group1/issues/490)|
   |Frontend: How to deploy an dockerized project #491|[#491](https://github.com/bounswe/bounswe2022group1/issues/491)|
-  |Customer Milestone 1 : Individual work #492|[#492](https://github.com/bounswe/bounswe2022group1/issues/492|
+  |Customer Milestone 1 : Individual work #492|[#492](https://github.com/bounswe/bounswe2022group1/issues/492)|
 
 
   |Pull Request Title|Link|
