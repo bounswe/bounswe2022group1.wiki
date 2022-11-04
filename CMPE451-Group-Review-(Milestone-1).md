@@ -69,6 +69,7 @@
 * I was responsible for setting up group meetings with Android team members.
 * I was responsible for reviewing my team member's work.
 * I was responsible for distribution of the work to be done each member. (sign-up,login,landing page,home page etc.)
+* I was responsible for Scenario & Mockup of Android.
 
 **Member:** Ahmet Cemil YAZICI
 
