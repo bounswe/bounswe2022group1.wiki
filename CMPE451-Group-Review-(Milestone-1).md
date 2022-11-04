@@ -259,6 +259,8 @@ For this milestone, we have focused on the authentication part of requirements a
   |Pushing initial Django proect|[Link](https://github.com/bounswe/bounswe2022group1/pull/354)|
   |Preparing API documentation|[Link](https://github.com/bounswe/bounswe2022group1/issues/403)|
   |Mustafa Atay - individual contribution report|[Link](https://github.com/bounswe/bounswe2022group1/issues/404)|
+  |Android team meeting - function implementations| [Issue #414](https://github.com/bounswe/bounswe2022group1/issues/414) |
+  | Updated Scenario & Mockup for android | [Issue #443](https://github.com/bounswe/bounswe2022group1/issues/443) |
   |Preparing project plan|[Link](https://github.com/bounswe/bounswe2022group1/issues/459)|
   |Evaluation of tools and processes: Django, Docker|[Link](https://github.com/bounswe/bounswe2022group1/issues/486)|
   |Mustafa Atay - Individual contribution to group report (Customer Milestone 1)|[Link](https://github.com/bounswe/bounswe2022group1/issues/487)|
@@ -270,6 +272,7 @@ For this milestone, we have focused on the authentication part of requirements a
   | Defining and Creating New Branches For Android App | [Issue #334](https://github.com/bounswe/bounswe2022group1/issues/334) |
   | Creating First Android Project and Branch | [Issue #335](https://github.com/bounswe/bounswe2022group1/issues/335) |
   | Organized our Kotlin Project folder | [Issue #341](https://github.com/bounswe/bounswe2022group1/issues/341) |
+  | Android team meeting - Kotlin backend connection | [Issue #385](https://github.com/bounswe/bounswe2022group1/issues/385) |
   | Initialization of Android Studio | [Issue #406](https://github.com/bounswe/bounswe2022group1/issues/406) |
   | Learning Android Studio and Kotlin | [Issue #409](https://github.com/bounswe/bounswe2022group1/issues/409) |
   | Sign in page for Android App | [Issue #439](https://github.com/bounswe/bounswe2022group1/issues/439) |
@@ -277,6 +280,7 @@ For this milestone, we have focused on the authentication part of requirements a
   | Signin Page Backend Connection and Design | [Issue #442](https://github.com/bounswe/bounswe2022group1/issues/442) |
   | Group meeting with the Android Team | [Issue #445](https://github.com/bounswe/bounswe2022group1/issues/445) |
   | Preparation of milestone 1 | [Issue #446](https://github.com/bounswe/bounswe2022group1/issues/446) |
+  |Android mockup and scenario for milestone1 |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/455)|
 
 
   | Pull Request Title                                  |                              Link                               |
