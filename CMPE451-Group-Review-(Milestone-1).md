@@ -63,6 +63,7 @@ Individual Contribution Reports have been completed with every one of our group 
 As the backend team, we developed our project using Django. We have used the Django Rest Framework feature to create REST API. Additionally, we used Docker to containerize our backend application. Finally, we deployed the backend application using an AWS EC2 instance. 
 #### *Frontend Software*
 #### *Android Software*
+As the Android team, we used kotlin as our main language for android development and android studio as our ide. We decided to use retrofit library for api calls. Each tool choice we have made was the best for us because we were able to develop our app without an issue.
 #### *Group Review*
 
 ---------
@@ -216,7 +217,7 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for testing Android app.
 * I was responsible for reviewing the requirements and the semantic searching page. 
 * I was responsible for both attending to the general group meetings and android group meetings.
-* I was responsible for writing List and Status of Deliverables/Requirements/My Responsibility/My Individual work parts of the group milestone report.
+* I was responsible for writing List and Status of Deliverables/Requirements/Android Software/My Responsibility/My Individual work parts of the group milestone report.
 * I was responsible for creating group meeting wiki template and adding it to the navigation bar.
 
 **Member:** Ece Sarkın
