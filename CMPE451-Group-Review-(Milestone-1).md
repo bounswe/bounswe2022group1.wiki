@@ -318,7 +318,7 @@ For this milestone, we have focused on the authentication part of requirements a
   |0.1.0-alpha #475|[PR#475](https://github.com/bounswe/bounswe2022group1/pull/475)|
   |All the contributions are added #476|[PR#476](https://github.com/bounswe/bounswe2022group1/pull/476)|
   |Added my last issues #478|[PR#478](https://github.com/bounswe/bounswe2022group1/pull/478)|
-  |deliverables are okay now #480|[PR#480](https://github.com/bounswe/bounswe2022group1/pull/480|
+  |deliverables are okay now #480|[PR#480](https://github.com/bounswe/bounswe2022group1/pull/480)|
 
 
 
