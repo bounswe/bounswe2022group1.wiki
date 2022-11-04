@@ -164,6 +164,32 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for finding a tutorial to implement login, logout, and register functionalities
 * I was responsible for implementing register functionality to the application
 
+**Member:** Hüseyin Seyyid Kaplan
+
+> *a. Development Related Responsibilities:*
+* Setting up project related development tools(VSCode, Node, GitBash, etc.)
+* Researching documents and courses to learn ReactJS
+* Creating inital ReactJS project
+* Determining the code standards, the branches should be opened and how the development should be conducted
+* Organizing the file structure
+* Finding a tutorial to implement authentication pages
+* Implementing sign up and log in functionalities
+* Testing web page prepared by ReactJS
+* Introducing authentication pages of web page to my Frontend teammates
+* Merging pull request
+
+> *b. Other Responsibilities:*
+* Introducing a new label (Meeting)
+* Reviewing the project repository
+* Reviewing my team members' tasks
+* Creating issues for my tasks
+* Setting up group meetings with Frontend team members
+* Attending to the general group meetings and Ftontend team meetings
+* Attending to the lectures
+* Sharing meeting notes with my group
+* Preparation of the milestone report, correcting typographical errors, completing incomplete texts, helping those who need help
+* Updating my weekly effort each week
+
 **Member:** Kamil KORKUT
 
 * I was responsible for implementing form validations for sign-in and sign-up pages.
