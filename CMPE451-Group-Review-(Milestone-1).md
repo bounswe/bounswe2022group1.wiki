@@ -263,6 +263,28 @@ For this milestone, we have focused on the authentication part of requirements a
   |Evaluation of tools and processes: Django, Docker|[Link](https://github.com/bounswe/bounswe2022group1/issues/486)|
   |Mustafa Atay - Individual contribution to group report (Customer Milestone 1)|[Link](https://github.com/bounswe/bounswe2022group1/issues/487)|
 
+
+* **Harun ERKURT:**
+  |Issue Title|Link|
+  |-----|:--------:|
+  | Defining and Creating New Branches For Android App | [Issue #334](https://github.com/bounswe/bounswe2022group1/issues/334) |
+  | Creating First Android Project and Branch | [Issue #335](https://github.com/bounswe/bounswe2022group1/issues/335) |
+  | Initialization of Android Studio | [Issue #406](https://github.com/bounswe/bounswe2022group1/issues/406) |
+  | Learning Android Studio and Kotlin | [Issue #409](https://github.com/bounswe/bounswe2022group1/issues/409) |
+  | Sign in page for Android App | [Issue #439](https://github.com/bounswe/bounswe2022group1/issues/439) |
+  | Meeting with the Android team for milestone1 | [Issue #440](https://github.com/bounswe/bounswe2022group1/issues/440) |
+  | Signin Page Backend Connection and Design | [Issue #442](https://github.com/bounswe/bounswe2022group1/issues/442) |
+  | Group meeting with the Android Team | [Issue #445](https://github.com/bounswe/bounswe2022group1/issues/445) |
+  | Preparation of milestone 1 | [Issue #446](https://github.com/bounswe/bounswe2022group1/issues/446) |
+
+
+  | Pull Request Title                                  |                              Link                               |
+  | --------------------------------------------------- | :-------------------------------------------------------------: |
+  | Android main - Branch pull request testing         | [PR#420](https://github.com/bounswe/bounswe2022group1/pull/420) |
+  | Adding Android Latest Files to Master               | [PR#436](https://github.com/bounswe/bounswe2022group1/pull/436) |
+  | Updating budemi_android_main from Android main | [PR#427](https://github.com/bounswe/bounswe2022group1/pull/427) |
+
+
 - **Kadir Kalkan:**
   |Issue Title|Link|
   |-----|:--------:|
