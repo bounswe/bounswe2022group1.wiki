@@ -43,6 +43,17 @@ Although problems rise in real life, they are also informative and we should als
 ---------
 
 ## Evaluation of Deliverables
+#### **Software Requirements Specification**
+We have done our software requirement specifications on the previous course (352). However, we needed to improve and change some of them as we go along with the new semester (451). Changes were necessarry because we added new features, deleted unnecessary information.
+
+#### **Software Design (UML):Use-Case Diagram, Class Diagram, Sequence Diagram**
+We also have done Use-Case Diagram, Class Diagram, Sequence Diagram before we started the implementation of the project to see which classes we need, how the interaction between the code, ui and user is going to be. We have improved the diagrams as we go on with the project and fixed some errors as our professor or TA suggested. 
+
+#### **Software Design (UML):Scenarios and Mockups**
+We had Scenarios and Mockups at the last semester. However, we needed to also make a new one because we now have an android app as well. Definitions, requirements have also changed and improved. We have created a new persona, showed it on presentation, and made a new mockup for the parts of the project we have finished for Milestone 1.
+
+#### **Project Plan Android**
+As Android team, we have created our project plan gradually instead of over a night. We first choose our communication channel which is discord. Secondly, we choose which language is best in slot for android studio. We decided on kotlin. We then started distributing tasks (main page, landing, logoff...). We made a plan for reviewing and bugfixing the code. And at last moving on to deliverables.
 #### *Project Plan Frontend*
 #### *Project Plan Backend*
 #### *Individual Contribution reports*
