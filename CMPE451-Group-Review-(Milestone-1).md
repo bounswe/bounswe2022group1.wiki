@@ -152,7 +152,6 @@ As the frontend team, we decided to develop the Web application with React. The 
   |Frontend: Creating Forgot Password Page|[#399](https://github.com/bounswe/bounswe2022group1/issues/399)|
   |Updating Personal Wiki Page|[#310](https://github.com/bounswe/bounswe2022group1/issues/310)|
   |Kamil Korkut - Individual Contribution Report|[#461](https://github.com/bounswe/bounswe2022group1/issues/461)|
-  |Kamil Korkut - Responsibilities and Individual Work Parts of Group Review Milestone 1|[#489](https://github.com/bounswe/bounswe2022group1/issues/489)|
 
   |Pull Request Title|Link|
   |-----|:--------:|
@@ -211,6 +210,48 @@ As the frontend team, we decided to develop the Web application with React. The 
   |-----|:--------:|
   |_Review:_ Milestone 1 report and approve pull request|[PR#476](https://github.com/bounswe/bounswe2022group1/issues/476)|
   |Profile page is added|[PR#449](https://github.com/bounswe/bounswe2022group1/issues/449)|
+
+- **Kadir Gökhan Sezer:**
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Who checks what? #281|[#281](https://github.com/bounswe/bounswe2022group1/issues/281)|
+  |Repository Contributors #282|[#282](https://github.com/bounswe/bounswe2022group1/issues/282)|
+  |Reviewing GDPR Rules #294|[#294](https://github.com/bounswe/bounswe2022group1/issues/294|
+  |Reviewing the KVKK Rules #295|[#295](https://github.com/bounswe/bounswe2022group1/issues/295)|
+  |Correcting the ambiguity on the issue #281 #296|[#296](https://github.com/bounswe/bounswe2022group1/issues/296)|
+  |Rewieving Communication Plan #301|[#301](https://github.com/bounswe/bounswe2022group1/issues/301)|
+  |Rewieving the Homepage #303|[#303](https://github.com/bounswe/bounswe2022group1/issues/303)|
+  |Know-How about Docker #307|[#307](https://github.com/bounswe/bounswe2022group1/issues/307)|
+  |Outcomes of the meeting on 11.10.2022: #308|[#308](https://github.com/bounswe/bounswe2022group1/issues/308)|
+  |Frontend Team Meeting #318|[#318](https://github.com/bounswe/bounswe2022group1/issues/318)|
+  |We need labels like Frontend,Backend, etc. #321|[#321](https://github.com/bounswe/bounswe2022group1/issues/321)|
+  |React Learning #322|[#322](https://github.com/bounswe/bounswe2022group1/issues/322)|
+  |Group Mail #324|[#324](https://github.com/bounswe/bounswe2022group1/issues/324)|
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  |Meeting with the team #344|[#344](https://github.com/bounswe/bounswe2022group1/issues/344)|
+  |Frontend: Usage of Mui #374|[#374](https://github.com/bounswe/bounswe2022group1/issues/374)|
+  |Frontend: Sync with the Huseyyin Seyyid #375|[#375](https://github.com/bounswe/bounswe2022group1/issues/375)|
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  
+  |Issue Template V2 #330|[#330](https://github.com/bounswe/bounswe2022group1/issues/330)|
+  
+  
+
+
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |_Review:_ Milestone 1 report and approve pull request|[PR#476](https://github.com/bounswe/bounswe2022group1/issues/476)|
+  |Profile page is added|[PR#449](https://github.com/bounswe/bounswe2022group1/issues/449)|
+
 
 
 
