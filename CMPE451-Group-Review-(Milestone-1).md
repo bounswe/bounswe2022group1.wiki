@@ -1,4 +1,5 @@
 
+Note: To write more effectively in markdown, we have opened a wiki. To see how people contributed to this group review, please refer to the [wiki](https://github.com/bounswe/bounswe2022group1/wiki/CMPE451-Group-Review-(Milestone-1)).
 1. [Executive Summary](#executive-summary)
 2. [List and status of deliverables](#list-and-status-of-deliverables)
 3. [Evaluation of the status of deliverables and its impact on your project plan](#evaluation-of-deliverables)
