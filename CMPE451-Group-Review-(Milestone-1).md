@@ -135,7 +135,7 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for attending to the lectures.
 * I was responsible for Initialization of Android Studio.
 * I was responsible for updating [my weekly effort](https://github.com/bounswe/bounswe2022group1/wiki/%C3%96mer-%C3%96zdemir) each week.
-* I was responsible for making sure that our Android app works like a charm.
+* I was responsible for testing Android app.
 
 **Member:** Ece Sarkın
 
