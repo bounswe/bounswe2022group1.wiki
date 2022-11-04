@@ -112,6 +112,16 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for preparing API Documentation
 * I was responsible for adding evaluation of Django and Docker
 
+**Member:** Kadir Kalkan
+* I was responsible for creating an issue template
+* I was reviewing the project briefing page
+* I was responsible for creating the inital Django project
+* I was responsible for the dockerization of the Django project
+* I was responsible for reviewing my team members' tasks
+* I was responsible for adding Django Rest Framework feature to the project
+* I was responsible for finding a tutorial to implement login, logout, and register functionalities
+* I was responsible for implementing register functionality to the application
+
 **Member:** Kamil KORKUT
 
 * I was responsible for implementing form validations for sign-in and sign-up pages.
