@@ -137,6 +137,8 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for updating [my weekly effort](https://github.com/bounswe/bounswe2022group1/wiki/%C3%96mer-%C3%96zdemir) each week.
 * I was responsible for testing Android app.
 * I was responsible for both attending to the general group meetings and android group meetings.
+* I was responsible for writing List and Status of Deliverables part of the group milestone report.
+* I was responsible for creating group meeting wiki template and adding it to the nagivation bar.
 
 **Member:** Ece Sarkın
 
