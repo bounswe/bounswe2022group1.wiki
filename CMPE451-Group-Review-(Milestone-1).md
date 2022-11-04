@@ -112,6 +112,26 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for preparing API Documentation
 * I was responsible for adding evaluation of Django and Docker
 
+**Member:** Harun ERKURT
+
+* I was responsible for creating inital Android Project
+* I was responsible for sign-in page of Android app.
+* I was responsible for determining the code standards, and the branches to be opened and how the development should be done
+* I was responsible for distribution of the work to be done each member. (sign-up,login,landing page,home page etc.)
+* I was responsible for learning retrofit library for POST/GET/PUT requests.
+* I was responsible for testing Android app.
+* I was responsible for organizing the file structure.
+* I was responsible for Scenario & Mockup of Android.
+* I was responsible for studying Kotlin and Android Studio.
+* I was responsible for setting up group meetings with Android team members.
+* I was responsible for reviewing my team member's work.
+* I was responsible for updating fundamental features page
+* I was responsible for researching documents and courses to learn android development
+* I was responsible for attending to the lectures.
+* I was responsible for updating my weekly effort each week.
+* I was responsible for both attending to the general group meetings and android group meetings.
+* I was responsible for the preparation of the milestone report, correcting typographical errors, completing incomplete texts, helping those who need help.
+
 **Member:** Kadir Kalkan
 * I was responsible for creating an issue template
 * I was reviewing the project briefing page
@@ -146,6 +166,7 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for Initialization of Android Studio.
 * I was responsible for updating [my weekly effort](https://github.com/bounswe/bounswe2022group1/wiki/%C3%96mer-%C3%96zdemir) each week.
 * I was responsible for testing Android app.
+* I was responsible for reviewing the requirements and the semantic searching page. 
 * I was responsible for both attending to the general group meetings and android group meetings.
 * I was responsible for writing List and Status of Deliverables/Requirements/My Responsibility/My Individual work parts of the group milestone report.
 * I was responsible for creating group meeting wiki template and adding it to the nagivation bar.
