@@ -190,7 +190,6 @@ For this milestone, we have focused on the authentication part of requirements a
 * Setting up group meetings with Frontend team members
 * Attending to the general group meetings and Ftontend team meetings
 * Attending to the lectures
-* Sharing meeting notes with my group
 * Preparation of the milestone report, correcting typographical errors, completing incomplete texts, helping those who need help
 * Updating my weekly effort each week
 
@@ -356,6 +355,25 @@ For this milestone, we have focused on the authentication part of requirements a
   |Contribute to Evaluation of Deliverables part of Milestone 1)|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/497)|
 
 
+- **Hüseyin Seyyid Kaplan:**
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Creating an Authentication Page with React.js|[#336](https://github.com/bounswe/bounswe2022group1/issues/336)|
+  |Request to use Issue Panel|[#361](https://github.com/bounswe/bounswe2022group1/issues/361)|
+  |Permission Request for Pushing Commits to GitHub|[#363](https://github.com/bounswe/bounswe2022group1/issues/363)|
+  |We need a label named 'Meeting'|[#390](https://github.com/bounswe/bounswe2022group1/issues/390)|
+  |Reorganizing Code Structure According to Last Changes|[#392](https://github.com/bounswe/bounswe2022group1/issues/392)|
+  |Reviewing the Issues|[#463](https://github.com/bounswe/bounswe2022group1/issues/463)|
+  |Checking the Pull Request of react-authentication-page|[#466](https://github.com/bounswe/bounswe2022group1/issues/466)|
+  |Group Review (Milestone 1) - Evaluation of Tools and Processes: Discord, GitHub|[#493](https://github.com/bounswe/bounswe2022group1/issues/493)|
+  |Group Review (Milestone 1) - Responsibilities and Summary of Individual Work|[#498](https://github.com/bounswe/bounswe2022group1/issues/498)|
+  |Group Review (Milestone 1) - Evaluation of Deliverables|[#499](https://github.com/bounswe/bounswe2022group1/issues/499)|
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |React authentication page|[PR#395](https://github.com/bounswe/bounswe2022group1/pull/395)|
+  |Update Customer_Milestone_1.md|[PR#481](https://github.com/bounswe/bounswe2022group1/pull/481)|
+  
 - **Kamil KORKUT:**
   |Issue Title|Link|
   |-----|:--------:|
