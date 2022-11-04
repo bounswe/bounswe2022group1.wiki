@@ -65,6 +65,7 @@ As the backend team, we developed our project using Django. We have used the Dja
 #### *Android Software*
 As the Android team, we used kotlin as our main language for android development and android studio as our ide. We decided to use retrofit library for api calls. Each tool choice we have made was the best for us because we were able to develop our app without an issue.
 #### *Group Review*
+As a group, all of the subsections of this document are assumed by group members and filled accordingly. For the review, we have talked among ourselves and discussed the way of working after milestone 1, our inadequacies and how can we address them. Hence we hope that this document will be useful in evaluating our contributions to the project. 
 
 ---------
 
