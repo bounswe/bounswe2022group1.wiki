@@ -11,14 +11,6 @@
 
 ## Executive Summary
 
-
-The application, **budemi** is a non-conventional online learning platform, where the users learn and teach at their own will, separating the application from conventional learning platforms like udemy or coursera. The most basic thing to do at such a project is to first revise requirements, diagrams (UML class diagrams, sequence diagrams etc.) and plan the future of project accordingly by a project plan. Accordingly, we have created a project plan for each team as project plan for backend, project plan for frontend and project plan for mobile. The reason for 3 project plans is for giving autonomy to each team at their development. Moreover, backend team should be one step ahead to allow frontend and mobile teams to  to experiment with their endpoints. This also creates a window where backend team can revise their endpoints in case of any problem realized in the frontend or android. 
-
-For the first milestone, our aim was to implement and deploy basic authorization schemes and make the frontend and mobile applications and backend application communicate with each other. This aim is realized at a certain extend. Backend and mobile teams successfully deployed their product and made the communication with one another in a very efficient way. However, there were problems in frontend connection and deployment. Our application has registration, login, logout and change password functionalities. 
-
-The frontend team has communicated with the rest of the team to explain the reasons for this. And the team has decided that giving more stricter and well-defined roles and deadlines to each member of the frontend team. For the second milestone, we as a team believe that we will be more efficient in our communication and deployment and support the frontend team as a whole. 
-
-Although problems rise in real life, they are also informative and we should also feel lucky to learn from these problems. 
 ---------
 
 ## List and Status of Deliverables
@@ -125,19 +117,22 @@ Although problems rise in real life, they are also informative and we should als
   |Issue Title|Link|
   |-----|:--------:|
   |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
-  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
+  |Creating personal page of new members|[Issue 284](https://github.com/bounswe/bounswe2022group1/issues/284)|
+  |Reviewing and changing informal sequence diagrams|[Issue 309](https://github.com/bounswe/bounswe2022group1/issues/309)|
+  |Android Sub-group meeting|[Issue 312](https://github.com/bounswe/bounswe2022group1/issues/312)|
+  |Add issue labels|[Issue 313](https://github.com/bounswe/bounswe2022group1/issues/313)|
+  |Add related links|[Issue 314](https://github.com/bounswe/bounswe2022group1/issues/314)|
+  |Syncing Android Studio|[Issue 346](https://github.com/bounswe/bounswe2022group1/issues/346)|
+  |Committing homepage files - Android / Review needed|[Issue 349](https://github.com/bounswe/bounswe2022group1/issues/349)|
+  |Android Team Meeting|[Issue 357](https://github.com/bounswe/bounswe2022group1/issues/357)|
+  |View Binding on Android|[Issue 358](https://github.com/bounswe/bounswe2022group1/issues/358)|
+  |Android Studio Bug Resolve|[Issue 362](https://github.com/bounswe/bounswe2022group1/issues/362)|
+  |Adding buttons on homepage - Android|[Issue 366](https://github.com/bounswe/bounswe2022group1/issues/366)|
+  |Homepage Sign-In, Signed-Out difference - Android|[Issue 372](https://github.com/bounswe/bounswe2022group1/issues/372)|
+  |Android Team Meeting - 4 Hours|[Issue 414](https://github.com/bounswe/bounswe2022group1/issues/414)|
+  |Change Password - Android Team|[Issue 415](https://github.com/bounswe/bounswe2022group1/issues/415)|
+  |Homepage Design - Log situation dependent - Android Team|[Issue 417](https://github.com/bounswe/bounswe2022group1/issues/417)|
+  |Modifying requirements for Main Page - Android Team|[Issue 421](https://github.com/bounswe/bounswe2022group1/issues/421)|
+  |Creating Individual Report Template|[Issue 424](https://github.com/bounswe/bounswe2022group1/issues/424)|
+  |Scenario & Mockups - Android Team|[Issue 438](https://github.com/bounswe/bounswe2022group1/issues/438)|
+  |Milestone 1 Report Completed - Android Team|[Issue 457](https://github.com/bounswe/bounswe2022group1/issues/457)|
