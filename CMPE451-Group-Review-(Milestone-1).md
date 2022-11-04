@@ -77,6 +77,13 @@ As the frontend team, we decided to develop the Web application with React. The 
 
 ## Responsibilities
 
+**Member:** Osman Fehmi ALBAYRAK
+
+- I was responsible for designing the android landing page.
+- I was responsible for preparing and keeping track of the project plan for the android team.
+- I was responsible for reviewing my teammates issues and pull requests.
+- I was responsible for attending overall and android team meetings.
+
 **Member:** Ömer Özdemir
 
 * I was responsible for designing sign-up page. 
@@ -96,6 +103,31 @@ As the frontend team, we decided to develop the Web application with React. The 
 ---------
 
 ## Summary of Individual Work
+
+* **Osman Fehmi Albayrak:**
+  |Issue Title|Link|
+  |-----|:--------:|
+  | Reviewing the UML Class Diagram | [Issue #290](https://github.com/bounswe/bounswe2022group1/issues/290) |
+  | Decided tools with team members | [Issue #315](https://github.com/bounswe/bounswe2022group1/issues/315) |
+  | Initial pages for android | [Issue #333](https://github.com/bounswe/bounswe2022group1/issues/333) |
+  | Organized our Kotlin Project folder | [Issue #341](https://github.com/bounswe/bounswe2022group1/issues/341) |
+  | Implemented the Landing Page for android | [Issue #339](https://github.com/bounswe/bounswe2022group1/issues/339) |
+  | Android team meeting - planning for Milestone1 | [Issue #356](https://github.com/bounswe/bounswe2022group1/issues/356) |
+  | Android team meeting - Kotlin backend connection | [Issue #385](https://github.com/bounswe/bounswe2022group1/issues/385) |
+  | Android team meeting - finalizing project for Milestone1 | [Issue #386](https://github.com/bounswe/bounswe2022group1/issues/386) |
+  | Implemented a swipe view for android | [Issue #391](https://github.com/bounswe/bounswe2022group1/issues/391) |
+  | Integrated the swipe view into the Landing Page | [Issue #393](https://github.com/bounswe/bounswe2022group1/issues/393) |
+  | Designed a page for changing password | [Issue #422](https://github.com/bounswe/bounswe2022group1/issues/422) |
+  | Prepared and updated Project Plan for android team | [Issue #441](https://github.com/bounswe/bounswe2022group1/issues/441) |
+  | Updated Scenario & Mockup for android | [Issue #443](https://github.com/bounswe/bounswe2022group1/issues/443) |
+  | Prepared Milestone1 deliverables for android | [Issue #446](https://github.com/bounswe/bounswe2022group1/issues/446) |
+  | Prepared structure for Milestone1 deliverables | [Issue #448](https://github.com/bounswe/bounswe2022group1/issues/448) |
+
+  | Pull Request Title                                  |                              Link                               |
+  | --------------------------------------------------- | :-------------------------------------------------------------: |
+  | Prepared folder for Milestone1 deliverables         | [PR#447](https://github.com/bounswe/bounswe2022group1/pull/447) |
+  | Initial setup and the landing page                  | [PR#337](https://github.com/bounswe/bounswe2022group1/pull/337) |
+  | Helped initial design of sign in and sign up pages: | [PR#353](https://github.com/bounswe/bounswe2022group1/pull/353) |
 
 - **Ömer Özdemir:**
   |Issue Title|Link|
