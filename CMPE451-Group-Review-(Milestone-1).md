@@ -299,6 +299,39 @@ For this milestone, we have focused on the authentication part of requirements a
   |_Review:_ Milestone 1 report and approve pull request|[PR#476](https://github.com/bounswe/bounswe2022group1/issues/476)|
   |Profile page is added|[PR#449](https://github.com/bounswe/bounswe2022group1/issues/449)|
 
+
+
+- **Ege Onur Tağa:**
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Checking and updating Glossary/Requirements pages |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/297)|
+  |Reviewing Semantic Searching Page|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/298)|
+  |Adding communicator in the front page next to Ege Onur  Tağa |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/299)|
+  |Learning Django |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/320)|
+  |Meeting with the backend team |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/323)|
+  |Dockerization and deployment onto AWS EC2 (backend) |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/342)|
+  |Implementing login, logout and change password functionalities (backend)|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/368)|
+  |Implementing unit tests for register, login, logout |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/369)|
+  |Preparing a presentation and scenarios for Milestone 1 Customer Meeting #405 |[Issue link](https://github.com/bounswe/bounswe2022group1/issues/405)|
+  |Preparing individual contribution report|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/416)|
+  |Editing Requirements about authentication slightly|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/437)|
+  |Dockerization and deployment of the frontend app |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/462)|
+
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |Added communicator in parentheses|[PR Link](https://github.com/bounswe/bounswe2022group1/pull/300)|
+  |Backend-dev login-logout functionalities |[PR Link](https://github.com/bounswe/bounswe2022group1/pull/364)|
+  |Added test cases for login, logout, register |[PR Link](https://github.com/bounswe/bounswe2022group1/pull/367)|
+  |Adding the latest version of docker-configure.yml and Dockerfile |[PR Link](https://github.com/bounswe/bounswe2022group1/pull/426)|
+  |Merging Backend-Development for the Customer Meeting |[PR Link](https://github.com/bounswe/bounswe2022group1/pull/431)|
+  |Added the deleted readme.md |[PR Link](https://github.com/bounswe/bounswe2022group1/pull/460)|
+
+
+
+
+
+
 - **Kadir Gökhan Sezer:**
   |Issue Title|Link|
   |-----|:--------:|
