@@ -43,6 +43,14 @@ Although problems rise in real life, they are also informative and we should als
 ---------
 
 ## Evaluation of Deliverables
+#### *Project Plan Frontend*
+#### *Project Plan Backend*
+#### *Individual Contribution reports*
+Individual Contribution Reports have been completed with every one of our group members' efforts since the beginning of the semester. All the team members provided the necessary hyperlinks and references to their works including issues' links and pull requests' links. It includes a detailed summary of the work completed so far this semester.
+#### *Backend Software*
+#### *Frontend Software*
+#### *Android Software*
+#### *Group Review*
 
 ---------
 
