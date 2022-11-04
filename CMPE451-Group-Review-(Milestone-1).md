@@ -196,7 +196,7 @@ As the frontend team, we decided to develop the Web application with React. The 
   |Upload meeting notes #12|[#326](https://github.com/bounswe/bounswe2022group1/issues/326)|
   |Upload meeting notes #13|[#400](https://github.com/bounswe/bounswe2022group1/issues/400)|
   |Organize meeting notes links|[#293](https://github.com/bounswe/bounswe2022group1/issues/293)|
-  |Learn and practice React|[#319k](https://github.com/bounswe/bounswe2022group1/issues/319)|
+  |Learn and practice React|[#319](https://github.com/bounswe/bounswe2022group1/issues/319)|
   |Create outline for the Customer Milestone 1 report|[#401](https://github.com/bounswe/bounswe2022group1/issues/401)|
   |Individual contribution to Customer Milestone report 1|[#402](https://github.com/bounswe/bounswe2022group1/issues/402)|
   |Frontend - Profile Page implementation|[#450](https://github.com/bounswe/bounswe2022group1/issues/450)|
