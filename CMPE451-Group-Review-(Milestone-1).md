@@ -70,6 +70,14 @@
 * I was responsible for reviewing my team member's work.
 * I was responsible for distribution of the work to be done each member. (sign-up,login,landing page,home page etc.)
 
+**Member:** Ahmet Cemil YAZICI
+
+* I was responsible for android homepage design.
+* I was responsible for taking decisions over communication plan.
+* I was responsible for reviewing and improving my teammates work, issues and pull requests.
+* I was responsible for bugfixes of some of the commits.
+* I was responsible for Scenario & Mockups of Android part.
+
 ---------
 
 ## Summary of Individual Work
@@ -104,3 +112,11 @@
   |Bug fix for user logout page. (user_token is set to "") |[#452](https://github.com/bounswe/bounswe2022group1/pull/452)|
   |Milestone 1 report added) |[#451](https://github.com/bounswe/bounswe2022group1/pull/451)|
   |Budemi Android partially completed.) |[#397](https://github.com/bounswe/bounswe2022group1/pull/397)|
+
+- **Ahmet Cemil YAZICI:**
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
+  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
+  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
+  |Fixing Wiki team members for 451|[Issue 283](https://github.com/bounswe/bounswe2022group1/issues/283)|
