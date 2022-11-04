@@ -130,6 +130,21 @@ For this milestone, we have focused on the authentication part of requirements a
 * I was responsible for creating the project plan for the Front-end team. I have attended Lectures, Problem Sessions, all the team meetings and frontend team meetings.
 * I was responsible for doing the presentation of the Web application on customer presentations day. (November 1st, 2022)
 
+**Member:** Ege Onur Tağa
+* I was responsible for reviewing the requirements. 
+* I was responsible for reviewing the semantic searching page. 
+* I was responsible for preparing a presentation for the customer meeting
+* I was responsible for presenting the general outline on the customer presentations
+* I was responsible for implementing sign-in, sign-out and change password functionalities in the backend. 
+* I was responsible for implementing Django unit tests for register, login and change password functionalities. 
+* I was responsible for Dockerizing the backend application. 
+* I was responsible for Dockerizing the frontend application. 
+* I was responsible for deploying the backend application to AWS EC2 instance 
+* I was responsible for deploying the frontend application to AWS EC2 instance
+* I was responsible for reviewing and approving pull requests. 
+* I was responsible for reviewing and contributing to my group member's issues. 
+
+
 **Member:** Kadir Gökhan SEZER
 
 * I was responsible to attend all the meetings.
