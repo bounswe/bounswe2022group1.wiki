@@ -152,6 +152,7 @@ As the frontend team, we decided to develop the Web application with React. The 
   |Frontend: Creating Forgot Password Page|[#399](https://github.com/bounswe/bounswe2022group1/issues/399)|
   |Updating Personal Wiki Page|[#310](https://github.com/bounswe/bounswe2022group1/issues/310)|
   |Kamil Korkut - Individual Contribution Report|[#461](https://github.com/bounswe/bounswe2022group1/issues/461)|
+  |Kamil Korkut - Responsibilities and Individual Work Parts of Group Review Milestone 1|[#489](https://github.com/bounswe/bounswe2022group1/issues/489)|
 
   |Pull Request Title|Link|
   |-----|:--------:|
