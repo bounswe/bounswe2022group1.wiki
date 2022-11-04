@@ -263,6 +263,18 @@ For this milestone, we have focused on the authentication part of requirements a
   |Evaluation of tools and processes: Django, Docker|[Link](https://github.com/bounswe/bounswe2022group1/issues/486)|
   |Mustafa Atay - Individual contribution to group report (Customer Milestone 1)|[Link](https://github.com/bounswe/bounswe2022group1/issues/487)|
 
+- **Kadir Kalkan:**
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Reviewing the Project Briefing Page |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/287)|
+  |Create an Issue Template|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/288)|
+  |Learn Django |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/317)|
+  |Learn Dockerizing |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/331)|
+  |Using Django REST framework |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/343)|
+  |Find a Tutorial for Applicaiton Functionalities |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/454)|
+  |Implementing register functionality |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/370)|
+  |Individual Contribution Report|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/453)|
+  |Individual contribution to group report (Customer Milestone 1)|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/494)|
 
 
 - **Kamil KORKUT:**
