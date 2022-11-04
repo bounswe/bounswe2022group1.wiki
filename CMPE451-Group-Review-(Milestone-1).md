@@ -30,7 +30,7 @@ Although problems rise in real life, they are also informative and we should als
 |[Software Design (UML):Use-Case Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)|Delivered|01/11/2022|
 |[Software Design (UML):Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)|Delivered|01/11/2022|
 |[Software Design (UML):Sequence Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)|Delivered|01/11/2022|
-|Scenarios and Mockups ([1](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup),   [2](https://github.com/bounswe/bounswe2022group1/wiki/Guest-Web-Scenario-and-Mockup),  [3](https://github.com/bounswe/bounswe2022group1/wiki/Teacher-User-Web-Scenario-and-Mockup), [Android](https://github.com/bounswe/bounswe2022group1/wiki/Android-mockup-page-for-milestone1))| Delivered | 01/11/2022|
+|Scenarios and Mockups ([Frontend-1](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup),   [Frontend-2](https://github.com/bounswe/bounswe2022group1/wiki/Guest-Web-Scenario-and-Mockup),  [Frontend-3](https://github.com/bounswe/bounswe2022group1/wiki/Teacher-User-Web-Scenario-and-Mockup), [Android](https://github.com/bounswe/bounswe2022group1/wiki/Android-mockup-page-for-milestone1))| Delivered | 01/11/2022|
 |[Project Plan Android](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Android-Team)|Delivered|01/11/2022|
 |[Project Plan Frontend](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Frontend-Team)|Delivered|01/11/2022|
 |[Project Plan Backend](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Backend-Team)|Delivered|01/11/2022|
