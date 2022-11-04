@@ -121,4 +121,5 @@ Hi, I'm Kamil Korkut. I'm a Computer Engineering student at Bogazici University.
 | Researching and studying React | 2h | Researching |
 | Implementing form validations for sign-in and sign-up pages | 2h | Researching |
 | Creating the forgot password page | 30m | Researching |
+| Adding my parts to the customer milestone and group review | 30m | Documentation |
 </details>
