@@ -269,7 +269,7 @@ For this milestone, we have focused on the authentication part of requirements a
   |-----|:--------:|
   |Who checks what? #281|[#281](https://github.com/bounswe/bounswe2022group1/issues/281)|
   |Repository Contributors #282|[#282](https://github.com/bounswe/bounswe2022group1/issues/282)|
-  |Reviewing GDPR Rules #294|[#294](https://github.com/bounswe/bounswe2022group1/issues/294|
+  |Reviewing GDPR Rules #294|[#294](https://github.com/bounswe/bounswe2022group1/issues/294)|
   |Reviewing the KVKK Rules #295|[#295](https://github.com/bounswe/bounswe2022group1/issues/295)|
   |Correcting the ambiguity on the issue #281 #296|[#296](https://github.com/bounswe/bounswe2022group1/issues/296)|
   |Rewieving Communication Plan #301|[#301](https://github.com/bounswe/bounswe2022group1/issues/301)|
@@ -293,7 +293,7 @@ For this milestone, we have focused on the authentication part of requirements a
   |Frontend: Homepage v1 (template) #382|[#382](https://github.com/bounswe/bounswe2022group1/issues/382)|
   |Frontend: API iplementations of sign-up and sign-in pages #383|[#383](https://github.com/bounswe/bounswe2022group1/issues/383)|
   |Frontend: for the v0.2, needs #387|[#387](https://github.com/bounswe/bounswe2022group1/issues/387)|
-  |Frontend: Group meeting #389|[#389(https://github.com/bounswe/bounswe2022group1/issues/389)|
+  |Frontend: Group meeting #389|[#389](https://github.com/bounswe/bounswe2022group1/issues/389)|
   |Frontend: Content of the Homepage #394|[#394](https://github.com/bounswe/bounswe2022group1/issues/394)|
   |Frontend: Profile Page #430|[#430](https://github.com/bounswe/bounswe2022group1/issues/430)|
   |Frontend: Token on local storage #433|[#433](https://github.com/bounswe/bounswe2022group1/issues/433)|
