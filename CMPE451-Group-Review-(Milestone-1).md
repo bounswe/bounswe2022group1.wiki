@@ -106,6 +106,16 @@ As the frontend team, we decided to develop the Web application with React. The 
 * I was responsible for creating the project plan for the Front-end team. I have attended Lectures, Problem Sessions, all the team meetings and frontend team meetings.
 * I was responsible for doing the presentation of the Web application on customer presentations day. (November 1st, 2022)
 
+Responsibilities:
+
+I was responsible to attend all the meetings.
+I was responsible for creating the project and configuring the routine methods between pages.
+I was responsible for designing homepage page.
+I was responsible for reviewing my team member's work.
+I was responsible for distribution of the work to be done each member.
+I was responsible to help my team if they needed.
+I was responsible to follow what the rest of the team has done.
+
 **Member:** Ahmet Cemil YAZICI
 
 * I was responsible for android homepage design.
