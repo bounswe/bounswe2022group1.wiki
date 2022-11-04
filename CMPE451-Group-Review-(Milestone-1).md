@@ -92,6 +92,9 @@ As the backend team, we developed our project using Django. We made such a decis
 #### **6. Docker**
 Docker is one of the must-be technologies for software development. In our project, it made our job easier while deploying the project. While initializing the project we used local development but after dockerize the project, we switched to Docker development. Docker development helps run the same project without unexpected problems on every (team member's and server) computer. That prevents lots of "it was working on my computer" kinds of problems and is very beneficial in the long run.
 
+### **7. Android Studio**
+Android is the best platform (IDE) to develop Android apps. Android Studio supported everything we need. To design our front-end, we sometimes pick and drop the views and sometimes we editted corresponding .xml file to give the design that we want. To make back-end connection we used retrofit library which is the most commonly industry proved used library for kotlin language. In the future, we plan to stick with the Android Studio.
+
 ---------
 
 ## Requirements
