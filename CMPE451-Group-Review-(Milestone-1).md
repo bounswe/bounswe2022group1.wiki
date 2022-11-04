@@ -84,6 +84,12 @@ As the frontend team, we decided to develop the Web application with React. The 
 - I was responsible for reviewing my teammates issues and pull requests.
 - I was responsible for attending overall and android team meetings.
 
+**Member:** Kamil KORKUT
+
+* I was responsible for implementing form validations for sign-in and sign-up pages.
+* I was responsible for designing and implementing the forgot password page.
+* I was responsible for reviewing issues.
+
 **Member:** Ömer Özdemir
 
 * I was responsible for designing sign-up page. 
@@ -130,6 +136,18 @@ As the frontend team, we decided to develop the Web application with React. The 
   | Prepared folder for Milestone1 deliverables         | [PR#447](https://github.com/bounswe/bounswe2022group1/pull/447) |
   | Initial setup and the landing page                  | [PR#337](https://github.com/bounswe/bounswe2022group1/pull/337) |
   | Helped initial design of sign in and sign up pages: | [PR#353](https://github.com/bounswe/bounswe2022group1/pull/353) |
+
+- **Kamil KORKUT:**
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Frontend: Form Validation|[#396](https://github.com/bounswe/bounswe2022group1/issues/396)|
+  |Frontend: Creating Forgot Password Page|[#399](https://github.com/bounswe/bounswe2022group1/issues/399)|
+  |Updating Personal Wiki Page|[#310](https://github.com/bounswe/bounswe2022group1/issues/310)|
+  |Kamil Korkut - Individual Contribution Report|[#461](https://github.com/bounswe/bounswe2022group1/issues/461)|
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |React authentication page|[PR#395](https://github.com/bounswe/bounswe2022group1/pull/395)|
 
 - **Ömer Özdemir:**
   |Issue Title|Link|
