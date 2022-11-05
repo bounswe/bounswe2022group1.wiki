@@ -11,8 +11,9 @@ You can use omer.ozdemir1@boun.edu.tr for contact.
 
 
 ## Programming skills
-* Java
+* C
 * C++
+* Java
 * Python
 
 ## CMPE 352 Weekly Work
