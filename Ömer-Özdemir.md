@@ -303,5 +303,5 @@ Week5: [Milestone .md files are added)](https://github.com/bounswe/bounswe2022gr
 Week5: [Android mockup and scenario for milestone1](https://github.com/bounswe/bounswe2022group1/issues/455)<br>
 Week5: [Adding Individual Report into the Customer Milestone 1 wiki](https://github.com/bounswe/bounswe2022group1/issues/456)<br>
 
-Week6: Attended to the PS and Group meeting.
+Week6: Attended to the PS and Group meeting.<br>
 Week6: [Milestone 2 objectives for the Android team ](https://github.com/bounswe/bounswe2022group1/issues/504)
