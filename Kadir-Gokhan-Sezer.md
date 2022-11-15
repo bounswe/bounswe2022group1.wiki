@@ -304,10 +304,12 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Dealt with an emergency at the company I work for(it hacked | 4days | Work | |
 | Frontend: AWS Instance - Docker  | 2h | Research | [#509](https://github.com/bounswe/bounswe2022group1/issues/509) | |
 | Frontend: Domain of the instance | 2h | Research | [#510](https://github.com/bounswe/bounswe2022group1/issues/510) | |
+| Frontend: Dockerizing and deploying an hello-world project | 2h | Code | [#511](https://github.com/bounswe/bounswe2022group1/issues/511) | |
 | Work on Mui | 2h | Research | [373](https://github.com/bounswe/bounswe2022group1/issues/374) |
 </ul>
 </details>
 </ul>
+
 
 
 
