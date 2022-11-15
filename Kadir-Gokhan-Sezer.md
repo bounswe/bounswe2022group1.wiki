@@ -291,7 +291,25 @@ When it comes to talk about the interests, if you call me in the time between Se
 
 </ul>
 </details>
+<details>
+<summary>Week 7</summary>
+<ul>
+
+| Task | Duration | Type | Related Links |
+| --- | --- | --- | --- |
+| Regular meeting with the crew | 2h | Meeting | |
+| Regular class + PS hours | 4h | Watching | |
+| Studied ReactJS | 3h | Learning | https://reactjs.org/ | 
+| Meeting with the frontend crew | 4h | Meeting | |
+| Dealt with an emergency at the company I work for(it hacked | 4days | Work | |
+| Frontend: AWS Instance - Docker  | 2h | Research | [#509](https://github.com/bounswe/bounswe2022group1/issues/509) | |
+| Frontend: Domain of the instance | 2h | Research | [#510](https://github.com/bounswe/bounswe2022group1/issues/510) | |
+| Work on Mui | 2h | Research | [373](https://github.com/bounswe/bounswe2022group1/issues/374) |
 </ul>
+</details>
+</ul>
+
+
 
 
 
