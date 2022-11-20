@@ -305,3 +305,5 @@ Week5: [Adding Individual Report into the Customer Milestone 1 wiki](https://git
 
 Week6: Attended to the PS and Group meeting.<br>
 Week6: [Milestone 2 objectives for the Android team ](https://github.com/bounswe/bounswe2022group1/issues/504)
+
+Week7: [Android meeting 20.11.2022](https://github.com/bounswe/bounswe2022group1/issues/516)
