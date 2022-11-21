@@ -156,3 +156,26 @@ I'm a senior computer engineering student at Bogazici University. This semester 
  
 
 </details>
+
+<details>
+  <summary>Week 6</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Learn ReactJS|4h|Learning|
+  |Practice Material UI|5h|Learning|
+ 
+
+</details>
+
+<details>
+  <summary>Week 7</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Read documentation on ReactJS|1.5h|Learning|
+  |Implement Contents page [#525](https://github.com/bounswe/bounswe2022group1/issues/525)|9h|Coding|
+  |Frontend meeting on 21.11.2022|1h|Meeting|
+ 
+
+</details>
