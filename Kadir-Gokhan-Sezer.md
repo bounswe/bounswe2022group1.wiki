@@ -310,7 +310,8 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: NextJS | 4h | Code | [527](https://github.com/bounswe/bounswe2022group1/issues/527) |
 | Frontend: Auth Layer  | 8h | Code | [528](https://github.com/bounswe/bounswe2022group1/issues/528) |
 | (Extra)Meeting with the frontend crew | 2h | Meeting | |
-
+| Backend: Logout Endpoint  | 2h | Code | [531](https://github.com/bounswe/bounswe2022group1/issues/531) |
+ 
 </ul>
 </details>
 </ul>
