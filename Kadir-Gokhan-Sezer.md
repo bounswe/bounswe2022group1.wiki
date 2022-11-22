@@ -307,7 +307,9 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Deployment of our project  | 2h | Code | [#512](https://github.com/bounswe/bounswe2022group1/issues/512) | |
 | Frontend: Dockerizing and deploying an hello-world project | 2h | Code | [#511](https://github.com/bounswe/bounswe2022group1/issues/511) | |
 | Work on Mui | 2h | Research | [373](https://github.com/bounswe/bounswe2022group1/issues/374) |
-| Frontend: NextJS | 4h | Research | [527](https://github.com/bounswe/bounswe2022group1/issues/527) |
+| Frontend: NextJS | 4h | Code | [527](https://github.com/bounswe/bounswe2022group1/issues/527) |
+| Frontend: Auth Layer  | 8h | Code | [528](https://github.com/bounswe/bounswe2022group1/issues/528) |
+
 </ul>
 </details>
 </ul>
