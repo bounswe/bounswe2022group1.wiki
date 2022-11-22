@@ -309,6 +309,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Work on Mui | 2h | Research | [373](https://github.com/bounswe/bounswe2022group1/issues/374) |
 | Frontend: NextJS | 4h | Code | [527](https://github.com/bounswe/bounswe2022group1/issues/527) |
 | Frontend: Auth Layer  | 8h | Code | [528](https://github.com/bounswe/bounswe2022group1/issues/528) |
+| (Extra)Meeting with the frontend crew | 2h | Meeting | |
 
 </ul>
 </details>
