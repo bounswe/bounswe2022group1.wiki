@@ -310,3 +310,5 @@ Week7: [Android meeting 20.11.2022](https://github.com/bounswe/bounswe2022group1
 Week7: [Reviewing Osman's Work (The navigation bar)](https://github.com/bounswe/bounswe2022group1/issues/519)<br>
 Week7: [Design of second phase of learning space](https://github.com/bounswe/bounswe2022group1/issues/520)<br>
 Week7: [Design of third phase of learning space](https://github.com/bounswe/bounswe2022group1/issues/521)
+
+Week8 : [Bug Fix for profile page](https://github.com/bounswe/bounswe2022group1/issues/543)
