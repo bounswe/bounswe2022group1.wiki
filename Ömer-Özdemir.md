@@ -312,3 +312,4 @@ Week7: [Design of second phase of learning space](https://github.com/bounswe/bou
 Week7: [Design of third phase of learning space](https://github.com/bounswe/bounswe2022group1/issues/521)
 
 Week8 : [Bug Fix for profile page](https://github.com/bounswe/bounswe2022group1/issues/543)
+Week8 : [Android meeting](https://github.com/bounswe/bounswe2022group1/issues/544)
