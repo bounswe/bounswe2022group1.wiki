@@ -314,7 +314,25 @@ When it comes to talk about the interests, if you call me in the time between Se
  
 </ul>
 </details>
+
+<details>
+<summary>Week 8</summary>
+<ul>
+
+| Task | Duration | Type | Related Links |
+| --- | --- | --- | --- |
+| Regular meeting with the crew | 2h | Meeting | |
+| Regular class + PS hours | 4h | Watching | |
+| Studied ReactJS | 3h | Learning | https://reactjs.org/ | 
+| Meeting with the frontend crew | 4h | Meeting | |
+| Frontend: Report of Group Meeting 28.11.2022 | 2h | Meeting | [559](https://github.com/bounswe/bounswe2022group1/issues/559) |
+
 </ul>
+</details>
+</ul>
+
+
+
 
 
 
