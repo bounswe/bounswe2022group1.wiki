@@ -332,7 +332,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: New Aws Account | 1h | Work | [576](https://github.com/bounswe/bounswe2022group1/issues/576) |
 | Frontend: NextJS Framework | 1h | Read | [577](https://github.com/bounswe/bounswe2022group1/issues/577) |
 | Frontend: Extra Meeting with @ecesrkn | 3h | Meeting | [580](https://github.com/bounswe/bounswe2022group1/issues/580) |
-
+| Frontend: Progress of my task | 1h | Report | [582](https://github.com/bounswe/bounswe2022group1/issues/582) |
 
 
 </ul>
