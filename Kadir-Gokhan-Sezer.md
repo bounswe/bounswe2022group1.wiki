@@ -324,8 +324,16 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Regular meeting with the crew | 2h | Meeting | |
 | Regular class + PS hours | 4h | Watching | |
 | Studied ReactJS | 3h | Learning | https://reactjs.org/ | 
+| Frontend: Homepage  | 1d | Code | [579](https://github.com/bounswe/bounswe2022group1/issues/579) |
 | Meeting with the frontend crew | 4h | Meeting | |
+| Frontend: Profile Page  | 1d | Code | [578](https://github.com/bounswe/bounswe2022group1/issues/578) |
+| Frontend: Auth Layer of the Project | 8h | Code | [581](https://github.com/bounswe/bounswe2022group1/issues/581) |
 | Frontend: Report of Group Meeting 28.11.2022 | 2h | Meeting | [559](https://github.com/bounswe/bounswe2022group1/issues/559) |
+| Frontend: New Aws Account | 1h | Work | [576](https://github.com/bounswe/bounswe2022group1/issues/576) |
+| Frontend: NextJS Framework | 1h | Read | [577](https://github.com/bounswe/bounswe2022group1/issues/577) |
+| Frontend: Extra Meeting with @ecesrkn | 3h | Meeting | [580](https://github.com/bounswe/bounswe2022group1/issues/580) |
+
+
 
 </ul>
 </details>
