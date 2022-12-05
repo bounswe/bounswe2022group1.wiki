@@ -5,17 +5,17 @@ We are junior developers and computer engineering students taking CMPE 352 (Fund
 ## Team Members
 
 
-- [Ege Onur TAĞA](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga) - Communicator
-- [Harun ERKURT](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Erkurt)
-- [Ece SARKIN](https://github.com/bounswe/bounswe2022group1/wiki/Ece-Sarkın)
-- [Kadir Gökhan SEZER](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
-- [Kamil KORKUT](https://github.com/bounswe/bounswe2022group1/wiki/Kamil-Korkut)
-- [Mustafa ATAY](https://github.com/bounswe/bounswe2022group1/wiki/Mustafa-Atay)
-- [Ömer ÖZDEMİR](https://github.com/bounswe/bounswe2022group1/wiki/Ömer-Özdemir)
-- [Ahmet YAZICI](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
-- [Osman Fehmi ALBAYRAK](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak)
-- [Hüseyin Seyyid](https://github.com/bounswe/bounswe2022group1/wiki/Hüseyin-Seyyid)
-- [Kadir Kalkan](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Kalkan)
+- [Ege Onur TAĞA](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga) (Back-end) - Communicator
+- [Harun ERKURT](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Erkurt) - (Android) 
+- [Ece SARKIN](https://github.com/bounswe/bounswe2022group1/wiki/Ece-Sarkın) - (Front-end)
+- [Kadir Gökhan SEZER](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer) (Front-end)
+- [Kamil KORKUT](https://github.com/bounswe/bounswe2022group1/wiki/Kamil-Korkut) - (Front-end)
+- [Mustafa ATAY](https://github.com/bounswe/bounswe2022group1/wiki/Mustafa-Atay) - (Back-end)
+- [Ömer ÖZDEMİR](https://github.com/bounswe/bounswe2022group1/wiki/Ömer-Özdemir) - (Android)
+- [Ahmet YAZICI](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici) - (Android)
+- [Osman Fehmi ALBAYRAK](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak) - (Android)
+- [Hüseyin Seyyid](https://github.com/bounswe/bounswe2022group1/wiki/Hüseyin-Seyyid) - (Front-end)
+- [Kadir Kalkan](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Kalkan) - (Back-end)
 
 ## Meeting Notes 
 ### CmpE 352
