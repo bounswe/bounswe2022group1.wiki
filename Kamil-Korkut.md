@@ -144,12 +144,22 @@ Hi, I'm Kamil Korkut. I'm a senior computer engineering student at Bogazici Univ
 </details>
 
 <details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Meeting with frontend group | 1h | Meeting |
+</details>
+
+<details>
 <summary>Week 7</summary>
 <br>
 
 | Task | Duration | Type |
 | --- | --- | --- |
 | Studying Reactjs | 3h | Studying |
+| Meeting with frontend group | 1h | Meeting |
 </details>
 
 <details>
