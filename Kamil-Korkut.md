@@ -142,3 +142,24 @@ Hi, I'm Kamil Korkut. I'm a senior computer engineering student at Bogazici Univ
 | Attending customer presentations | 3h | Meeting |
 | Adding my parts to the customer milestone and group review | 30m | Documentation |
 </details>
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Studying Reactjs | 3h | Studying |
+</details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending lecture. | 1h | Lecture |
+| Attending p.s. | 2h | Lecture |
+| Studying reactjs | 4h | Studying |
+| Adding add content button and join button with its functionality to the detail page. | 3h | Studying |
+</details>
