@@ -331,3 +331,13 @@ Week9: [Android API Infrastructure for back-end APIs](https://github.com/bounswe
 Week9: [Learning Space Stage 3 functionality is fully implemented. ](https://github.com/bounswe/bounswe2022group1/issues/622)<br>
 Week9: [Learning Space Stage 2 Functionality is implemented. ](https://github.com/bounswe/bounswe2022group1/issues/621)<br>
 Week9: [Meeting with Back-end Team ](https://github.com/bounswe/bounswe2022group1/issues/625)<br>
+
+
+Week9: [Api connection for GetContent, AddContent and Enroll is made. ](https://github.com/bounswe/bounswe2022group1/pull/584)<br>
+Week9: [Learning Space Add Content is done.  ](https://github.com/bounswe/bounswe2022group1/pull/592)<br>
+Week9: [learningSpace2, topic click lands content page](https://github.com/bounswe/bounswe2022group1/pull/596)<br>
+Week9: [API connection for various endpoints is done.](https://github.com/bounswe/bounswe2022group1/pull/603)<br>
+Week9: [New back-end connections for android and some bug fixes. ](https://github.com/bounswe/bounswe2022group1/pull/605)<br>
+Week9: [Discussion is fully completed. Some design changes for learning space is made](https://github.com/bounswe/bounswe2022group1/pull/610)<br>
+Week9: [Some design changes for add content](https://github.com/bounswe/bounswe2022group1/pull/624)<br>
+Week9: [Budemi android version for milestone 2 is completed. ](https://github.com/bounswe/bounswe2022group1/pull/632)<br>
