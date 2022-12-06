@@ -313,13 +313,13 @@ Week7: [Design of third phase of learning space](https://github.com/bounswe/boun
 
 Week8 : [Bug Fix for profile page](https://github.com/bounswe/bounswe2022group1/issues/543)<br>
 Week8 : [Android meeting](https://github.com/bounswe/bounswe2022group1/issues/544)<br>
-Week8: [Meeting with Android team](https://github.com/bounswe/bounswe2022group1/issues/544)
+Week8: [Meeting with Android team](https://github.com/bounswe/bounswe2022group1/issues/544)<br>
 
-Week9: [Leave Button Functionality is implemented](https://github.com/bounswe/bounswe2022group1/issues/615)
-Week9: [Meeting for milestone2 back-end connection](https://github.com/bounswe/bounswe2022group1/issues/616)
-Week9: [Add Content functionality is implemented](https://github.com/bounswe/bounswe2022group1/issues/618)
-Week9: [Add Content design is implemented.](https://github.com/bounswe/bounswe2022group1/issues/619)
-Week9: [Android API Infrastructure for back-end APIs](https://github.com/bounswe/bounswe2022group1/issues/623)
-Week9: [Learning Space Stage 3 functionality is fully implemented. ](https://github.com/bounswe/bounswe2022group1/issues/622)
-Week9: [Learning Space Stage 2 Functionality is implemented. ](https://github.com/bounswe/bounswe2022group1/issues/621)
-Week9: [Meeting with Back-end Team ](https://github.com/bounswe/bounswe2022group1/issues/625)
+Week9: [Leave Button Functionality is implemented](https://github.com/bounswe/bounswe2022group1/issues/615)<br>
+Week9: [Meeting for milestone2 back-end connection](https://github.com/bounswe/bounswe2022group1/issues/616)<br>
+Week9: [Add Content functionality is implemented](https://github.com/bounswe/bounswe2022group1/issues/618)<br>
+Week9: [Add Content design is implemented.](https://github.com/bounswe/bounswe2022group1/issues/619)<br>
+Week9: [Android API Infrastructure for back-end APIs](https://github.com/bounswe/bounswe2022group1/issues/623)<br>
+Week9: [Learning Space Stage 3 functionality is fully implemented. ](https://github.com/bounswe/bounswe2022group1/issues/622)<br>
+Week9: [Learning Space Stage 2 Functionality is implemented. ](https://github.com/bounswe/bounswe2022group1/issues/621)<br>
+Week9: [Meeting with Back-end Team ](https://github.com/bounswe/bounswe2022group1/issues/625)<br>
