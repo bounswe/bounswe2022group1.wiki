@@ -266,19 +266,23 @@ So, I added them in order to make it compatible with our guest user scenario and
 
 
 ## CMPE 451 Weekly Work
+Week1: Attended to the PS and Group meeting.<br>
 Week1: [Participated to Meeting #10](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2310)<br>
 Week1: [Review of Mustafa Atay's work](https://github.com/bounswe/bounswe2022group1/issues/304) <br>
 Week1: [Review of Semantic Search, Fundamental Features of the Project and Project Libre File](https://github.com/bounswe/bounswe2022group1/issues/285) <br>
 Week1: [Creating Android Label](https://github.com/bounswe/bounswe2022group1/issues/332)<br>
 <br>
+Week2: Attended to the PS and Group meeting.<br>
 Week2: [Participated to Meeting #11](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2311)<br>
 Week2: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/311)<br>
 Week2: [Initialization of Android Studio](https://github.com/bounswe/bounswe2022group1/issues/316)<br>
 <br>
+Week3: Attended to the PS and Group meeting.<br>
 Week3: [Participated to Meeting #12](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2312) <br>
 Week3: [Sign-in and Sign-up pages for Android Application](https://github.com/bounswe/bounswe2022group1/issues/333)<br>
 Week3: [Sign up page for Android App](https://github.com/bounswe/bounswe2022group1/issues/340)<br>
 <br>
+Week4: Attended to the PS and Group meeting.<br>
 Week4: [Participated to Meeting #13](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2313) <br>
 Week4: [Review of Mustafa Atay's work](https://github.com/bounswe/bounswe2022group1/issues/352)<br>
 Week4: [Review of Pull-request of Mustafa's work](https://github.com/bounswe/bounswe2022group1/pull/350)<br>
@@ -289,6 +293,7 @@ Week4: [Meeting with the Android team for milestone1](https://github.com/bounswe
 Week4: [Android Studio gradle not working](https://github.com/bounswe/bounswe2022group1/issues/359)<br>
 Week4: [Final design of sign-up page for Android](https://github.com/bounswe/bounswe2022group1/issues/360)<br>
 <br>
+Week5: Attended to the PS and Group meeting.<br>
 Week5: [Android sign-up page is connected to the backend](https://github.com/bounswe/bounswe2022group1/issues/384)<br>
 Week5: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/385)<br>
 Week5: [Another Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/386)<br>
