@@ -184,6 +184,7 @@
 >* 1.2.2.1.1 Profile page shall include profile picture, username and personal information considering user's privacy settings. 
 >* 1.2.2.1.2 System shall be able to allow users to edit their profile picture and personal information on their profile page.
 >* 1.2.2.1.3 There shall be a follow button on every user's profile page, which users use to follow other people.
+>* 1.2.2.1.4 There shall be a chang-password button on every user's profile page, which users use to change their password.
 >
 >  </details>
 >  <details>
