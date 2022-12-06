@@ -306,15 +306,18 @@ Week5: [Adding Individual Report into the Customer Milestone 1 wiki](https://git
 Week6: Attended to the PS and Group meeting.<br>
 Week6: [Milestone 2 objectives for the Android team ](https://github.com/bounswe/bounswe2022group1/issues/504)
 
+Week7: Attended to the PS and Group meeting.<br>
 Week7: [Android meeting 20.11.2022](https://github.com/bounswe/bounswe2022group1/issues/516)<br>
 Week7: [Reviewing Osman's Work (The navigation bar)](https://github.com/bounswe/bounswe2022group1/issues/519)<br>
 Week7: [Design of second phase of learning space](https://github.com/bounswe/bounswe2022group1/issues/520)<br>
 Week7: [Design of third phase of learning space](https://github.com/bounswe/bounswe2022group1/issues/521)<br>
 
+Week8: Attended to the PS and Group meeting.<br>
 Week8 : [Bug Fix for profile page](https://github.com/bounswe/bounswe2022group1/issues/543)<br>
 Week8 : [Android meeting](https://github.com/bounswe/bounswe2022group1/issues/544)<br>
 Week8: [Meeting with Android team](https://github.com/bounswe/bounswe2022group1/issues/544)<br>
 
+Week9: Attended to the PS and Group meeting.<br>
 Week9: [Leave Button Functionality is implemented](https://github.com/bounswe/bounswe2022group1/issues/615)<br>
 Week9: [Meeting for milestone2 back-end connection](https://github.com/bounswe/bounswe2022group1/issues/616)<br>
 Week9: [Add Content functionality is implemented](https://github.com/bounswe/bounswe2022group1/issues/618)<br>
