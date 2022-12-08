@@ -30,6 +30,8 @@ Tabular format
   | Meeting with back-end team | [Issue #625](https://github.com/bounswe/bounswe2022group1/issues/625) |
   | Implementing search functionality for learning spaces | [Issue #628](https://github.com/bounswe/bounswe2022group1/issues/628) |
   | Android APK file generation | [Issue #629](https://github.com/bounswe/bounswe2022group1/issues/628) |
+  | Preparing android UI/UX for Milestone2 with Omer| [Issue #643](https://github.com/bounswe/bounswe2022group1/issues/643) |
+
 
   |Pull Request Title|Link|
   |-----|:--------:|
