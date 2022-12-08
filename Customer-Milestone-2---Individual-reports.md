@@ -31,6 +31,9 @@
 * Learning space list passes members list parameter for learning space page: [PR #597](https://github.com/bounswe/bounswe2022group1/pull/597)
 * Forgot password page implemented: [PR #606](https://github.com/bounswe/bounswe2022group1/pull/606)
 * Learning space search functionality implemented: [PR #627](https://github.com/bounswe/bounswe2022group1/pull/627)
+* Reviewing Omer's add content page PR: [PR #592](https://github.com/bounswe/bounswe2022group1/pull/592) 
+* Reviewing Omer's add discussion implementation: [PR #610](https://github.com/bounswe/bounswe2022group1/pull/610) 
+* Reviewing Omer's Milestone2 directories: [PR #610](https://github.com/bounswe/bounswe2022group1/pull/610)
 
 **Unit Tests:** I haven't implemented any unit tests.
 
