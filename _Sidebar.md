@@ -49,7 +49,7 @@
 * [Budemi API Documentation](https://github.com/bounswe/bounswe2022group1/wiki/API-Documentation)
 
 ### Design
-* [Android UI/UX](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Android)
+* [Android UI/UX Codes](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Related-codes.)
 * [Android UI/UX](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Android)
 * [Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)
