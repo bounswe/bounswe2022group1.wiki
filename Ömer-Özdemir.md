@@ -341,7 +341,7 @@ Week9: [New back-end connections for android and some bug fixes. ](https://githu
 Week9: [Discussion is fully completed. Some design changes for learning space is made](https://github.com/bounswe/bounswe2022group1/pull/610)<br>
 Week9: [Some design changes for add content](https://github.com/bounswe/bounswe2022group1/pull/624)<br>
 Week9: [Budemi android version for milestone 2 is completed. ](https://github.com/bounswe/bounswe2022group1/pull/632)<br>
-Week9: [Milestone2 and Milestone3 folders were missing. Pull-request.](https://github.com/bounswe/bounswe2022group1/pull/642)
+Week9: [Milestone2 and Milestone3 folders were missing. Pull-request.](https://github.com/bounswe/bounswe2022group1/pull/642)<br>
 
-Week10: [Group Review and UI/UX Android for Milestone2.](https://github.com/bounswe/bounswe2022group1/issues/643)
-Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bounswe2022group1/issues/650)
+Week10: [Group Review and UI/UX Android for Milestone2.](https://github.com/bounswe/bounswe2022group1/issues/643)<br>
+Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bounswe2022group1/issues/650)<br>
