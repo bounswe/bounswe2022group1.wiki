@@ -163,21 +163,21 @@
 * I was responsible for reviewing my team member's work.
 * I was responsible for arranging meetings with my team members in Android.
 * I was responsible for distribution of the work to be done each member (Who should do Learning Space Stage1,2,3 etc.).
+* I was responsible for writing api infrastructure of listing all learning spaces in budemi.
 * I was responsible for all the functionalities and design of Learning Space Stage 2.
-* I was responsible for all the functionalities and design of Learning Space Stage 3.
   * I was responsible for add content page in Learning Space 2.
   * I was responsible for enroll functionality in Learning Space 2.
   * I was responsible for leave functionality in Learning Space 2.
   * I was responsible for listing all contents in Learning Space 2.
   * I was responsible for listing all members of Learning Space 2.
-  * I was responsible for writing api infrastructure of listing all learning spaces in budemi.
+* I was responsible for all the functionalities and design of Learning Space Stage 3.
   * I was responsible for listing the content in Learning Space Stage 3.
   * I was responsible for listing all discussion in Learning Space Stage 3.
   * I was responsible for posting discussion in Learning Space Stage 3.
 
 
 **Main Contributions:** 
-* I have implemented Learning Space Stage 2,3 and reset password api infrastructure for Android.
+* I have implemented Learning Space Stage 2,3, listing all learning spaces and reset password api infrastructure for Android.
 * Me and Osman figured out how to send post request with header. 
 * I participated into the all group meetings both Android and overall team.
 * I reviewed my team member's work.
