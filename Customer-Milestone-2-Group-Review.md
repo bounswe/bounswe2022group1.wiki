@@ -126,8 +126,8 @@ Tabular format
 
 ## Progress according to requirements
 
-▪ Provide progress according to requirements, being either not started, in progress, or completed
-
+▪ We have changed some requirements before the Milestone 1, have not touched it for Milestone 2.
+▪ Requirements comply with our implementation as we planned on Milestone 1.
 
 ## API Endpoints
 
