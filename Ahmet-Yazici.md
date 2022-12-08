@@ -233,3 +233,71 @@ Holiday
 * We have finished the Android part of the milestone 1.
 
 </details>
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Lecture and P.S | 4h | Meeting |
+| Coding and Management for Android Team. | 4h | Review |
+
+### Weekly Effort:
+* Attended P.S and Lecture.
+
+</details>
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Lecture and P.S | 4h | Meeting |
+| Coding and Management for Android Team. | 4h | Review |
+
+### Weekly Effort:
+* Attended P.S and Lecture.
+
+</details>
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Lecture and P.S | 4h | Meeting |
+| Coding and Management for Android Team. | 4h | Review |
+
+### Weekly Effort:
+* Attended P.S and Lecture.
+
+</details>
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Lecture and P.S | 4h | Meeting |
+| Coding and Management for Android Team. | 4h | Review |
+
+### Weekly Effort:
+* Attended P.S and Lecture.
+
+</details>
+
+<details>
+<summary>Week 9</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Lecture and P.S | 4h | Meeting |
+| Coding and Management for Android Team. | 4h | Review |
+
+### Weekly Effort:
+* Attended P.S and Lecture.
+
+</details>
