@@ -61,6 +61,24 @@ Tabular format
   |Contents detail page - type: text (static) |[PR#524](https://github.com/bounswe/bounswe2022group1/pull/524), [PR#529](https://github.com/bounswe/bounswe2022group1/pull/529) |
 |Frontend content|[PR#588](https://github.com/bounswe/bounswe2022group1/pull/588)|
 
+#### Ahmet Cemil YAZICI
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |Contents detail page - type: text (static) |[PR#524](https://github.com/bounswe/bounswe2022group1/pull/524), [PR#529](https://github.com/bounswe/bounswe2022group1/pull/529) |
+|Frontend content|[PR#588](https://github.com/bounswe/bounswe2022group1/pull/588)|
 
 #### Ömer Özdemir
   |Issue Title|Link|
