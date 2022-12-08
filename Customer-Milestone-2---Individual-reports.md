@@ -156,23 +156,67 @@
 <details>
 <summary>Ömer ÖZDEMİR</summary>
 
-**Member:** 
+**Member:** Ömer Özdemir, Group 1, Android Team, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/%C3%96mer-%C3%96zdemir)
 
 **Responsibilities:** 
+* I was responsible for writing api infrastructure of reset password.
+* I was responsible for reviewing my team member's work.
+* I was responsible for arranging meetings with my team members in Android.
+* I was responsible for distribution of the work to be done each member (Who should do Learning Space Stage1,2,3 etc.).
+* I was responsible for all the functionalities and design of Learning Space Stage 2.
+* I was responsible for all the functionalities and design of Learning Space Stage 3.
+  * I was responsible for add content page in Learning Space 2.
+  * I was responsible for enroll functionality in Learning Space 2.
+  * I was responsible for leave functionality in Learning Space 2.
+  * I was responsible for listing all contents in Learning Space 2.
+  * I was responsible for listing all members of Learning Space 2.
+  * I was responsible for writing api infrastructure of listing all learning spaces in budemi.
+  * I was responsible for listing the content in Learning Space Stage 3.
+  * I was responsible for listing all discussion in Learning Space Stage 3.
+  * I was responsible for posting discussion in Learning Space Stage 3.
+
 
 **Main Contributions:** 
+* I have implemented Learning Space Stage 2,3 and reset password api infrastructure for Android.
+* Me and Osman figured out how to send post request with header. 
+* I participated into the all group meetings both Android and overall team.
+* I reviewed my team member's work.
+* I solved my team member's problems that they encounter in Android Studio.
+
 
 #### a. Code Related Significant Issues:
-
+* Android API Infrastructure for back-end APIs: https://github.com/bounswe/bounswe2022group1/issues/623
+* Learning Space Stage 3 functionality is fully implemented. : https://github.com/bounswe/bounswe2022group1/issues/622
+* Learning Space Stage 2 Functionality is implemented.: https://github.com/bounswe/bounswe2022group1/issues/621
+* Add Content design is implemented.: https://github.com/bounswe/bounswe2022group1/issues/619
+* Add Content functionality is implemented: https://github.com/bounswe/bounswe2022group1/issues/618
+* Leave Button Functionality is implemented: https://github.com/bounswe/bounswe2022group1/issues/615
+* Bug fix for profile page: https://github.com/bounswe/bounswe2022group1/issues/543
+* Design of third phase of learning space: https://github.com/bounswe/bounswe2022group1/issues/521
+* Design of second phase of learning space: https://github.com/bounswe/bounswe2022group1/issues/520
+* Reviewing Osman's Work (The navigation bar): https://github.com/bounswe/bounswe2022group1/issues/519
 
 
 #### a. Management Related Significant Issues:
-
-
+* Milestone 2 objectives for the Android team - https://github.com/bounswe/bounswe2022group1/issues/504
+* Android meeting 20.11.2022 - https://github.com/bounswe/bounswe2022group1/issues/516
+* Meeting with Android team - https://github.com/bounswe/bounswe2022group1/issues/544
+* Android preparing for milestone2 - https://github.com/bounswe/bounswe2022group1/issues/616
+* Meeting with Back-end Team - https://github.com/bounswe/bounswe2022group1/issues/625
 
 **Pull Requests:**
+* Api connection for GetContent, AddContent and Enroll is made - https://github.com/bounswe/bounswe2022group1/pull/584
+* Learning Space Add Content is done - https://github.com/bounswe/bounswe2022group1/pull/592
+* learningSpace2, topic click lands content page - https://github.com/bounswe/bounswe2022group1/pull/596
+* API connection for various endpoints is done. - https://github.com/bounswe/bounswe2022group1/pull/603
+* New back-end connections for android and some bug fixes - https://github.com/bounswe/bounswe2022group1/pull/605
+* Discussion is fully completed. Some design changes for learning space is made - https://github.com/bounswe/bounswe2022group1/pull/610
+* Some design changes for add content - https://github.com/bounswe/bounswe2022group1/pull/624
+* Budemi android version for milestone 2 is completed. - https://github.com/bounswe/bounswe2022group1/pull/632
+
 
 **Unit Tests:**
+We haven't written any unit test. Since UI/UX testing is done via human interaction and back-end already written unit-tests for their apis, we have done it manually for all possible cases.
 
 **Additional Information:**
 
