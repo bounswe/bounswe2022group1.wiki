@@ -65,20 +65,23 @@ Tabular format
   |Issue Title|Link|
   |-----|:--------:|
   |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Profile Page - Image POST API / Android| [#604](https://github.com/bounswe/bounswe2022group1/issues/604)|
+  |Android: Milestone 2 Tag | [#586](https://github.com/bounswe/bounswe2022group1/issues/586)|
+  |Android: Updating requirements to match current project plan - Android| [#585](https://github.com/bounswe/bounswe2022group1/issues/585)|
+  |Android: Adding profile creation page for new users.| [#575](https://github.com/bounswe/bounswe2022group1/issues/575)|
+  |Android: profile page Bugfix - Android| [#572](https://github.com/bounswe/bounswe2022group1/issues/572)|
+  |Android: profile page creation, functionality - Android| [#553](https://github.com/bounswe/bounswe2022group1/issues/553)|
+  |Android: APK Icon Set - Android| [#630](https://github.com/bounswe/bounswe2022group1/issues/630)|
+  |Android: Create - Edit Profile Page - Android| [#594](https://github.com/bounswe/bounswe2022group1/issues/594)|
+  |Android: Work Distribution - Android| [#587](https://github.com/bounswe/bounswe2022group1/issues/587)|
+  |Android: Profile Page Endpoints Change Proposal - Android| [#573](https://github.com/bounswe/bounswe2022group1/issues/573)|
+  |Android: Android Team Meeting| [#515](https://github.com/bounswe/bounswe2022group1/issues/515)|
+  |Android: Customer Meeting Evaluation - Android Team| [#503](https://github.com/bounswe/bounswe2022group1/issues/503)|
   
-
   |Pull Request Title|Link|
   |-----|:--------:|
-  |Contents detail page - type: text (static) |[PR#524](https://github.com/bounswe/bounswe2022group1/pull/524), [PR#529](https://github.com/bounswe/bounswe2022group1/pull/529) |
-|Frontend content|[PR#588](https://github.com/bounswe/bounswe2022group1/pull/588)|
+  |Android dev ahmet branch, profile page changes|[PR#599](https://github.com/bounswe/bounswe2022group1/pull/599)|
+  |Profile changes finished - Android|[PR#545](https://github.com/bounswe/bounswe2022group1/pull/545)|
 
 #### Ömer Özdemir
   |Issue Title|Link|
