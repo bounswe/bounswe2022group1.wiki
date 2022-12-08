@@ -179,3 +179,34 @@ I'm a senior computer engineering student at Bogazici University. This semester 
  
 
 </details>
+
+<details>
+  <summary>Week 8</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Attended PS and meeting [#559](https://github.com/bounswe/bounswe2022group1/issues/559)|3h|Meeting|
+ 
+</details>
+
+<details>
+  <summary>Week 9</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Attended PS and meeting|3h|Meeting|
+  |Re-implementation of Contents page with API calls and Discussion component [Issue #589](https://github.com/bounswe/bounswe2022group1/issues/589) [PR#588](https://github.com/bounswe/bounswe2022group1/pull/588)|15h|Coding|
+  |Reviewing other members' tasks and PR's [#578](https://github.com/bounswe/bounswe2022group1/issues/578), [#579](https://github.com/bounswe/bounswe2022group1/issues/579), [#581](https://github.com/bounswe/bounswe2022group1/issues/581), [#637](https://github.com/bounswe/bounswe2022group1/issues/637) |3h|Review|
+|Meeting with @kadirgokhann for the Milestone 2 Customer Demo [#580](https://github.com/bounswe/bounswe2022group1/issues/580)|1.5 h|Meeting|
+ 
+</details>
+
+<details>
+  <summary>Week 10</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Customer Milestone 2 presentation and group meeting|3h|Meeting|
+  |Individual report [#649](https://github.com/bounswe/bounswe2022group1/issues/649)|?|Documentation|
+  |UI/UX Web and Annotations part of Milestone 2 Group report [#648](https://github.com/bounswe/bounswe2022group1/issues/648)|?|Documentation|
+</details>
