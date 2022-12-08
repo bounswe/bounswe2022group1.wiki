@@ -109,11 +109,9 @@ with instructions to access the functionality (you may share Postman collections
 
 ### Android
 
-▪ For each user interface design, provide links to the code in the project repository  
-▪ Screenshots of all implemented Web and Mobile interfaces  
+* [Screenshots of Android app](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Android)
 
-[Screenshots of Android app](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Android)
-[Related codes of Android app](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Related-codes.)
+* [Related codes of Android app](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Related-codes.)
 
 
 
