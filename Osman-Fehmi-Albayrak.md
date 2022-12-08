@@ -122,6 +122,16 @@ I play video games and listen music in my spare time.
 | Generated Android apk | 1h | Task | [Issue #629](https://github.com/bounswe/bounswe2022group1/issues/629) |
 </details>
 
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type | Links |
+| --- | --- | --- | --- |
+| Preparing UI/UX Android for Milestone2 with Omer | 2h | Documentation | [Issue #643](https://github.com/bounswe/bounswe2022group1/issues/643) |
+
+</details>
+
 # CMPE352 Weekly Assesments
 
 <details>
