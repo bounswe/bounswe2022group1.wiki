@@ -232,6 +232,14 @@
 * Discussion is fully completed. Some design changes for learning space is made - https://github.com/bounswe/bounswe2022group1/pull/610
 * Some design changes for add content - https://github.com/bounswe/bounswe2022group1/pull/624
 * Budemi android version for milestone 2 is completed. - https://github.com/bounswe/bounswe2022group1/pull/632
+  | Reviewing Osman's change password PR | [PR #568](https://github.com/bounswe/bounswe2022group1/pull/568) |
+  | Reviewing Osman's Change Password and Learning Spaces PR | [PR #593](https://github.com/bounswe/bounswe2022group1/pull/593) |
+  | Reviewing Osman's Android: Members parameters passed for learning space PR| [PR #597](https://github.com/bounswe/bounswe2022group1/pull/597) |
+  | Reviewing Osman's bug fix PR| [PR #598](https://github.com/bounswe/bounswe2022group1/pull/598) |
+  | Reviewing Osman's bug fix PR| [PR #598](https://github.com/bounswe/bounswe2022group1/pull/598) |
+  | Reviewing Ahmet's Android dev ahmet, profile page changes PR| [PR #599](https://github.com/bounswe/bounswe2022group1/pull/599)|
+  | Reviewing Osman's Forgot password page implemented PR| [PR #606](https://github.com/bounswe/bounswe2022group1/pull/606)|
+  | Reviewing Osman's LS Search Implemented PR| [PR #627](https://github.com/bounswe/bounswe2022group1/pull/627)|
 
 
 **Unit Tests:**
