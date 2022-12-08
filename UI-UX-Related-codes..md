@@ -139,7 +139,11 @@
 # 13-Learning Space Page
 [XML File # 1](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/res/layout/activity_learning_space2.xml)
 
+[XML File # 2](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/res/layout/activity_learning_space2.xml)
+
 [View File # 1](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/view/LearningSpace2.kt)
+
+[View File # 2](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/view/LearningSpace2.kt)
 
 [Model File # 1](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/model/learningSpace2ListEveryLearningSpace_receive_model.kt)
 
@@ -169,7 +173,7 @@
 
 [Service File # 5](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace2Enroll_api.kt)
 
-[Service File #6](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace2Enroll_api_call.kt)
+[Service File # 6](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace2Enroll_api_call.kt)
 
 [Service File # 7](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace2GetContentList_api.kt)
 
@@ -187,8 +191,35 @@
 
 [Service File # 14](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace2ListEveryLearningSpace_api.kt)
 
-[Service File # 14](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace2ListEveryLearningSpace_api_call.kt)
+[Service File # 15](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace2ListEveryLearningSpace_api_call.kt)
 
-# 14-Add Content
+# 14-Learning Space - Content Page
+[XML File # 1](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/res/layout/activity_learning_space3.xml)
 
-# 15-Learning Space - Content Page
+[View File # 1](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/view/LearningSpace3.kt)
+
+[Model File # 1](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/model/learningSpace3GetContent_receive_model.kt)
+
+[Model File # 2](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/model/learningSpace3GetDiscussionList_received_data_model.kt)
+
+[Model File # 3](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/model/learningSpace3GetDiscussionList_received_model.kt)
+
+[Model File # 4](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/model/learningSpace3GetDiscussionList_send_model.kt)
+
+[Model File # 5](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/model/learningSpace3GetDiscussionOwner_model.kt)
+
+[Model File # 6](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/model/learningSpace3PostDiscussion_receive_model.kt)
+
+[Model File # 7](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/model/learningSpace3PostDiscussion_send_model.kt)
+
+[Service File # 1](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace3GetContent_api.kt)
+
+[Service File # 2](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace3GetContent_api_call.kt)
+
+[Service File # 3](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace3GetDiscussionList_api.kt)
+
+[Service File # 4](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace3GetDiscussionList_api_call.kt)
+
+[Service File # 5](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace3PostDiscussion_api.kt)
+
+[Service File # 6](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/CMPE451_Customer_Presentation_Milestone_2/android/app/src/main/java/com/example/myapplication/service/learningSpace3PostDiscussion_api_call.kt)
