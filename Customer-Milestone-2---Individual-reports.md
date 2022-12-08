@@ -320,9 +320,11 @@ We haven't written any unit test. Since UI/UX testing is done via human computer
 * I was responsible for setting the APK icon on android team.
 
 **Main Contributions:** 
+
 I took on being a part of Android team on the first meeting, I have played an active role on duty assignments throughout the project. I have started with the main page implementation and design, i have put on the necessary buttons and images. I have then worked on profile page which we access through main page. I have implemented and designed see profile page and edit profile change. I then worked on endpoint and database connection for these pages. I set the APK icon on Android APP. In the end i took notes on the milestone presentation for further improvements. I have wrote the requirement changes progress for this milestone 2.
 
 #### a. Code Related Significant Issues:
+
 * [profile page creation, functionality - Android #553](https://github.com/bounswe/bounswe2022group1/issues/553)
 * [Adding profile creation page for new users. #575](https://github.com/bounswe/bounswe2022group1/issues/575)
 * [Create - Edit Profile Page - Android #594](https://github.com/bounswe/bounswe2022group1/issues/594)
@@ -332,6 +334,7 @@ I took on being a part of Android team on the first meeting, I have played an ac
 
 
 #### a. Management Related Significant Issues:
+
 * [Customer Meeting Evaluation - Android Team #503](https://github.com/bounswe/bounswe2022group1/issues/503)
 * [Android Team Meeting #515](https://github.com/bounswe/bounswe2022group1/issues/515)
 * [Updating requirements to match current project plan - Android #585](https://github.com/bounswe/bounswe2022group1/issues/585)
@@ -341,13 +344,16 @@ I took on being a part of Android team on the first meeting, I have played an ac
 * [Requirement changes progress #647](https://github.com/bounswe/bounswe2022group1/issues/647)
 
 **Pull Requests:**
+
 * [profile Changes - Android #545](https://github.com/bounswe/bounswe2022group1/pull/545)
 * [Android dev ahmet, profile page changes #599](https://github.com/bounswe/bounswe2022group1/pull/599)
 
 **Unit Tests:**
+
 * We have no unit tests implemented on android team due to it being not necessary.
 
 **Additional Information:** 
+
 I have took on additional responsibilities throughout the project for work distribution and 1v1's with professor. Peer learning with my group mates.
 
 </details>
