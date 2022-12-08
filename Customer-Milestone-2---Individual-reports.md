@@ -24,6 +24,7 @@
 * Sharing what works should be done by each team member: [Issue #516](https://github.com/bounswe/bounswe2022group1/issues/516)
 * Catching each others work and downloading docker: [Issue #544](https://github.com/bounswe/bounswe2022group1/issues/544)
 * Meeting with back-end: [Issue #625](https://github.com/bounswe/bounswe2022group1/issues/625)
+* Android UI/UX for Milestone2: [Issue #643](https://github.com/bounswe/bounswe2022group1/issues/625)
 
 **Pull Requests:**
 * API call structure and change password API connection: [PR #568](https://github.com/bounswe/bounswe2022group1/pull/568)
