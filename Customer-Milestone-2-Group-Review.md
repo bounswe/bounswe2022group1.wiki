@@ -11,6 +11,36 @@ o Describe the improvements you have planned for the remainder of your project.
 
 Tabular format
 
+#### Ömer Özdemir
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Android API Infrastructure for back-end APIs|[Android API Infrastructure for back-end APIs:](https://github.com/bounswe/bounswe2022group1/issues/623)|
+  |Learning Space Stage 3 functionality|[Learning Space Stage 3 functionality is fully implemented.]( https://github.com/bounswe/bounswe2022group1/issues/622)|
+  |Learning Space Stage 2 Functionality|[Learning Space Stage 2 Functionality is implemented.]( https://github.com/bounswe/bounswe2022group1/issues/621)|
+  |Add Content design is implemented|[Add Content design is implemented.]( https://github.com/bounswe/bounswe2022group1/issues/619)|
+  |Add Content functionality is implemented|[Add Content functionality is implemented.]( https://github.com/bounswe/bounswe2022group1/issues/618)|
+  |Leave Button Functionality is implemented|[Leave Button Functionality is implemented.]( https://github.com/bounswe/bounswe2022group1/issues/615)|
+  |Bug fix for profile page|[Bug fix for profile page.]( https://github.com/bounswe/bounswe2022group1/issues/543)|
+  |Design of third phase of learning space|[Design of third phase of learning space.]( https://github.com/bounswe/bounswe2022group1/issues/521)|
+  |Design of second phase of learning space|[Design of second phase of learning space.]( https://github.com/bounswe/bounswe2022group1/issues/520)|
+  |Reviewing Osman's Work (The navigation bar)|[Reviewing Osman's Work (The navigation bar)]( https://github.com/bounswe/bounswe2022group1/issues/519)|
+  |Milestone 2 objectives for the Android team|[Milestone 2 objectives for the Android team](https://github.com/bounswe/bounswe2022group1/issues/504)|
+  |Android meeting 20.11.2022|[Android meeting 20.11.2022](https://github.com/bounswe/bounswe2022group1/issues/516)|
+  |Meeting with Android team|[Meeting with Android team](https://github.com/bounswe/bounswe2022group1/issues/544)|
+  |Android preparing for milestone2 |[Android preparing for milestone2 ](https://github.com/bounswe/bounswe2022group1/issues/616)|
+  |Meeting with Back-end Team |[Meeting with Back-end Team ](https://github.com/bounswe/bounswe2022group1/issues/625)|
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |Api connection for GetContent, AddContent and Enroll is made|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/584)|
+  |Learning Space Add Content is done|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/592)|
+  |learningSpace2, topic click lands content page |[PR#584](https://github.com/bounswe/bounswe2022group1/pull/596)|
+  |API connection for various endpoints is done. |[PR#584](https://github.com/bounswe/bounswe2022group1/pull/603)|
+  |New back-end connections for android and some bug fixes|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/605)|
+  |Discussion is fully completed. Some design changes for learning space is made|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/610)|
+  |Some design changes for add content|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/624)|
+  |Budemi android version for milestone 2 is completed.|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/632)|
+
 #### Osman Fehmi Albayrak
   |Issue Title|Link|
   |-----|:--------:|
