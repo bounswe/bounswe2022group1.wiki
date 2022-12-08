@@ -343,9 +343,11 @@ I took on being a part of Android team on the first meeting, I have played an ac
 **Pull Requests:**
 * [profile Changes - Android #545](https://github.com/bounswe/bounswe2022group1/pull/545)
 * [Android dev ahmet, profile page changes #599](https://github.com/bounswe/bounswe2022group1/pull/599)
+
 **Unit Tests:**
 * We have no unit tests implemented on android team due to it being not necessary.
-**Additional Information:**
+
+**Additional Information:** 
 I have took on additional responsibilities throughout the project for work distribution and 1v1's with professor. Peer learning with my group mates.
 
 </details>
