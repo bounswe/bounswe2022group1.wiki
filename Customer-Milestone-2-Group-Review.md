@@ -46,6 +46,22 @@ Tabular format
   | Reviewing Omer's Milestone2 directories PR | [PR #610](https://github.com/bounswe/bounswe2022group1/pull/610) |
   | Reviewing Omer's Milestone2 bug fix PR | [PR #644](https://github.com/bounswe/bounswe2022group1/pull/644) |
 
+
+#### Ece Sarkın
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Frontend: Contents page implementation (type: text) (static) | [#525](https://github.com/bounswe/bounswe2022group1/issues/525)|
+  |Frontend: Report of Group Meeting 28.11.2022|[#559](https://github.com/bounswe/bounswe2022group1/issues/559)|
+|Frontend: Content page|[#589](https://github.com/bounswe/bounswe2022group1/issues/589)|
+|Frontend: Extra Meeting|[#580](https://github.com/bounswe/bounswe2022group1/issues/580)|
+  
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |Contents detail page - type: text (static) |[PR#524](https://github.com/bounswe/bounswe2022group1/pull/524), [PR#529](https://github.com/bounswe/bounswe2022group1/pull/529) |
+|Frontend content|[PR#588](https://github.com/bounswe/bounswe2022group1/pull/588)|
+
+
 #### Ömer Özdemir
   |Issue Title|Link|
   |-----|:--------:|
