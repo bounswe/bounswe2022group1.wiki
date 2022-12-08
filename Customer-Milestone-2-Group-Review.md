@@ -126,8 +126,9 @@ Tabular format
 
 ## Progress according to requirements
 
-▪ We have changed some requirements before the Milestone 1, have not touched it for Milestone 2.
-▪ Requirements comply with our implementation as we planned on Milestone 1.
+▪ We have changed some requirements before the Milestone 1, have not touched it for Milestone 2. 
+
+▪ Requirements comply with our implementation as we planned on Milestone 1. 
 
 ## API Endpoints
 
