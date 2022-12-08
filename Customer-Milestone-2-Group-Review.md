@@ -112,6 +112,37 @@ with instructions to access the functionality (you may share Postman collections
 ▪ For each user interface design, provide links to the code in the project repository  
 ▪ Screenshots of all implemented Web and Mobile interfaces  
 
+1-Landing Page
+
+2-Sign-in Page
+
+3-Registration Page
+
+4-Forgot password Page
+
+5-Home Page
+
+6-Profile Page
+
+7-Change Password Page
+
+8- Edit Profile Page
+
+9- See Profile Page
+
+10-Search Page
+
+11-Navigation Bar
+
+12-Learning Space List
+
+13-Learning Space Page
+
+14-Learning Space - Content Page
+
+
+
+
 ## Annotations
 
 ▪ Describe the status of annotations in your project  
