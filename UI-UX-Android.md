@@ -34,11 +34,11 @@
 # 12-Learning Space List
 ![image](https://user-images.githubusercontent.com/73769340/206549088-bd454b14-ddf8-4b0a-b517-ab1b0270a4b9.png)
 
-# 13-Learning Space Page
+# 13.1-Learning Space Page
 ![image](https://user-images.githubusercontent.com/62199007/206547358-9a8e0b88-c320-4e71-98f4-85d3205e8c7c.png)
 
-# 14-Add Content
+# 13.2-Add Content
 ![image](https://user-images.githubusercontent.com/62199007/206547429-27be5b6b-56e0-4799-959a-b9a9037373b3.png)
 
-# 15-Learning Space - Content Page
+# 14-Learning Space - Content Page
 ![image](https://user-images.githubusercontent.com/62199007/206547479-2346b4f8-f681-4478-ad36-bbb67850efde.png)
