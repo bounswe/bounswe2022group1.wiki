@@ -1,3 +1,5 @@
+Related codes can be seen [here](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Related-codes.).
+
 # 1-Landing Page
 ![image](https://user-images.githubusercontent.com/73769340/206549243-a053bddb-63af-441d-b5a1-9e5911da7875.png)
 
