@@ -33,13 +33,13 @@ Tabular format
   |Pull Request Title|Link|
   |-----|:--------:|
   |Api connection for GetContent, AddContent and Enroll is made|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/584)|
-  |Learning Space Add Content is done|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/592)|
-  |learningSpace2, topic click lands content page |[PR#584](https://github.com/bounswe/bounswe2022group1/pull/596)|
-  |API connection for various endpoints is done. |[PR#584](https://github.com/bounswe/bounswe2022group1/pull/603)|
-  |New back-end connections for android and some bug fixes|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/605)|
-  |Discussion is fully completed. Some design changes for learning space is made|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/610)|
-  |Some design changes for add content|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/624)|
-  |Budemi android version for milestone 2 is completed.|[PR#584](https://github.com/bounswe/bounswe2022group1/pull/632)|
+  |Learning Space Add Content is done|[PR#592](https://github.com/bounswe/bounswe2022group1/pull/592)|
+  |learningSpace2, topic click lands content page |[PR#596](https://github.com/bounswe/bounswe2022group1/pull/596)|
+  |API connection for various endpoints is done. |[PR#603](https://github.com/bounswe/bounswe2022group1/pull/603)|
+  |New back-end connections for android and some bug fixes|[PR#605](https://github.com/bounswe/bounswe2022group1/pull/605)|
+  |Discussion is fully completed. Some design changes for learning space is made|[PR#610](https://github.com/bounswe/bounswe2022group1/pull/610)|
+  |Some design changes for add content|[PR#624](https://github.com/bounswe/bounswe2022group1/pull/624)|
+  |Budemi android version for milestone 2 is completed.|[PR#632](https://github.com/bounswe/bounswe2022group1/pull/632)|
 
 #### Osman Fehmi Albayrak
   |Issue Title|Link|
