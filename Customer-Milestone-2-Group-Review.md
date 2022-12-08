@@ -39,6 +39,10 @@ Tabular format
   | Bug fix related with arrays | [PR #598](https://github.com/bounswe/bounswe2022group1/pull/598) |
   | Forgot password page implemented | [PR #606](https://github.com/bounswe/bounswe2022group1/pull/606) |
   | Learning space search implemented | [PR #627](https://github.com/bounswe/bounswe2022group1/pull/627) |
+  | Reviewing Omer's add content page PR | [PR #592](https://github.com/bounswe/bounswe2022group1/pull/592) |
+  | Reviewing Omer's add discussion implementation PR | [PR #610](https://github.com/bounswe/bounswe2022group1/pull/610) |
+  | Reviewing Omer's Milestone2 directories PR | [PR #610](https://github.com/bounswe/bounswe2022group1/pull/610) |
+  | Reviewing Omer's Milestone2 bug fix PR | [PR #644](https://github.com/bounswe/bounswe2022group1/pull/644) |
 
 ## Status of deliverables of Milestone 1 (2 olsa daha mantıklı değil mi?)
 
