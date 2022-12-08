@@ -50,6 +50,7 @@
 
 ### Design
 * [Android UI/UX](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Android)
+* [Android UI/UX](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Android)
 * [Class Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2022group1/wiki/Sequence-Diagrams)
 * [Use Case Diagram](https://github.com/bounswe/bounswe2022group1/wiki/Use-Case-Diagram)
@@ -59,7 +60,7 @@
 * [Milestone 2](https://github.com/bounswe/bounswe2022group1/blob/master/deliverables/M2-Group_Group2.pdf)
 
 ### Project Plan
-* [Project Libre File](https://github.com/bounswe/bounswe2022group1/wiki/Project-Libre-File)
+* [Project Libre File](https://github.com/bounswe/bounswe2022group1/wiki/UI-UX-Related-codes.)
 * [Project Plan for Android Team](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Android-Team)
 * [Project Plan for Frontend Team](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Frontend-Team)
 * [Project Plan for Backend Team](https://github.com/bounswe/bounswe2022group1/wiki/Project-Plan-for-Backend-Team)
