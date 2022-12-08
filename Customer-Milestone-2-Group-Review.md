@@ -11,14 +11,34 @@ o Describe the improvements you have planned for the remainder of your project.
 
 Tabular format
 
-#### Example member 1
+#### Osman Fehmi Albayrak
   |Issue Title|Link|
   |-----|:--------:|
-  |Issue description|[Issue #XYZ](https://github.com/bounswe/bounswe2022group1/issue/XYZ)|
+  | Android team meeting for customer meeting evaluation | [Issue #503](https://github.com/bounswe/bounswe2022group1/issues/503) |
+  | Android team meeting for Mileston2 objectives | [Issue #504](https://github.com/bounswe/bounswe2022group1/issues/504) |
+  | Android team meeting for sharing works | [Issue #516](https://github.com/bounswe/bounswe2022group1/issues/516) |
+  | Side bar implementation | [Issue #517](https://github.com/bounswe/bounswe2022group1/issues/517) |
+  | Implementing learning Space Category Selection | [Issue #518](https://github.com/bounswe/bounswe2022group1/issues/518) |
+  | Android team meeting for docker an reviewing our work | [Issue #544](https://github.com/bounswe/bounswe2022group1/issues/544) |
+  | Providing a structure for API calls with Omer | [Issue #590](https://github.com/bounswe/bounswe2022group1/issues/590) |
+  | Implementing change password API connection | [Issue #591](https://github.com/bounswe/bounswe2022group1/issues/591) |
+  | Implementing learning space category selection | [Issue #607](https://github.com/bounswe/bounswe2022group1/issues/607) |
+  | Implementing learning space creation | [Issue #608](https://github.com/bounswe/bounswe2022group1/issues/608) |
+  | Implementing the forgot password functionality | [Issue #609](https://github.com/bounswe/bounswe2022group1/issues/609) |
+  | Preparing codebase for the Milestone2 | [Issue #616](https://github.com/bounswe/bounswe2022group1/issues/616) |
+  | Meeting with back-end team | [Issue #625](https://github.com/bounswe/bounswe2022group1/issues/625) |
+  | Meeting with back-end team | [Issue #625](https://github.com/bounswe/bounswe2022group1/issues/625) |
+  | Implementing search functionality for learning spaces | [Issue #628](https://github.com/bounswe/bounswe2022group1/issues/628) |
+  | Android APK file generation | [Issue #629](https://github.com/bounswe/bounswe2022group1/issues/628) |
 
   |Pull Request Title|Link|
   |-----|:--------:|
-  |PR description|[PR#XYZ](https://github.com/bounswe/bounswe2022group1/pull/XYZ)|
+  | Change password functionality and API call structure | [PR #568](https://github.com/bounswe/bounswe2022group1/pull/568) |
+  | Change password bug fix and Learning space list | [PR #593](https://github.com/bounswe/bounswe2022group1/pull/593) |
+  | Parameters passed to LS according to the chosen LS from the list | [PR #597](https://github.com/bounswe/bounswe2022group1/pull/597) |
+  | Bug fix related with arrays | [PR #598](https://github.com/bounswe/bounswe2022group1/pull/598) |
+  | Forgot password page implemented | [PR #606](https://github.com/bounswe/bounswe2022group1/pull/606) |
+  | Learning space search implemented | [PR #627](https://github.com/bounswe/bounswe2022group1/pull/627) |
 
 ## Status of deliverables of Milestone 1 (2 olsa daha mantıklı değil mi?)
 
