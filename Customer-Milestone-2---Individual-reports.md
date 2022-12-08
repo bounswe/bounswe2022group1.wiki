@@ -216,7 +216,7 @@
 
 
 **Unit Tests:**
-We haven't written any unit test. Since UI/UX testing is done via human interaction and back-end already written unit-tests for their apis, we have done it manually for all possible cases.
+We haven't written any unit test. Since UI/UX testing is done via human computer interaction and back-end already written unit-tests for their apis, we have done it manually for all possible cases.
 
 **Additional Information:**
 
