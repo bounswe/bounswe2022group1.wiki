@@ -74,6 +74,54 @@ I play video games and listen music in my spare time.
 
 </details>
 
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type | Links |
+| --- | --- | --- | --- |
+| Attended to the android group meeting. Evaluated customer meeting | 2h | Meeting | [Issue #503](https://github.com/bounswe/bounswe2022group1/issues/503) |
+| We decided to the Milestone 2 objectives | 2h | Meeting | [Issue #504](https://github.com/bounswe/bounswe2022group1/issues/504) |
+
+</details>
+
+<details>
+<summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type | Links |
+| --- | --- | --- | --- |
+| Attended to the android group meeting. We shared works to be done. | 2h | Meeting | [Issue #516](https://github.com/bounswe/bounswe2022group1/issues/516) |
+| Implemented the inital state of the sidebar | 4h | Task | [Issue #517](https://github.com/bounswe/bounswe2022group1/issues/517) |
+| Implemented the learning space selection page | 4h | Task | [Issue #518](https://github.com/bounswe/bounswe2022group1/issues/518) |
+</details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type | Links |
+| --- | --- | --- | --- |
+| Attended to the android group meeting. Reviewed each others work. | 2h | Meeting | [Issue #544](https://github.com/bounswe/bounswe2022group1/issues/544) |
+</details>
+
+<details>
+<summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type | Links |
+| --- | --- | --- | --- |
+| Provided API call structure for android team with Omer | 3h | Task | [Issue #590](https://github.com/bounswe/bounswe2022group1/issues/590) |
+| Implemented Change Password API connection | 2h | Task | [Issue #591](https://github.com/bounswe/bounswe2022group1/issues/591) |
+| Implemented learning space categorization | 3h | Task | [Issue #607](https://github.com/bounswe/bounswe2022group1/issues/607) |
+| Implemented learning space creation | 3h | Task | [Issue #608](https://github.com/bounswe/bounswe2022group1/issues/608) |
+| Implemented password resetting | 2h | Task | [Issue #609](https://github.com/bounswe/bounswe2022group1/issues/609) |
+| Organized our codebase for Milestone 2 | 1h | Task | [Issue #616](https://github.com/bounswe/bounswe2022group1/issues/616) |
+| Attended to a meeting with back-end | 1h | Meeting | [Issue #625](https://github.com/bounswe/bounswe2022group1/issues/625) |
+| Implemented learning space search | 3h | Task | [Issue #628](https://github.com/bounswe/bounswe2022group1/issues/628) |
+| Generated Android apk | 1h | Task | [Issue #629](https://github.com/bounswe/bounswe2022group1/issues/629) |
+</details>
+
 # CMPE352 Weekly Assesments
 
 <details>
