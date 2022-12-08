@@ -1,27 +1,43 @@
 <details>
-<summary>Osman Fehmi ALBAYRAK</summary>  
+<summary>Osman Fehmi ALBAYRAK</summary>
 
-**Member:** 
+**Member:** Osman Fehmi Albayrak, Group1, Android, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak)
 
-**Responsibilities:** 
+**Responsibilities:** I was assigned: Preparing a sidebar, a page for changing password, a list displaying learning spaces and creating learning space functionality for Android application. Other than these, I was responsible for reviewing other teammates works, issues, pull requests and helping them.
 
-**Main Contributions:** 
+**Main Contributions:** I have created a sidebar for displaying main categories of learning spaces, namely: Art, Science, Math, Technology and Engineering. I implemented a page displays learning spaces according to the selected category from the sidebar. I added learning space create functionality to this page. Omer and I provided a structure about API requests authorization and parameters for following at the rest of the project. I made the API connection of previosly designed Change Password page. I prepared a page for resetting forgotten passwords and connected it to the Sign In page. I prepared a search page for learning spaces and directed users from the home page. I generated the APK of our application.
 
 #### a. Code Related Significant Issues:
-
-
+* Initial implementation of the side bar: [Issue #517](https://github.com/bounswe/bounswe2022group1/issues/517)
+* Initial implementation of the list of Learning Spaces: [Issue #518](https://github.com/bounswe/bounswe2022group1/issues/518)
+* Preparing API call structure: [Issue #590](https://github.com/bounswe/bounswe2022group1/issues/590)
+* Implementing Change Password page: [Issue #591](https://github.com/bounswe/bounswe2022group1/issues/591)
+* Final state of the Sidebar and Learning Spaces page: [Issue #607](https://github.com/bounswe/bounswe2022group1/issues/607)
+* Implementing create learning space functionality: [Issue #608](https://github.com/bounswe/bounswe2022group1/issues/608)
+* Implementing the reset password page: [Issue #609](https://github.com/bounswe/bounswe2022group1/issues/609)
+* Implementing the search functionality for learning spaces: [Issue #628](https://github.com/bounswe/bounswe2022group1/issues/628)
+* APK generation: [Issue #629](https://github.com/bounswe/bounswe2022group1/issues/629)
 
 #### a. Management Related Significant Issues:
-
-
+* Customer meeting evaluation: [Issue #503](https://github.com/bounswe/bounswe2022group1/issues/503)
+* Deciding the template of our application: [Issue #504](https://github.com/bounswe/bounswe2022group1/issues/504)
+* Sharing what works should be done by each team member: [Issue #516](https://github.com/bounswe/bounswe2022group1/issues/516)
+* Catching each others work and downloading docker: [Issue #544](https://github.com/bounswe/bounswe2022group1/issues/544)
+* Meeting with back-end: [Issue #625](https://github.com/bounswe/bounswe2022group1/issues/625)
 
 **Pull Requests:**
+* API call structure and change password API connection: [PR #568](https://github.com/bounswe/bounswe2022group1/pull/568)
+* Learning space categorization and direction, bug fix for change password: [PR #593](https://github.com/bounswe/bounswe2022group1/pull/593)
+* Learning space list passes members list parameter for learning space page: [PR #597](https://github.com/bounswe/bounswe2022group1/pull/597)
+* Forgot password page implemented: [PR #606](https://github.com/bounswe/bounswe2022group1/pull/606)
+* Learning space search functionality implemented: [PR #627](https://github.com/bounswe/bounswe2022group1/pull/627)
 
-**Unit Tests:**
+**Unit Tests:** I haven't implemented any unit tests.
 
-**Additional Information:**
+**Additional Information:** We had many meetings during the development process and helped each others a lot. We splitted works should be done until the milestone 2 during these meetings, but some pages were not implemented. As a team we tried to complete those pages, for me, I implemented forgot, change password page and search page for learning spaces additionally. Further, we could have been more prepared for the milestone2. We will try harder for the next milestone.
 
 </details>
+
 
 <details>
 <summary>Mustafa ATAY</summary>
