@@ -344,3 +344,4 @@ Week9: [Budemi android version for milestone 2 is completed. ](https://github.co
 Week9: [Milestone2 and Milestone3 folders were missing. Pull-request.](https://github.com/bounswe/bounswe2022group1/pull/642)
 
 Week10: [Group Review and UI/UX Android for Milestone2.](https://github.com/bounswe/bounswe2022group1/issues/643)
+Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bounswe2022group1/issues/650)
