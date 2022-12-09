@@ -345,3 +345,4 @@ Week9: [Milestone2 and Milestone3 folders were missing. Pull-request.](https://g
 
 Week10: [Group Review and UI/UX Android for Milestone2.](https://github.com/bounswe/bounswe2022group1/issues/643)<br>
 Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bounswe2022group1/issues/650)<br>
+Week10: [Introducing Jetpack library for Android app ](https://github.com/bounswe/bounswe2022group1/issues/652)
