@@ -462,7 +462,7 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 * I was responsible for preparing API endpoints for the endpoints I have written. 
 
  
-**Main Contributions:** 
+**Main Contributions:** As a backend team of Budemi, we were very organized and had a strong team mentality. I see that we provided many (17) endpoints that facilitate the jobs of frontend and mobile and it is only possible because of our strong team mentality. During the all parts of the project, we learned from each other. As a team member, apart from implementing my parts, which are summarized here, we also reached and learned from each other. I was responsible for implementing the codebase and also deployment. I summarized my contributions below for your review. 
 
 * I implemented the discussion related endpoints (/app/discussion/ and /app/discussion-list/). 
 * I implemented listing endpoint (app/learning-space-list/).
