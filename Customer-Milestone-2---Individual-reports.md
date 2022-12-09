@@ -431,7 +431,7 @@ We haven't written any unit tests.
 * Create frontend_project_plan.md [465](https://github.com/bounswe/bounswe2022group1/pull/465)
 * Frontend content [588](https://github.com/bounswe/bounswe2022group1/pull/588)
 * Commands of the nextjs is added [656](https://github.com/bounswe/bounswe2022group1/pull/656)
-
+* Instructions of frontend is added to Readmen [667](https://github.com/bounswe/bounswe2022group1/pull/667)
 **Unit Tests:**
 Since frontend testing is done via human computer interaction, I haven't coded any unit test. 
 
