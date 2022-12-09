@@ -344,6 +344,8 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Filter button over the learning spaces | 4h | Code | [660](https://github.com/bounswe/bounswe2022group1/issues/660)|
 | Frontend: Extra group meeting with @ecesrkn | 1d | Work |[661](https://github.com/bounswe/bounswe2022group1/issues/661)
 | Instructions of frontend is added to Readmen | 1h | Documentation |[667](https://github.com/bounswe/bounswe2022group1/pull/667)
+| Frontend: Readme file fixed | 1h | Code | [670](https://github.com/bounswe/bounswe2022group1/issues/670)|
+
 
 </ul>
 </details>
