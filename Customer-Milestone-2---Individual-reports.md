@@ -42,32 +42,80 @@
 
 </details>
 
-
 <details>
 <summary>Mustafa ATAY</summary>
 
-**Member:** 
+**Member:**
+Mustafa Atay, Group1, Backend, Online Learning Project (OLP) - Budemi, [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Mustafa-Atay)
 
-**Responsibilities:** 
+**Responsibilities:**
 
-**Main Contributions:** 
+- I was responsible for adding environment variables to the backend project.
+- I was responsible for creating models and serializers for the learning space.
+- I was responsible for implementing content and learning space APIs.
+- I was responsible for implementing content list endpoints.
+- I was responsible for implementing enroll endpoint.
+- I was responsible for implementing "edit content API".
+- I was responsible for solving an issue about not being able to log out.
+- I was responsible for working on a bug preventing running backend tests.
+- I was responsible for implementing image upload and retrieve functionality.
+- I was responsible for updating API documentation according to the endpoints I wrote and updated.
+- I was responsible for writing unit tests for the endpoints that I implemented.
+- I was responsible for reviewing the issue and pull requests of my friends.
+- I was responsible for explaining how to use docker to run backend code to the Android team.
+
+**Main Contributions:**
+
+- I added usage of environment variables to the backend project.
+- I created and updated models and serializers for the learning space.
+- I implemented content and learning space endpoints (/app/content/, /app/learning-space/). Those endpoints both provide creating (put) and getting (get) data.
+- I implemented the content-list endpoint (/app/content-list/).
+- I implemented enroll endpoint (/app/enroll/).
+- I implemented "edit content API" (/app/content/) which was the first API for updating a model. I use partial update (PUT method).
+- I solved an issue about not being able to log out.
+- I worked on a bug preventing running backend tests.
+- I implemented image upload and retrieve functionality.
+- I updated API documentation according to the endpoints I wrote and updated.
+- I wrote unit tests for the endpoints that I implemented (learning space, content, content list, enroll).
+- I reviewed the issue and pull requests of my friends.
+- I explained how to use docker to run backend code to the Android team.
 
 #### a. Code Related Significant Issues:
 
-
+- [Backend - models for learning space](https://github.com/bounswe/bounswe2022group1/issues/507)
+- [Backend - fix "module not found: knox" error](https://github.com/bounswe/bounswe2022group1/issues/506)
+- [Backend - edit content api](https://github.com/bounswe/bounswe2022group1/issues/533)
+- [Backend: Logout Endpoint](https://github.com/bounswe/bounswe2022group1/issues/531)
+- [Backend - [BUG] Can Not Run Unittests](https://github.com/bounswe/bounswe2022group1/issues/539)
+- [Backend - Implementing Image Upload](https://github.com/bounswe/bounswe2022group1/issues/546)
+-
 
 #### a. Management Related Significant Issues:
 
-
+- [[BUG] issue template doesn't work](https://github.com/bounswe/bounswe2022group1/issues/508)
+- [Backend - updating API Doc](https://github.com/bounswe/bounswe2022group1/issues/595)
 
 **Pull Requests:**
 
+- [Backend First Models, Serializers and Implementation of Environment Variables](https://github.com/bounswe/bounswe2022group1/pull/513)
+- [Backend Content Update Api](https://github.com/bounswe/bounswe2022group1/pull/538)
+- [Backend image storing](https://github.com/bounswe/bounswe2022group1/pull/571)
+- [Backend tests](https://github.com/bounswe/bounswe2022group1/pull/633)
+
 **Unit Tests:**
 
-**Additional Information:**
+Codes are here: [#633](https://github.com/bounswe/bounswe2022group1/pull/633)
 
+- I prepared unit tests for learning space
+- I prepared unit tests for content
+- I prepared unit tests for content list
+- I prepared unit tests for content enroll
+
+**Additional Information:**
+I implemented the first models, serializers, update method, and image uploading of the project. I researched and explored those Django-related areas first and made my friends' work easier. Moreover, I always contributed to our weekly meetings actively. I have a high impact on deciding our high-level UI and backend design.
 
 </details>
+
 
 <details>
 <summary>Harun ERKURT</summary>
