@@ -1,7 +1,7 @@
-### Header
+### 1.Header
 * [header/index.js](https://github.com/bounswe/bounswe2022group1/blob/master/frontend/components/header/index.js)
 
-###  Homepage
+###  2. Homepage
 #### Pages
 * [index.js](https://github.com/bounswe/bounswe2022group1/blob/master/frontend/pages/homepage/index.js)
 #### Components
@@ -13,19 +13,19 @@
 * [Sidebar.js](https://github.com/bounswe/bounswe2022group1/blob/master/frontend/components/homepage/Sidebar.js)
 * [WelcomePost.js](https://github.com/bounswe/bounswe2022group1/blob/master/frontend/components/homepage/WelcomePost.js)
 
-### Sign-up
+### 3. Sign-up
 * [signup/index.js](https://github.com/bounswe/bounswe2022group1/blob/master/frontend/pages/signup/index.js)
 
-### Log-in
+### 4. Log-in
 * [login/index.js](https://github.com/bounswe/bounswe2022group1/blob/master/frontend/pages/login/index.js)
 
-### Log-out
+### 5. Log-out
 * [logout/index.js](https://github.com/bounswe/bounswe2022group1/blob/master/frontend/pages/logout/index.js)
 
-### Forgot password
+### 6. Forgot password
 * [forgot-password/index.js](https://github.com/bounswe/bounswe2022group1/blob/master/frontend/pages/forgot-password/index.js)
 
-### Profile
+### 7. Profile
 
 #### Pages
 
@@ -36,7 +36,7 @@
 
 * [Sidebar.js](https://github.com/bounswe/bounswe2022group1/blob/master/frontend/components/profile/Sidebar.js)
 
-### Content
+### 8. Content
 
 #### Pages
 
