@@ -379,6 +379,7 @@ We haven't written any unit tests.
 * Commands of the nextjs is added [656](https://github.com/bounswe/bounswe2022group1/pull/656)
 
 **Unit Tests:**
+Since frontend testing is done via human computer interaction, I haven't coded any unit test. 
 
 **Additional Information:**
 
