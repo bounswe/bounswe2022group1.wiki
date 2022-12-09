@@ -265,6 +265,7 @@ Spring break.
 | Attended the weekly meeting | 1h | Meeting |
 | Coded edit content API [#533](https://github.com/bounswe/bounswe2022group1/issues/533) | 5h | Task |
 | Solved an issue about not being able to logout [#531](https://github.com/bounswe/bounswe2022group1/issues/531) | 1h | Task |
+| Coded edit content API [#533](https://github.com/bounswe/bounswe2022group1/issues/533) | 5h | Task |
 </details>
 
 
@@ -275,30 +276,23 @@ Spring break.
 | Task | Duration | Type |
 | --- | --- | --- |
 | Attended the weekly meeting | 1h | Meeting |
-| Coded edit content API [#533](https://github.com/bounswe/bounswe2022group1/issues/533) | 5h | Task |
-</details>
 
-
-
-<details>
-<summary>Week 10</summary>
-<br>
-
-| Task | Duration | Type |
-| --- | --- | --- |
-| Attended the weekly meeting | 1h | Meeting |
 | Worked on a bug preventing running tests [#539](https://github.com/bounswe/bounswe2022group1/issues/539) | 1h | Task |
-</details>
-
-
-<details>
-<summary>Week 10</summary>
-<br>
-
-| Task | Duration | Type |
-| --- | --- | --- |
-| Attended the weekly meeting | 1h | Meeting |
 | Implemented image upload functionality in Django [#546](https://github.com/bounswe/bounswe2022group1/issues/546) | 5h | Task |
 | Updated API Documentation [#595](https://github.com/bounswe/bounswe2022group1/issues/595) | 5h | Task |
 | Wrote unittests [#534](https://github.com/bounswe/bounswe2022group1/issues/534) | 5h | Task |
 </details>
+
+
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting | 1h | Meeting |
+
+</details>
+
+
