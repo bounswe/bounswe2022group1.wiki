@@ -413,6 +413,7 @@ We haven't written any unit tests.
 * Frontend: Deployment of Frontend | [583](https://github.com/bounswe/bounswe2022group1/issues/583)
 * Frontend: README [655](https://github.com/bounswe/bounswe2022group1/issues/655) 
 * Frontend: Dockerfile[638](https://github.com/bounswe/bounswe2022group1/issues/638) 
+* Frontend: Readme file fixed | [670](https://github.com/bounswe/bounswe2022group1/issues/670)
 * Frontend: EC2 and Route53  [657](https://github.com/bounswe/bounswe2022group1/issues/657)
 * Frontend: Filter button over the learning spaces [660](https://github.com/bounswe/bounswe2022group1/issues/660) 
 
