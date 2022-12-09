@@ -1,9 +1,11 @@
 # Executive summary
 
-o Provide a summary of your project status.  
-o Describe any changes your team has made or planned since Milestone 1 to improve
-development process, explain how those changes will impact your process.  
-o Describe the improvements you have planned for the remainder of your project.  
+As of now, we have a functional backend and android, which communicate with each other. On the backend side, most of the functionalities are implemented. What is lacking is annotations. The android team managed to connect with these functionalities and presented a working application. What is lacking in android app is style. Now, they concentrate on improving the design of the app. On the frontend side, things went quite bad. In milestone 2, the frontend team couldn't finish their implementations. They have a functional login, register, home pages and content pages. But, the learning space pages are not implemented. 
+
+
+In the milestone 1, we had problematic frontend. The members of the frontend team, who didn't satisfy their roles at the time, promised to be more organized and follow a structured plan. In backend side, the backend team decided to split the tasks among each others from the beginning. In this manner, they implemented their tasks more effectively. In the android, they split the tasks as well. This improved the overall progress in the implementation.  
+
+Due to the slowness in progress in the frontend, we decided to assign Mustafa Atay to frontend team. Also, the core tasks in backend (aside from annotations) are finished. So, the frontend team needed Mustafa's assistance more than the backend. In this milestone, as a team we decided not to assign tasks to the team members who didn't do their roles in milestone 1 and 2. This is because, their not holding their promises affects our whole progress and prevents the team to finish the tasks. At every week, we decided to see progress in frontend. In its current form, if necessary efforts are made, it is not that difficult to give a reasonable UI in the frontend. On the backend, the team decided to focus on annotations and improvements in the image uploading. On android, the team decided to improve the app's design.     
 
 # Progress based on teamwork
 
