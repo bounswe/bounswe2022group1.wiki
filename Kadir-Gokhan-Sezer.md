@@ -342,7 +342,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: EC2 and Route53 | 1h | Code | [657](https://github.com/bounswe/bounswe2022group1/issues/657) |
 | Frontend: Create a Learning Space | 4h | Code | [659](https://github.com/bounswe/bounswe2022group1/issues/659) |
 | Frontend: Filter button over the learning spaces | 4h | Code | [660](https://github.com/bounswe/bounswe2022group1/issues/660)|
-
+| Frontend: Extra group meeting with @ecesrkn | 1d | Work |[661](https://github.com/bounswe/bounswe2022group1/issues/661)
 </ul>
 </details>
 </ul>
