@@ -47,6 +47,19 @@ Tabular format
   | Reviewing Omer's Milestone2 bug fix PR | [PR #644](https://github.com/bounswe/bounswe2022group1/pull/644) |
 
 
+#### Kamil Korkut
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Frontend - Add content and Join | [#563](https://github.com/bounswe/bounswe2022group1/issues/563)|
+  |Frontend: Connecting the join button to the enroll api |[#611](https://github.com/bounswe/bounswe2022group1/issues/611)|
+  |Frontend: Add Content Dropdown Popup|[#631](https://github.com/bounswe/bounswe2022group1/issues/631)|
+  |Learning Space Detail Page Design|[#530](https://github.com/bounswe/bounswe2022group1/issues/530)|
+  
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |adding addcontent dropdown and join button|[PR#612](https://github.com/bounswe/bounswe2022group1/pull/612)
+
 #### Ece Sarkın
   |Issue Title|Link|
   |-----|:--------:|
