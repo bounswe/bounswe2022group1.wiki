@@ -61,6 +61,45 @@ Tabular format
   |Contents detail page - type: text (static) |[PR#524](https://github.com/bounswe/bounswe2022group1/pull/524), [PR#529](https://github.com/bounswe/bounswe2022group1/pull/529) |
 |Frontend content|[PR#588](https://github.com/bounswe/bounswe2022group1/pull/588)|
 
+#### Kadir Gökhan Sezer
+  |Issue Title|Link|
+  |-----|:--------:|
+| Work on Mui | [373](https://github.com/bounswe/bounswe2022group1/issues/374)|
+| Frontend: Deployment of our project  |  [#512](https://github.com/bounswe/bounswe2022group1/issues/512) |
+| Frontend: NextJS  | [527](https://github.com/bounswe/bounswe2022group1/issues/527) |
+| Frontend: Auth Layer  |  [528](https://github.com/bounswe/bounswe2022group1/issues/528)|
+| Backend: Logout Endpoint  | [531](https://github.com/bounswe/bounswe2022group1/issues/531)|
+| Frontend: Dockerizing and deploying an hello-world project |  [#511](https://github.com/bounswe/bounswe2022group1/issues/511) |
+| Frontend: Homepage   |  [579](https://github.com/bounswe/bounswe2022group1/issues/579)|
+| Frontend: Profile Page  |  [578](https://github.com/bounswe/bounswe2022group1/issues/578) |
+| Frontend: Change password  | [658](https://github.com/bounswe/bounswe2022group1/issues/658)|
+| Frontend: Auth Layer of the Project  | [581](https://github.com/bounswe/bounswe2022group1/issues/581) |
+| Frontend: New Aws Account | [576](https://github.com/bounswe/bounswe2022group1/issues/576) |
+| Frontend: Deployment |  [638](https://github.com/bounswe/bounswe2022group1/issues/638) |
+| Frontend: Create a Learning Space |  [659](https://github.com/bounswe/bounswe2022group1/issues/659)|
+| Frontend: NextJS Framework  |  [577](https://github.com/bounswe/bounswe2022group1/issues/577)|
+| Frontend: AWS Instance - Docker  | [#509](https://github.com/bounswe/bounswe2022group1/issues/509) |
+| Frontend: Domain of the instance |  [#510](https://github.com/bounswe/bounswe2022group1/issues/510) |
+| Frontend: Deployment of Frontend | [583](https://github.com/bounswe/bounswe2022group1/issues/583)|
+| Frontend: README |  [655](https://github.com/bounswe/bounswe2022group1/issues/655) |
+| Frontend: Dockerfile | [638](https://github.com/bounswe/bounswe2022group1/issues/638) |
+| Frontend: EC2 and Route53  |  [657](https://github.com/bounswe/bounswe2022group1/issues/657)|
+| Frontend: Filter button over the learning spaces  | [660](https://github.com/bounswe/bounswe2022group1/issues/660) |
+| An update on Requirements 1.2.2.1 Profile Specifications | [637](https://github.com/bounswe/bounswe2022group1/issues/637) |
+| Frontend: Progress of my task | [582](https://github.com/bounswe/bounswe2022group1/issues/582)|
+| Frontend: Extra Meeting with @ecesrkn | [580](https://github.com/bounswe/bounswe2022group1/issues/580) |
+| Frontend: Report of Group Meeting 28.11.2022 | [559](https://github.com/bounswe/bounswe2022group1/issues/559)|
+| Frontend: Extra group meeting with @ecesrkn |  [661](https://github.com/bounswe/bounswe2022group1/issues/661)|
+  
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+| The merged version of frontend-kadir and frontend-content | [636](https://github.com/bounswe/bounswe2022group1/pull/636) |
+| Docker file updated | [654](https://github.com/bounswe/bounswe2022group1/pull/654) |
+| Create frontend_project_plan.md | [465](https://github.com/bounswe/bounswe2022group1/pull/465) |
+| Frontend content | [588](https://github.com/bounswe/bounswe2022group1/pull/588) |
+| Commands of the nextjs is added | [656](https://github.com/bounswe/bounswe2022group1/pull/656) |
+
 #### Ahmet Cemil YAZICI
   |Issue Title|Link|
   |-----|:--------:|
