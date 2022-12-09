@@ -204,3 +204,43 @@ Spring break.
 | Organized folder structure of the repo [#352](https://github.com/bounswe/bounswe2022group1/issues/352) | 20min | Task |
 | Created gitignore and pushed the project [#354](https://github.com/bounswe/bounswe2022group1/issues/354) | 20min | Task |
 </details>
+
+
+<details>
+<summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting | 1h | Meeting |
+| Created .env file for backend [#355](https://github.com/bounswe/bounswe2022group1/issues/355) | 2h | Task |
+</details>
+
+
+
+<details>
+<summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting | 1h | Meeting |
+| Prepared individual contribution report [#404](https://github.com/bounswe/bounswe2022group1/issues/404) | 2h | Task |
+| Added Django and Docker to evaluation of tools section [#486](https://github.com/bounswe/bounswe2022group1/issues/486) | 2h | Task |
+| Prepared project plan [#459](https://github.com/bounswe/bounswe2022group1/issues/486) | 2h | Task |
+| Prepared API doc and linked it to wiki [#403](https://github.com/bounswe/bounswe2022group1/issues/403) | 2h | Documentation |
+| Prepared individual contribution to group report [#487](https://github.com/bounswe/bounswe2022group1/issues/487) | 1h | Task |
+</details>
+
+
+<details>
+<summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting | 1h | Meeting |
+| Solved a backend error: "module not found: knox" [#506](https://github.com/bounswe/bounswe2022group1/issues/506) | 1h | Task |
+| Created/updated models and serializers for learning space [#507](https://github.com/bounswe/bounswe2022group1/issues/507) | 4h | Task |
+</details>
+
