@@ -325,26 +325,97 @@ We haven't written any unit tests.
 <details>
 <summary>Ege Onur TAĞA</summary>
 
-**Member:** 
+**Member:** Ege Onur Tağa, Group1, Backend, Online Learning Project (OLP) - Budemi, [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga)
 
 **Responsibilities:** 
+* I was responsible for implementing the discussion related endpoints (/app/discussion/ and /app/discussion-list/). 
+* I was responsible for implementing listing endpoint (app/learning-space-list/).
+* I was responsible for implementing searching related endpoints (app/learning-space-search/ and app/learning-space-tag-search/). 
+* On top of that, I was responsible for creating data models for these endpoints in Django.
+* I was responsible for adding tagging specification to learning spaces. 
+* I was responsible for dockerizing the backend application. 
+* I was responsible for deploying the backend application into AWS EC2 instance. 
+* I was responsible for reviewing my team member's pull requests and issues. 
+* I was responsible for preparing slides for the customer milestone 2. 
+* I was responsible for doing an introductory speech in the customer milestone. 
+* I was responsible for writing unit tests for all my endpoints in the customer milestone 2 (I have written the unit tests for milestone 1 already).  
+* I was responsible for fixing bugs in the backend software. 
+* I was responsible for reviewing my team member's work in their pull requests and issues. 
+* I was responsible for preparing API endpoints for the endpoints I have written. 
 
+ 
 **Main Contributions:** 
 
+* I implemented the discussion related endpoints (/app/discussion/ and /app/discussion-list/). 
+* I implemented listing endpoint (app/learning-space-list/).
+* I implemented searching related endpoints (app/learning-space-search/ and app/learning-space-tag-search/). 
+* I created data models for these endpoints in Django.
+* I added tagging specification to learning spaces. 
+* I dockerized the backend application. 
+* I deployed the backend application into AWS EC2 instance. 
+* I reviewed my team member's pull requests and issues. 
+* I prepared slides for the customer milestone 2. 
+* I did an introductory speech in the customer milestone. 
+* I wrote unit tests for all my endpoints in the customer milestone 2 (I have written the unit tests for milestone 1 already).  
+* I reviewed my team member's contributions in their pull requests and issues. 
+* I prepared API endpoints for the endpoints I have written. 
+* I explained the use of our endpoints to Android team and also reviewed their implementation. 
+
 #### a. Code Related Significant Issues:
+* [Backend - Implementing the Discussion API ](https://github.com/bounswe/bounswe2022group1/issues/548)
+* [Backend - Implementing Searching and Listing for Learning Spaces ](https://github.com/bounswe/bounswe2022group1/issues/552)
+* [Backend- bugfix and adding tag functionality ](https://github.com/bounswe/bounswe2022group1/issues/556)
+* [Backend - Implementing Tag Search API ](https://github.com/bounswe/bounswe2022group1/issues/560)
+* [Backend - Writing an API doc for my APIs ](https://github.com/bounswe/bounswe2022group1/issues/561)
+* [Backend - Deployment into AWS ](https://github.com/bounswe/bounswe2022group1/issues/561)
 
 
 
 #### a. Management Related Significant Issues:
+* [Meeting with Android Team ](https://github.com/bounswe/bounswe2022group1/issues/613)
 
 
 
 **Pull Requests:**
+* [Backend dev discussion ](https://github.com/bounswe/bounswe2022group1/pull/547)
+* [Revert "Backend dev discussion" ](https://github.com/bounswe/bounswe2022group1/pull/549)
+* [Backend dev discussion forum ](https://github.com/bounswe/bounswe2022group1/pull/550)
+* [Implemented an APIs searching and listing all Learning Spaces ](https://github.com/bounswe/bounswe2022group1/pull/551)
+* [Implemented tagging, fixed bug,improved LSpace API ](https://github.com/bounswe/bounswe2022group1/pull/555)
+* [Implemented tag search functionality ](https://github.com/bounswe/bounswe2022group1/pull/557)
+* [I have prepared tests for discussion and search ](https://github.com/bounswe/bounswe2022group1/pull/635)
+* [Backend Second Milestone Codebase ](https://github.com/bounswe/bounswe2022group1/pull/640)
+
+
+
+
+
 
 **Unit Tests:**
+  
+From first milestone until the second milestone:
+
+* I have prepared unit tests for discussion.
+* I have prepared unit tests for discussion list.
+* I have prepared unit tests for learning space list.
+* I have prepared unit tests for search with parameter.
+* I have prepared unit tests for search with tag.
+* You may check their codes in this [PR](https://github.com/bounswe/bounswe2022group1/pull/635)
+
+Until the first milestone:
+
+* I have prepared unit tests for register
+* I have prepared unit tests for login
+* I have prepared unit tests for logout
+* You may check their codes in this [PR](https://github.com/bounswe/bounswe2022group1/pull/367)
+
+
+
+In the end, I have written unit tests for all the code I have developed. 
+
 
 **Additional Information:**
-
+I have carried out online support to both the frontend and android teams in using our APIs. We have fully documented, yet they sometimes still needed further explanation. 
 
 </details>
 
