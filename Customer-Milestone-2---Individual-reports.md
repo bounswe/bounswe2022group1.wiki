@@ -201,26 +201,33 @@ I implemented the first models, serializers, update method, and image uploading 
 <details>
 <summary>Kamil KORKUT</summary>
 
-**Member:** 
+**Member:** Kamil Korkut, Group 1, Front-end Team, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Kamil-Korkut)
 
 **Responsibilities:** 
+* I was responsible for implementing the dropdown menu for adding content on the learning space page, and connecting it to the add content api.
+* I was responsible for implementing the join button on the learning space page, and connecting it to the enroll api.
+* I was responsible for reviewing issues of the team members.
 
 **Main Contributions:** 
+* I have implemented the add content dropdown menu on the learning space page.
+* I have implemented the join button and its functionality.
+* I have attended some of the front-end team meetings.
+* I have reviewed some of the issues of the team members.
 
 #### a. Code Related Significant Issues:
-
+* Learning Space Detail Page Design [#530](https://github.com/bounswe/bounswe2022group1/issues/530)
+* Frontend - Add content and Join [#563](https://github.com/bounswe/bounswe2022group1/issues/563)
+* Frontend: Connecting the join button to the enroll api [#611](https://github.com/bounswe/bounswe2022group1/issues/611)
+* Frontend: Add Content Dropdown Popup [#631](https://github.com/bounswe/bounswe2022group1/issues/631)
 
 
 #### a. Management Related Significant Issues:
-
+* Editing my part of the individual report [#662](https://github.com/bounswe/bounswe2022group1/issues/662)
+* Reviewed: [#530](https://github.com/bounswe/bounswe2022group1/issues/530), [PR#327](https://github.com/bounswe/bounswe2022group1/issues/327)
 
 
 **Pull Requests:**
-
-**Unit Tests:**
-
-**Additional Information:**
-
+* adding addcontent dropdown and join button [PR #612](https://github.com/bounswe/bounswe2022group1/pull/612)
 
 </details>
 
