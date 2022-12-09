@@ -258,9 +258,27 @@ Tabular format
 
 ## Progress according to requirements
 
-▪ We have changed some requirements before the Milestone 1, have not touched it for Milestone 2. 
+We have implemented the following requirements. Note: learning space and content types are missing in frontend.
 
-▪ Requirements comply with our implementation as we planned on Milestone 1. 
+- authentication with email: sign up, sign in, login, logout
+- profile
+- hiding private contents from guest
+- enroll
+- learning space
+- editing learning space
+- content (with text, video, image, meeting, and discussion types)
+- editing content
+- event (as the meeting content)
+- forum (as the discussion content)
+- search
+- tags
+
+What we are planning to implement for final milestone:
+
+- semantic search
+- annotations complying with W3C Standards
+- note taking
+- up/down voting
 
 ## API Endpoints
 
