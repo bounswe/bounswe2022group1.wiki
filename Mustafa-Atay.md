@@ -276,7 +276,6 @@ Spring break.
 | Task | Duration | Type |
 | --- | --- | --- |
 | Attended the weekly meeting | 1h | Meeting |
-
 | Worked on a bug preventing running tests [#539](https://github.com/bounswe/bounswe2022group1/issues/539) | 1h | Task |
 | Implemented image upload functionality in Django [#546](https://github.com/bounswe/bounswe2022group1/issues/546) | 5h | Task |
 | Updated API Documentation [#595](https://github.com/bounswe/bounswe2022group1/issues/595) | 5h | Task |
