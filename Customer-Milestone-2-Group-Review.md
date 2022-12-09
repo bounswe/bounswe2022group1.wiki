@@ -292,6 +292,10 @@ with instructions to access the functionality (you may share Postman collections
 
 We haven't started implementing the Annotations into the project for this Milestone. In the following weeks, we are going to implement Annotations on text and images for the content pages.
 
+## Standards
+
+As we did not implement annotations yet, we did not have a chance to use W3C standards in implementing web annotations. In the following weeks, we will implement the annotations fully suiting the W3C standards. Apart from that, backend team writes their APIs as suiting REST standards: hence they write REST APIs. Such a suiting to REST standards facilitate mobile and frontend's adoption to our endpoints. 
+
 # Individual reports
 
 will be copy pasted from https://github.com/bounswe/bounswe2022group1/wiki/Customer-Milestone-2---Individual-reports
