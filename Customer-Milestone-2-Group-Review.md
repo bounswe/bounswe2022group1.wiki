@@ -47,19 +47,6 @@ Tabular format
   | Reviewing Omer's Milestone2 bug fix PR | [PR #644](https://github.com/bounswe/bounswe2022group1/pull/644) |
 
 
-#### Kamil Korkut
-  |Issue Title|Link|
-  |-----|:--------:|
-  |Frontend - Add content and Join | [#563](https://github.com/bounswe/bounswe2022group1/issues/563)|
-  |Frontend: Connecting the join button to the enroll api |[#611](https://github.com/bounswe/bounswe2022group1/issues/611)|
-  |Frontend: Add Content Dropdown Popup|[#631](https://github.com/bounswe/bounswe2022group1/issues/631)|
-  |Learning Space Detail Page Design|[#530](https://github.com/bounswe/bounswe2022group1/issues/530)|
-  
-
-  |Pull Request Title|Link|
-  |-----|:--------:|
-  |adding addcontent dropdown and join button|[PR#612](https://github.com/bounswe/bounswe2022group1/pull/612)
-
 #### Ece Sarkın
   |Issue Title|Link|
   |-----|:--------:|
@@ -172,37 +159,6 @@ Tabular format
   | Reviewing Osman's Forgot password page implemented PR| [PR #606](https://github.com/bounswe/bounswe2022group1/pull/606)|
   | Reviewing Osman's LS Search Implemented PR| [PR #627](https://github.com/bounswe/bounswe2022group1/pull/627)|
 
-
-#### Ege Onur Tağa
-  |Issue Title|Link|
-  |-----|:--------:|
-  |Implementing the discussion APIs|[Backend - Implementing the Discussion API](https://github.com/bounswe/bounswe2022group1/issues/548)|
-  |Implementing Searching and Listing for Learning Spaces|[Backend - Implementing Searching and Listing for Learning Spaces](https://github.com/bounswe/bounswe2022group1/issues/552)|
-  | Bugfixing and adding tag functionality|[Backend- bugfix and adding tag functionality](https://github.com/bounswe/bounswe2022group1/issues/556)|
-  |Implementing Tag Search API|[Backend - Implementing Tag Search API](https://github.com/bounswe/bounswe2022group1/issues/560)|
-  |Writing an API doc for my APIs|[Backend - Writing an API doc for my APIs](https://github.com/bounswe/bounswe2022group1/issues/561)|
-  |Leave Button Functionality is implemented|[Leave Button Functionality is implemented.]( https://github.com/bounswe/bounswe2022group1/issues/615)|
-  |Backend - Implementing image upload|[Backend - implementing image upload](https://github.com/bounswe/bounswe2022group1/issues/546)|
-  |Backend - Deployment into AWS|[Backend - Deployment into AWS](https://github.com/bounswe/bounswe2022group1/issues/561)|
-  |Meeting with Android Team|[Meeting with Android Team](https://github.com/bounswe/bounswe2022group1/issues/613)|
-  
-  |Pull Request Title|Link|
-  |-----|:--------:|
-  |Backend dev discussion|[Backend dev discussion](https://github.com/bounswe/bounswe2022group1/pull/547)|
-  |Revert "Backend dev discussion"|[Revert "Backend dev discussion"](https://github.com/bounswe/bounswe2022group1/pull/549)|
-  |Backend dev discussion forum |[Backend dev discussion forum](https://github.com/bounswe/bounswe2022group1/pull/550)|
-  |Implemented an APIs searching and listing all Learning Spaces |[Implemented an APIs searching and listing all Learning Spaces](https://github.com/bounswe/bounswe2022group1/pull/551)|
-  |Implemented tagging, fixed bug,improved Learning Space API|[Implemented tagging, fixed bug,improved LSpace API](https://github.com/bounswe/bounswe2022group1/pull/555)|
-  |Implemented tag search functionality|[Implemented tag search functionality](https://github.com/bounswe/bounswe2022group1/pull/557)|
-  |I have prepared tests for discussion and search|[I have prepared tests for discussion and search](https://github.com/bounswe/bounswe2022group1/pull/635)|
-  |Backend Second Milestone Codebase|[Backend Second Milestone Codebase](https://github.com/bounswe/bounswe2022group1/pull/640)|
-  | Reviewing Kadir Kalkan's forget password tests PR | [PR #641](https://github.com/bounswe/bounswe2022group1/pull/641) |
-  | Reviewing Mustafa Atay's project plan PR| [PR #477](https://github.com/bounswe/bounswe2022group1/pull/477)|
-  | Reviewing Kadir Kalkan's valid unique e-mail bugfix PR | [PR #566](https://github.com/bounswe/bounswe2022group1/pull/566) |
-  | Reviewing Kadir Kalkan's password reset PR | [PR #562](https://github.com/bounswe/bounswe2022group1/pull/562) |
-  | Reviewing Kadir Kalkan's profile page PR| [PR #554](https://github.com/bounswe/bounswe2022group1/pull/554) |
-
-
 ## Status of deliverables of Milestone 1 (2 olsa daha mantıklı değil mi?)
 
 ▪ Explain the changes you have made in Milestone 1 deliverables if you have made any  
@@ -215,9 +171,9 @@ Tabular format
 
 ## API Endpoints
 
-▪ The API documentation  
-▪ Link to the API  
-▪ Three examples of API calls corresponding to core functionality of your application,
+* [The API documentation](https://docs.google.com/document/d/1_wQUoptNDSN4BDSPuPKxk-Arb-GVXpjA/edit?usp=sharing&ouid=104205075690137162091&rtpof=true&sd=true)
+* Link to the API  
+* Three examples of API calls corresponding to core functionality of your application,
 with instructions to access the functionality (you may share Postman collections)  
 
 
