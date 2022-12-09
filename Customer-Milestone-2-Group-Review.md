@@ -76,6 +76,22 @@ Tabular format
 | Backend image storing                                                         | [571](https://github.com/bounswe/bounswe2022group1/pull/571) |
 | Backend tests                                                                 | [633](https://github.com/bounswe/bounswe2022group1/pull/633) |
 
+
+#### Harun ERKURT
+
+| Issue Title                                                                 |                              Link                              |
+| --------------------------------------------------------------------------- | :------------------------------------------------------------: |
+| Customer meeting evaluation.                                                | [503](https://github.com/bounswe/bounswe2022group1/issues/503) |
+| Milestone 2 objectives for the Android team                                 | [504](https://github.com/bounswe/bounswe2022group1/issues/504) |
+| Android Meeting.                                                            | [541](https://github.com/bounswe/bounswe2022group1/issues/541) |
+| Development of Homepage.                                                    | [542](https://github.com/bounswe/bounswe2022group1/issues/542) 
+| Meeting with Android team.                                                  | [544](https://github.com/bounswe/bounswe2022group1/issues/544) |
+| Development of new architecture for mobile application, making splash screen, Creating a homepage for application, integrating open source codes and libraries that can be used in the application                       | [639](https://github.com/bounswe/bounswe2022group1/issues/639) |
+
+| Pull Request Title                                                            |                             Link                             |
+| ----------------------------------------------------------------------------- | :----------------------------------------------------------: |
+
+
 #### Kamil Korkut
   |Issue Title|Link|
   |-----|:--------:|
