@@ -335,7 +335,10 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Extra Meeting with @ecesrkn | 3h | Meeting | [580](https://github.com/bounswe/bounswe2022group1/issues/580) |
 | Frontend: Progress of my task | 1h | Report | [582](https://github.com/bounswe/bounswe2022group1/issues/582) |
 | An update on Requirements 1.2.2.1 Profile Specifications | 0.5h | Documentation | [637](https://github.com/bounswe/bounswe2022group1/issues/637) |
-| Frontend: Deployment| 1d | Code | [638](https://github.com/bounswe/bounswe2022group1/issues/638) |
+| Frontend: Dockerfile | 1d | Code | [638](https://github.com/bounswe/bounswe2022group1/issues/638) |
+| Frontend: Dockerfile | 1h | PR | [654](https://github.com/bounswe/bounswe2022group1/pull/654) |
+| Frontend: README | 1d | Code | [655](https://github.com/bounswe/bounswe2022group1/issues/655) |
+| Commands of the nextjs is added | 1h | PR | [656](https://github.com/bounswe/bounswe2022group1/pull/656)|
 
 
 
