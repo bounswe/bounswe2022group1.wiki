@@ -49,6 +49,32 @@ Tabular format
   | Reviewing Omer's Milestone2 bug fix PR | [PR #644](https://github.com/bounswe/bounswe2022group1/pull/644) |
 
 
+#### Mustafa Atay
+
+| Issue Title                                                                 |                              Link                              |
+| --------------------------------------------------------------------------- | :------------------------------------------------------------: |
+| Backend - Creating .env file                                                | [355](https://github.com/bounswe/bounswe2022group1/issues/355) |
+| Backend - fix "module not found: knox" error                                | [506](https://github.com/bounswe/bounswe2022group1/issues/506) |
+| Backend - models for learning space                                         | [507](https://github.com/bounswe/bounswe2022group1/issues/507) |
+| [BUG] issue template doesn't work                                           | [508](https://github.com/bounswe/bounswe2022group1/issues/508) |
+| Backend: Logout Endpoint                                                    | [531](https://github.com/bounswe/bounswe2022group1/issues/531) |
+| Backend - Implement forget password endpoint                                | [532](https://github.com/bounswe/bounswe2022group1/issues/532) |
+| Backend - edit content api                                                  | [533](https://github.com/bounswe/bounswe2022group1/issues/533) |
+| Backend - implement tests for new endpoints (content, content-list, enroll) | [534](https://github.com/bounswe/bounswe2022group1/issues/534) |
+| Backend - Implement User Profile Page Api                                   | [535](https://github.com/bounswe/bounswe2022group1/issues/535) |
+| Backend - [BUG] Can Not Run Unittests                                       | [539](https://github.com/bounswe/bounswe2022group1/issues/539) |
+| Backend - Implementing Image Upload                                         | [546](https://github.com/bounswe/bounswe2022group1/issues/546) |
+| Backend - updating API Doc                                                  | [595](https://github.com/bounswe/bounswe2022group1/issues/595) |
+| Individual Report - Mustafa Atay                                            | [663](https://github.com/bounswe/bounswe2022group1/issues/663) |
+
+| Pull Request Title                                                            |                             Link                             |
+| ----------------------------------------------------------------------------- | :----------------------------------------------------------: |
+| Backend First Models, Serializers and Implementation of Environment Variables | [513](https://github.com/bounswe/bounswe2022group1/pull/513) |
+| Backend Content Update Api                                                    | [538](https://github.com/bounswe/bounswe2022group1/pull/538) |
+| Backend image storing                                                         | [571](https://github.com/bounswe/bounswe2022group1/pull/571) |
+| Backend tests                                                                 | [633](https://github.com/bounswe/bounswe2022group1/pull/633) |
+
+
 #### Ece Sarkın
   |Issue Title|Link|
   |-----|:--------:|
