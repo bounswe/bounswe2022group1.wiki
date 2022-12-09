@@ -142,8 +142,9 @@ with instructions to access the functionality (you may share Postman collections
 
 ### Web
 
+* [Screenshots of the Web application](https://github.com/bounswe/bounswe2022group1/wiki/Web:-UI-UX-screenshots) 
 * [Related codes of the Web application](https://github.com/bounswe/bounswe2022group1/wiki/Web:-UI-UX-related-codes) 
-▪ Screenshots of all implemented Web and Mobile interfaces  
+
 
 ### Android
 
