@@ -88,7 +88,6 @@ Mustafa Atay, Group1, Backend, Online Learning Project (OLP) - Budemi, [Personal
 - [Backend: Logout Endpoint](https://github.com/bounswe/bounswe2022group1/issues/531)
 - [Backend - [BUG] Can Not Run Unittests](https://github.com/bounswe/bounswe2022group1/issues/539)
 - [Backend - Implementing Image Upload](https://github.com/bounswe/bounswe2022group1/issues/546)
--
 
 #### a. Management Related Significant Issues:
 
