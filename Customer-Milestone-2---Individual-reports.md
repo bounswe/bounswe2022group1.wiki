@@ -72,25 +72,29 @@
 <details>
 <summary>Harun ERKURT</summary>
 
-**Member:** 
+**Member:** Harun ERKURT, Group1, Android, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Harun-Erkurt)
 
-**Responsibilities:** 
+**Responsibilities:** Preparing a homepage, preparing a splash screen, making the relevant settings on android studio. Developing a new architecture because the existing architecture has shortcomings.
 
-**Main Contributions:** 
+**Main Contributions:** I developed a new architecture to strengthen the communication of the application with the backend, to reduce the errors that can be received and to develop better code. I also uploaded these codes to the android_main branch. I prepared the design for the home page and prepared the splash screen. Since I haven't been able to combine the codes of my other friends yet, we didn't show it during the presentation, but we will show it in the milestone 3 presentation.
 
 #### a. Code Related Significant Issues:
-
+* Development of Homepage: [Issue #542](https://github.com/bounswe/bounswe2022group1/issues/542)
+* Development of new architecture for mobile application, making splash screen, Creating a homepage for application, integrating open source codes and libraries that can be used in the application: [Issue #639](https://github.com/bounswe/bounswe2022group1/issues/639)
 
 
 #### a. Management Related Significant Issues:
-
-
+* Customer meeting evaluation: [Issue #503](https://github.com/bounswe/bounswe2022group1/issues/503)
+* Milestone 2 objectives for the Android team: [Issue #504](https://github.com/bounswe/bounswe2022group1/issues/504)
+* Android Meeting: [Issue #541](https://github.com/bounswe/bounswe2022group1/issues/541)
+* Meeting with Android team: [Issue #544](https://github.com/bounswe/bounswe2022group1/issues/544)
 
 **Pull Requests:**
 
-**Unit Tests:**
 
-**Additional Information:**
+**Unit Tests:** I haven't implemented any unit tests.
+
+**Additional Information:** I tried to develop a new architecture for android because the existing application had a lot of bugs and it was prolonging the code development process. Like other groups, a new architecture was needed for a better and more beautiful-looking application, but there was not enough time to migrate all the code to the existing architecture before the presentation. However, I have uploaded my enhancements to the android_main branch.
 
 
 </details>
