@@ -268,7 +268,8 @@ Tabular format
 * Leave Learning Space: http://3.89.218.253:8000/app/leave-learning-space/
 
 ▪ Three examples of API calls corresponding to core functionality of your application,
-with instructions to access the functionality (you may share Postman collections)  
+with instructions to access the functionality (you may share Postman collections)
+  [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/7fca608d72b6bce4f53f?action=collection%2Fimport)
 
 
 
