@@ -19,6 +19,8 @@
 <img width="1148" alt="image" src="https://user-images.githubusercontent.com/43001709/206637887-d242e821-993f-44a9-ab8a-151b36e6b2a1.png">
 
 <img width="867" alt="image" src="https://user-images.githubusercontent.com/43001709/206637973-bdff2ef2-1419-45c1-9766-db028221d349.png">
+<img width="1792" alt="Screen Shot 2022-12-09 at 14 29 06" src="https://user-images.githubusercontent.com/74508086/206692793-7cd192ba-f826-4c08-84b0-cf74ddf06911.png">
+<img width="1792" alt="Screen Shot 2022-12-09 at 14 29 28" src="https://user-images.githubusercontent.com/74508086/206692847-dc8ea2d9-cf39-4d2d-9520-51045d113c54.png">
 
 
 
@@ -37,9 +39,6 @@
 ### 5. Log-out
 
 
-### 6. Forgot password
-
-
 ### 7. Profile
 <img width="1161" alt="image" src="https://user-images.githubusercontent.com/43001709/206638109-a992b3c3-ac45-4513-993c-0b20234e20b2.png">
 
@@ -55,4 +54,6 @@
 
 <img width="855" alt="image" src="https://user-images.githubusercontent.com/43001709/206638553-c2280de7-d2f9-401f-97c7-014071d254d7.png">
 
+<img width="1792" alt="Screen Shot 2022-12-09 at 14 30 06" src="https://user-images.githubusercontent.com/74508086/206692965-e22e508a-e192-4cea-953d-c6dd2498b0cd.png">
 
+<img width="1792" alt="Screen Shot 2022-12-09 at 14 30 36" src="https://user-images.githubusercontent.com/74508086/206693048-45453751-14c3-4983-95b4-81058771aa02.png">
