@@ -9,6 +9,8 @@ Due to the slowness in progress in the frontend, we decided to assign Mustafa At
 
 I sincerely believe that we as a team could manage to present a nice, working learning platform. 
 
+#### Author: Ege Onur Tağa
+
 # Progress based on teamwork
 
 ## A summary of work performed by each team member 
@@ -313,6 +315,9 @@ We haven't started implementing the Annotations into the project for this Milest
 ## Standards
 
 As we did not implement annotations yet, we did not have a chance to use W3C standards in implementing web annotations. In the following weeks, we will implement the annotations fully suiting the W3C standards. Apart from that, backend team writes their APIs as suiting REST standards: hence they write REST APIs. Such a suiting to REST standards facilitate mobile and frontend's adoption to our endpoints. 
+
+#### Author: Ege Onur Tağa
+
 
 # Individual reports
 
