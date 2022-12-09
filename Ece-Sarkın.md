@@ -209,6 +209,6 @@ I'm a senior computer engineering student at Bogazici University. This semester 
   |Customer Milestone 2 presentation and group meeting|3h|Meeting|
   |Create outline for Milestone 2 reports [#651](https://github.com/bounswe/bounswe2022group1/issues/651)|2h|Documentation|
   |Individual report [#649](https://github.com/bounswe/bounswe2022group1/issues/649)|1.5h|Documentation|
-  |UI/UX Web and Annotations part of Milestone 2 Group report [#648](https://github.com/bounswe/bounswe2022group1/issues/648)|? |Documentation|
+  |UI/UX Web and Annotations part of Milestone 2 Group report [#648](https://github.com/bounswe/bounswe2022group1/issues/648)|2h |Documentation|
 |Reviewing [PR# 654](https://github.com/bounswe/bounswe2022group1/pull/654)|5m|Review|
 </details>
