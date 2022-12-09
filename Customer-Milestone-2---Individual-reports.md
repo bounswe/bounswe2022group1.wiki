@@ -303,21 +303,80 @@ We haven't written any unit tests.
 <details>
 <summary>Kadir Gökhan SEZER</summary>
 
-**Member:** 
+**Member:** Kadir Gökhan Sezer, Group 1, Frontend Team, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
 
 **Responsibilities:** 
+* I was responsible for writing frontend implementation of change password endpoint.
+* I was responsible for writing frontend implementation of add learning space endpoint.
+* I was responsible for writing frontend implementation of filter learning space endpoint.
+* I was responsible for writing frontend implementation of list learning space endpoint.
+* I was responsible for writing frontend implementation of sign-in endpoint.
+* I was responsible for writing frontend implementation of sign-up endpoint.
+* I was responsible for writing frontend implementation of profile endpoint.
+* I was responsible for reviewing my team member's work.
+* I was responsible for routing beetween the pages.
+* I was responsible for the authentication layer.
+* I was responsible for solving my team member's problems that they encounter NextJS.
+* I was responsible for migration of our project from ReactJS to NextJS.
+* I was responsible for writing frontend of login page.
+* I was responsible for distribution of the work to be done each member 
+* I was responsible for writing frontend of register page.
+* I was respobislbe for writing frontend of change password page.
+* I was responsible for writing frontend of profile page.
+* I was responsible for deployment of the frontend.
+* I was responsible for buying the domain.
+* I was responsible for configuration of the domain.
+
 
 **Main Contributions:** 
+* I have implemented what I was responsible for.
+* I have attended all group meetings and front-end team meetings.
+* I reviewed my team member's work.
+* I have participated in designing the flow and routing of pages during meetings.
+* I have participated in designing the visual outlines of the Learning Space and Contents pages.
+* I have tried to help my team members when they encounter problems.
+
+
 
 #### a. Code Related Significant Issues:
 
+* Work on Mui [373](https://github.com/bounswe/bounswe2022group1/issues/374)
+* Frontend: Deployment of our project  [#512](https://github.com/bounswe/bounswe2022group1/issues/512) 
+* Frontend: NextJS [527](https://github.com/bounswe/bounswe2022group1/issues/527) 
+* Frontend: Auth Layer  [528](https://github.com/bounswe/bounswe2022group1/issues/528)
+* Backend: Logout Endpoint [531](https://github.com/bounswe/bounswe2022group1/issues/531)
+* Frontend: Dockerizing and deploying an hello-world project [#511](https://github.com/bounswe/bounswe2022group1/issues/511) 
+* Frontend: Homepage   [579](https://github.com/bounswe/bounswe2022group1/issues/579)
+* Frontend: Profile Page  [578](https://github.com/bounswe/bounswe2022group1/issues/578) 
+* Frontend: Change password [658](https://github.com/bounswe/bounswe2022group1/issues/658)
+* Frontend: Auth Layer of the Project [581](https://github.com/bounswe/bounswe2022group1/issues/581) 
+* Frontend: New Aws Account [576](https://github.com/bounswe/bounswe2022group1/issues/576) 
+* Frontend: Deployment [638](https://github.com/bounswe/bounswe2022group1/issues/638) 
+* Frontend: Create a Learning Space [659](https://github.com/bounswe/bounswe2022group1/issues/659)
+* Frontend: NextJS Framework  [577](https://github.com/bounswe/bounswe2022group1/issues/577)
+* Frontend: AWS Instance - Docker [#509](https://github.com/bounswe/bounswe2022group1/issues/509) 
+* Frontend: Domain of the instance [#510](https://github.com/bounswe/bounswe2022group1/issues/510) 
+* Frontend: Deployment of Frontend | [583](https://github.com/bounswe/bounswe2022group1/issues/583)
+* Frontend: README [655](https://github.com/bounswe/bounswe2022group1/issues/655) 
+* Frontend: Dockerfile[638](https://github.com/bounswe/bounswe2022group1/issues/638) 
+* Frontend: EC2 and Route53  [657](https://github.com/bounswe/bounswe2022group1/issues/657)
+* Frontend: Filter button over the learning spaces [660](https://github.com/bounswe/bounswe2022group1/issues/660) 
 
 
 #### a. Management Related Significant Issues:
-
+* An update on Requirements 1.2.2.1 Profile Specifications  [637](https://github.com/bounswe/bounswe2022group1/issues/637) 
+* Frontend: Progress of my task [582](https://github.com/bounswe/bounswe2022group1/issues/582)
+* Frontend: Extra Meeting with @ecesrkn [580](https://github.com/bounswe/bounswe2022group1/issues/580) 
+* Frontend: Report of Group Meeting 28.11.2022  [559](https://github.com/bounswe/bounswe2022group1/issues/559)
+* Frontend: Extra group meeting with @ecesrkn [661](https://github.com/bounswe/bounswe2022group1/issues/661)
 
 
 **Pull Requests:**
+* The merged version of frontend-kadir and frontend-content [636](https://github.com/bounswe/bounswe2022group1/pull/636)
+* Docker file updated [654](https://github.com/bounswe/bounswe2022group1/pull/654)
+* Create frontend_project_plan.md [465](https://github.com/bounswe/bounswe2022group1/pull/465)
+* Frontend content [588](https://github.com/bounswe/bounswe2022group1/pull/588)
+* Commands of the nextjs is added [656](https://github.com/bounswe/bounswe2022group1/pull/656)
 
 **Unit Tests:**
 
