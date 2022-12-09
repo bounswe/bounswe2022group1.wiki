@@ -201,10 +201,30 @@ Tabular format
 
 ## API Endpoints
 
-* [The API documentation](https://docs.google.com/document/d/1_wQUoptNDSN4BDSPuPKxk-Arb-GVXpjA/edit?usp=sharing&ouid=104205075690137162091&rtpof=true&sd=true)
-* Link to the API  
-* Three examples of API calls corresponding to core functionality of your application,
+▪ [The API documentation](https://docs.google.com/document/d/1_wQUoptNDSN4BDSPuPKxk-Arb-GVXpjA/edit?usp=sharing&ouid=104205075690137162091&rtpof=true&sd=true)
+
+▪ Links to the APIs 
+* Register: http://3.89.218.253:8000/app/register/
+* Login: http://3.89.218.253:8000/app/login/ 
+* Logout: http://3.89.218.253:8000/app/logout/
+* Change Password: http://3.89.218.253:8000/app/change-password/
+* Learning Space: http://3.89.218.253:8000/app/learning-space/
+* Content: http://3.89.218.253:8000/app/content/
+* Content List: http://3.89.218.253:8000/app/content-list/
+* Enroll: http://3.89.218.253:8000/app/enroll/
+* Discussion: http://3.89.218.253:8000/app/discussion/
+* Discussion List: http://3.89.218.253:8000/app/discussion-list/
+* Learning Space List: http://3.89.218.253:8000/app/learning-space-list/
+* Learning Space Search: http://3.89.218.253:8000/app/learning-space-search/
+* Learning Space Tag Search: http://3.89.218.253:8000/app/learning-space-tag-search/
+* Profile: http://3.89.218.253:8000/app/profile/
+* Reset Password: http://3.89.218.253:8000/app/forget-password/
+* Enrolled Learning Spaces List: http://3.89.218.253:8000/app/enrolled-learning-spaces/
+* Leave Learning Space: http://3.89.218.253:8000/app/leave-learning-space/
+
+▪ Three examples of API calls corresponding to core functionality of your application,
 with instructions to access the functionality (you may share Postman collections)  
+
 
 
 ## User Interface / User Experience
