@@ -53,6 +53,7 @@ Tabular format
   | Reviewing Omer's Milestone2 bug fix PR | [PR #644](https://github.com/bounswe/bounswe2022group1/pull/644) |
 
 
+
 #### Mustafa Atay
 
 | Issue Title                                                                 |                              Link                              |
@@ -92,6 +93,33 @@ Tabular format
 
 | Pull Request Title                                                            |                             Link                             |
 | ----------------------------------------------------------------------------- | :----------------------------------------------------------: |
+
+#### Kadir Kalkan
+
+| Issue Title                                                                 |                              Link                              |
+| --------------------------------------------------------------------------- | :------------------------------------------------------------: |
+| Create serializer and POST method for LearningSpace model                                             | [514](https://github.com/bounswe/bounswe2022group1/issues/514) |
+| Update API Documentation                               | [537](https://github.com/bounswe/bounswe2022group1/issues/537) |
+| Profile Page API                                         | [558](https://github.com/bounswe/bounswe2022group1/issues/558) |
+| API documentation for created APIs                                           | [564](https://github.com/bounswe/bounswe2022group1/issues/564) |
+| Reset Password Feature                                                    | [565](https://github.com/bounswe/bounswe2022group1/issues/565) |
+| Backend- Unique and Valid Email                                | [567](https://github.com/bounswe/bounswe2022group1/issues/567) |
+| Leave Learning Space and Get Enrolled Learning Spaces                                                  | [570](https://github.com/bounswe/bounswe2022group1/issues/570) |
+| Unit Tests for APIs | [620](https://github.com/bounswe/bounswe2022group1/issues/620) |
+| Individual report                                   | [664](https://github.com/bounswe/bounswe2022group1/issues/664) |
+| API Endpoints Part of Milestone 2                                       | [665](https://github.com/bounswe/bounswe2022group1/issues/665) |
+
+
+| Pull Request Title                                                            |                             Link                             |
+| ----------------------------------------------------------------------------- | :----------------------------------------------------------: |
+| change password unit test is added | [505](https://github.com/bounswe/bounswe2022group1/pull/505) |
+| Profile Page                                                    | [554](https://github.com/bounswe/bounswe2022group1/pull/554) |
+| Password reset                                                         | [562](https://github.com/bounswe/bounswe2022group1/pull/562) |
+| Bug fix: valid and unique email                                                               | [566](https://github.com/bounswe/bounswe2022group1/pull/566) |
+| Leave learning space and get enrolled learning spaces                                        | [569](https://github.com/bounswe/bounswe2022group1/pull/569) |
+| Bug Fix: Profile Page Update Learning Spaces                                                               | [574](https://github.com/bounswe/bounswe2022group1/pull/574) |
+| enrolled learning spaces and leave learning space tests are written                                                               | [534](https://github.com/bounswe/bounswe2022group1/pull/634) |
+| Forget Password test                                                               | [641](https://github.com/bounswe/bounswe2022group1/pull/641) |
 
 
 #### Kamil Korkut
