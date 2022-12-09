@@ -170,6 +170,7 @@ Tabular format
 | Frontend: AWS Instance - Docker  | [#509](https://github.com/bounswe/bounswe2022group1/issues/509) |
 | Frontend: Domain of the instance |  [#510](https://github.com/bounswe/bounswe2022group1/issues/510) |
 | Frontend: Deployment of Frontend | [583](https://github.com/bounswe/bounswe2022group1/issues/583)|
+| Frontend: Readme file fixed | [670](https://github.com/bounswe/bounswe2022group1/issues/670)|
 | Frontend: README |  [655](https://github.com/bounswe/bounswe2022group1/issues/655) |
 | Frontend: Dockerfile | [638](https://github.com/bounswe/bounswe2022group1/issues/638) |
 | Frontend: EC2 and Route53  |  [657](https://github.com/bounswe/bounswe2022group1/issues/657)|
