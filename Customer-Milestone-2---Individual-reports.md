@@ -479,6 +479,7 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 * I reviewed my team member's contributions in their pull requests and issues. 
 * I prepared API endpoints for the endpoints I have written. 
 * I explained the use of our endpoints to Android team and also reviewed their implementation. 
+* I wrote the executive summary and standards sections in the milestone 2 group review. 
 
 #### a. Code Related Significant Issues:
 * [Backend - Implementing the Discussion API ](https://github.com/bounswe/bounswe2022group1/issues/548)
@@ -492,7 +493,8 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 
 #### a. Management Related Significant Issues:
 * [Meeting with Android Team ](https://github.com/bounswe/bounswe2022group1/issues/613)
-
+* [Milestone 2: Writing Executive Summary ](https://github.com/bounswe/bounswe2022group1/issues/666)
+* [Milestone 2: Writing Standards Section ](https://github.com/bounswe/bounswe2022group1/issues/668)
 
 
 **Pull Requests:**
