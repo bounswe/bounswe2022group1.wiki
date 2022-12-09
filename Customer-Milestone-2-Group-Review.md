@@ -262,6 +262,10 @@ Tabular format
   |Backend - Implementing image upload|[Backend - implementing image upload](https://github.com/bounswe/bounswe2022group1/issues/546)|
   |Backend - Deployment into AWS|[Backend - Deployment into AWS](https://github.com/bounswe/bounswe2022group1/issues/561)|
   |Meeting with Android Team|[Meeting with Android Team](https://github.com/bounswe/bounswe2022group1/issues/613)|
+  |Writing the executive summary|[Milestone 2: Writing Executive Summary](https://github.com/bounswe/bounswe2022group1/issues/666)|
+  |Writing the standards section|[Milestone 2: Writing Standards Section](https://github.com/bounswe/bounswe2022group1/issues/668)|
+
+
 
   |Pull Request Title|Link|
   |-----|:--------:|
