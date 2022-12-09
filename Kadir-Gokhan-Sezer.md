@@ -335,11 +335,13 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Extra Meeting with @ecesrkn | 3h | Meeting | [580](https://github.com/bounswe/bounswe2022group1/issues/580) |
 | Frontend: Progress of my task | 1h | Report | [582](https://github.com/bounswe/bounswe2022group1/issues/582) |
 | An update on Requirements 1.2.2.1 Profile Specifications | 0.5h | Documentation | [637](https://github.com/bounswe/bounswe2022group1/issues/637) |
-| Frontend: Dockerfile | 1d | Code | [653](https://github.com/bounswe/bounswe2022group1/issues/653) |
 | Frontend: Dockerfile | 1d | Code | [638](https://github.com/bounswe/bounswe2022group1/issues/638) |
-| Frontend: Change password | 1d | Code | [658](https://github.com/bounswe/bounswe2022group1/issues/658) |
- 
-
+| Frontend: Dockerfile | 1h | PR | [654](https://github.com/bounswe/bounswe2022group1/pull/654) |
+| Frontend: README | 1d | Code | [655](https://github.com/bounswe/bounswe2022group1/issues/655) |
+| Commands of the nextjs is added | 1h | PR | [656](https://github.com/bounswe/bounswe2022group1/pull/656)|
+| Frontend: EC2 and Route53 | 1h | Code | [657](https://github.com/bounswe/bounswe2022group1/issues/657) |
+| Frontend: Create a Learning Space | 4h | Code | [659](https://github.com/bounswe/bounswe2022group1/issues/659) |
+| Frontend: Filter button over the learning spaces | 4h | Code | [660](https://github.com/bounswe/bounswe2022group1/issues/660)|
 
 </ul>
 </details>
