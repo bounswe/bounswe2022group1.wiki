@@ -156,8 +156,7 @@ with instructions to access the functionality (you may share Postman collections
 
 ## Annotations
 
-▪ Describe the status of annotations in your project  
-▪ Provide your plans for implementing all functionalities associated with annotations  
+We haven't started implementing the Annotations into the project for this Milestone. In the following weeks, we are going to implement Annotations on text and images for the content pages.
 
 # Individual reports
 
