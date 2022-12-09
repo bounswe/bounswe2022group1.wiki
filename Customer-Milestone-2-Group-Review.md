@@ -7,6 +7,8 @@ In the milestone 1, we had problematic frontend. The members of the frontend tea
 
 Due to the slowness in progress in the frontend, we decided to assign Mustafa Atay to frontend team. Also, the core tasks in backend (aside from annotations) are finished. So, the frontend team needed Mustafa's assistance more than the backend. In this milestone, as a team we decided not to assign tasks to the team members who didn't do their roles in milestone 1 and 2. This is because, their not holding their promises affects our whole progress and prevents the team to finish the tasks. At every week, we decided to see progress in frontend. In its current form, if necessary efforts are made, it is not that difficult to give a reasonable UI in the frontend. On the backend, the team decided to focus on annotations and improvements in the image uploading. On android, the team decided to improve the app's design.     
 
+I sincerely believe that we as a team could manage to present a nice, working learning platform. 
+
 # Progress based on teamwork
 
 ## A summary of work performed by each team member 
