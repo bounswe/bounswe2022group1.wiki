@@ -149,6 +149,7 @@ Hi, I'm Kamil Korkut. I'm a senior computer engineering student at Bogazici Univ
 
 | Task | Duration | Type |
 | --- | --- | --- |
+| Studying reactjs | 2h | Meeting |
 | Meeting with frontend group | 1h | Meeting |
 </details>
 
@@ -158,8 +159,7 @@ Hi, I'm Kamil Korkut. I'm a senior computer engineering student at Bogazici Univ
 
 | Task | Duration | Type |
 | --- | --- | --- |
-| Studying Reactjs | 3h | Studying |
-| Meeting with frontend group | 1h | Meeting |
+| Studying reactjs | 2h | Meeting |
 </details>
 
 <details>
@@ -168,8 +168,36 @@ Hi, I'm Kamil Korkut. I'm a senior computer engineering student at Bogazici Univ
 
 | Task | Duration | Type |
 | --- | --- | --- |
+| Meeting with frontend group | 1h | Meeting |
+</details>
+
+<details>
+<summary>Week 9</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Studying Reactjs | 3h | Studying |
+</details>
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
 | Attending lecture. | 1h | Lecture |
 | Attending p.s. | 2h | Lecture |
 | Studying reactjs | 4h | Studying |
 | Adding add content button and join button with its functionality to the detail page. | 3h | Studying |
+</details>
+
+<details>
+<summary>Week 11</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Preparing individual part of milestone 2 | 1h | Documentation |
+| Implementing learning space page and some of its functionalities to the new version of the frontend project. | 6h | Task |
 </details>
