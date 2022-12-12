@@ -199,5 +199,5 @@ Hi, I'm Kamil Korkut. I'm a senior computer engineering student at Bogazici Univ
 | Task | Duration | Type |
 | --- | --- | --- |
 | Preparing individual part of milestone 2 | 1h | Documentation |
-| Implementing learning space page and some of its functionalities to the new version of the frontend project. | 6h | Task |
+| Implementing learning space page and some of its functionalities to the new version of the frontend project. | 12h | Task |
 </details>
