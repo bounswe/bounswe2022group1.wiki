@@ -348,3 +348,4 @@ Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bou
 Week10: [Introducing Jetpack library for Android app ](https://github.com/bounswe/bounswe2022group1/issues/652)<br>
 Week10: [Jetpack Configuration for Android #PR](https://github.com/bounswe/bounswe2022group1/pull/679)<br>
 Week10: [Objectives for Android Team until Milestone3](https://github.com/bounswe/bounswe2022group1/issues/689)<br>
+Week10: [New Button design and some configuration changes](https://github.com/bounswe/bounswe2022group1/issues/690)<br>
