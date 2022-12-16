@@ -357,3 +357,4 @@ Week11: [Add Favorite functionality is needed.](https://github.com/bounswe/bouns
 Week11: [Upvote and Unvote functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/697)<br>
 Week11: [Edit resource functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/698)<br>
 Week11: [Taking notes functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/699)<br>
+Week11: [Review of Osman's PR#703](https://github.com/bounswe/bounswe2022group1/pull/703)
