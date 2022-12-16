@@ -359,4 +359,5 @@ Week11: [Edit resource functionality is needed.](https://github.com/bounswe/boun
 Week11: [Taking notes functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/699)<br>
 Week11: [Review of Osman's PR#703](https://github.com/bounswe/bounswe2022group1/pull/703)<br>
 Week11: [Redesign of profile page](https://github.com/bounswe/bounswe2022group1/issues/705)<br>
-Week11: [Sign-in and Sign-up design changes are made](https://github.com/bounswe/bounswe2022group1/issues/706)
+Week11: [Sign-in and Sign-up design changes are made](https://github.com/bounswe/bounswe2022group1/issues/706)<br>
+Week11: [Review of Osman's PR#710](https://github.com/bounswe/bounswe2022group1/pull/710)
