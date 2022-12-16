@@ -141,7 +141,7 @@ I play video games and listen music in my spare time.
 | Task | Duration | Type | Links |
 | --- | --- | --- | --- |
 | Improved android UI: Background, button, and text style changes | 2h | Task | [Issue #702](https://github.com/bounswe/bounswe2022group1/issues/702) |
-
+| Implemented a page for profile editing | 2h | Task | [Issue #709](https://github.com/bounswe/bounswe2022group1/issues/709) |
 </details>
 
 # CMPE352 Weekly Assesments
