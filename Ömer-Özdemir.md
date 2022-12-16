@@ -352,5 +352,5 @@ Week10: [New Button design and some configuration changes](https://github.com/bo
 Week10: [Design improvement for Android](https://github.com/bounswe/bounswe2022group1/issues/692)<br>
 
 Week11: [Learning Space Resource and Members new design](https://github.com/bounswe/bounswe2022group1/issues/695)<br>
-Week11: [Learning Space Menu is created.](https://github.com/bounswe/bounswe2022group1/issues/694)
-Week12: [Add Favorite functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/696)
+Week11: [Learning Space Menu is created.](https://github.com/bounswe/bounswe2022group1/issues/694)<br>
+Week12: [Add Favorite functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/696)<br>
