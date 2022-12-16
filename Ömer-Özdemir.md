@@ -361,3 +361,4 @@ Week11: [Review of Osman's PR#703](https://github.com/bounswe/bounswe2022group1/
 Week11: [Redesign of profile page](https://github.com/bounswe/bounswe2022group1/issues/705)<br>
 Week11: [Sign-in and Sign-up design changes are made](https://github.com/bounswe/bounswe2022group1/issues/706)<br>
 Week11: [Review of Osman's PR#710](https://github.com/bounswe/bounswe2022group1/pull/710)
+Week11: [Profile page enrolled learning spaces is seen](https://github.com/bounswe/bounswe2022group1/issues/713)
