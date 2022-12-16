@@ -353,7 +353,6 @@ Week10: [Design improvement for Android](https://github.com/bounswe/bounswe2022g
 
 Week11: [Learning Space Resource and Members new design](https://github.com/bounswe/bounswe2022group1/issues/695)<br>
 Week11: [Learning Space Menu is created.](https://github.com/bounswe/bounswe2022group1/issues/694)<br>
-Week11: [Learning Space Resource and Members new design.](https://github.com/bounswe/bounswe2022group1/issues/695)<br>
 Week11: [Add Favorite functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/696)<br>
 Week11: [Upvote and Unvote functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/697)<br>
 Week11: [Edit resource functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/698)<br>
