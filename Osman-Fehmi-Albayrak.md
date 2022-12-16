@@ -130,8 +130,8 @@ I play video games and listen music in my spare time.
 | --- | --- | --- | --- |
 | Preparing UI/UX Android for Milestone2 with Omer | 2h | Documentation | [Issue #643](https://github.com/bounswe/bounswe2022group1/issues/643) |
 | Determining the objectives for the Milestone3 | 2h | Meeting | [Issue #689](https://github.com/bounswe/bounswe2022group1/issues/689) |
-| Reviewed Omer's new button design | 2h | Review | [Issue #690](https://github.com/bounswe/bounswe2022group1/issues/690) |
-
+| Reviewed Omer's new button design | 15m | Review | [Issue #690](https://github.com/bounswe/bounswe2022group1/issues/690) |
+| Reviewed Omer's design improvements | 30m | Review | [Issue #692](https://github.com/bounswe/bounswe2022group1/issues/692) |
 </details>
 
 <details>
