@@ -358,3 +358,4 @@ Week11: [Upvote and Unvote functionality is needed.](https://github.com/bounswe/
 Week11: [Edit resource functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/698)<br>
 Week11: [Taking notes functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/699)<br>
 Week11: [Review of Osman's PR#703](https://github.com/bounswe/bounswe2022group1/pull/703)
+Week11: [Redesign of profile page](https://github.com/bounswe/bounswe2022group1/issues/705)
