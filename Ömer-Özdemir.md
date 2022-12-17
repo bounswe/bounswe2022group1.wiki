@@ -364,3 +364,4 @@ Week11: [Review of Osman's PR#710](https://github.com/bounswe/bounswe2022group1/
 Week11: [Profile page enrolled learning spaces is seen](https://github.com/bounswe/bounswe2022group1/issues/713)<br>
 Week11: [Bug fix for sign-up and forgot-password pages](https://github.com/bounswe/bounswe2022group1/issues/715)<br>
 Week11: [Resource page new design is introduced. ](https://github.com/bounswe/bounswe2022group1/issues/716)
+Week11: [Found Bug in back-end for profile page](https://github.com/bounswe/bounswe2022group1/issues/718)
