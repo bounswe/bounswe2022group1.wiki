@@ -366,3 +366,4 @@ Week11: [Bug fix for sign-up and forgot-password pages](https://github.com/bouns
 Week11: [Resource page new design is introduced. ](https://github.com/bounswe/bounswe2022group1/issues/716)<br>
 Week11: [Found Bug in back-end for profile page](https://github.com/bounswe/bounswe2022group1/issues/718)<br>
 Week11: [Reviewing Mustafa's Issue](https://github.com/bounswe/bounswe2022group1/issues/719)<br>
+Week11: [Resource (Notes,Discussion,Resource,Edit) functionality is done ](https://github.com/bounswe/bounswe2022group1/issues/721)
