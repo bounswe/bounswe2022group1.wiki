@@ -333,6 +333,7 @@ Week9: [Learning Space Stage 2 Functionality is implemented. ](https://github.co
 Week9: [Meeting with Back-end Team ](https://github.com/bounswe/bounswe2022group1/issues/625)<br>
 
 
+Week9: Attended to the PS and Group meeting.
 Week9: [Api connection for GetContent, AddContent and Enroll is made. ](https://github.com/bounswe/bounswe2022group1/pull/584)<br>
 Week9: [Learning Space Add Content is done.  ](https://github.com/bounswe/bounswe2022group1/pull/592)<br>
 Week9: [learningSpace2, topic click lands content page](https://github.com/bounswe/bounswe2022group1/pull/596)<br>
@@ -343,6 +344,7 @@ Week9: [Some design changes for add content](https://github.com/bounswe/bounswe2
 Week9: [Budemi android version for milestone 2 is completed. ](https://github.com/bounswe/bounswe2022group1/pull/632)<br>
 Week9: [Milestone2 and Milestone3 folders were missing. Pull-request.](https://github.com/bounswe/bounswe2022group1/pull/642)<br>
 
+Week10: Attended to the PS and Group meeting.
 Week10: [Group Review and UI/UX Android for Milestone2.](https://github.com/bounswe/bounswe2022group1/issues/643)<br>
 Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bounswe2022group1/issues/650)<br>
 Week10: [Introducing Jetpack library for Android app ](https://github.com/bounswe/bounswe2022group1/issues/652)<br>
@@ -351,6 +353,7 @@ Week10: [Objectives for Android Team until Milestone3](https://github.com/bounsw
 Week10: [New Button design and some configuration changes](https://github.com/bounswe/bounswe2022group1/issues/690)<br>
 Week10: [Design improvement for Android](https://github.com/bounswe/bounswe2022group1/issues/692)<br>
 
+Week11: Attended to the PS and Group meeting.
 Week11: [Learning Space Resource and Members new design](https://github.com/bounswe/bounswe2022group1/issues/695)<br>
 Week11: [Learning Space Menu is created.](https://github.com/bounswe/bounswe2022group1/issues/694)<br>
 Week11: [Add Favorite functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/696)<br>
@@ -368,4 +371,5 @@ Week11: [Found Bug in back-end for profile page](https://github.com/bounswe/boun
 Week11: [Reviewing Mustafa's Issue](https://github.com/bounswe/bounswe2022group1/issues/719)<br>
 Week11: [Resource (Notes,Discussion,Resource,Edit) functionality is done ](https://github.com/bounswe/bounswe2022group1/issues/721)<br>
 
+Week12: Attended to the PS and Group meeting.
 Week12: [Resize of creating discussing post](https://github.com/bounswe/bounswe2022group1/issues/722)<br>
