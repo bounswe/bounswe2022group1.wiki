@@ -378,3 +378,4 @@ Week12: [Review of Osman's PR#732](https://github.com/bounswe/bounswe2022group1/
 Week12: [Review of Osman's PR#733](https://github.com/bounswe/bounswe2022group1/pull/733)<br>
 Week12: [Resource page bottom bar becomes shorter and save functionality is added](https://github.com/bounswe/bounswe2022group1/issues/736)<br>
 Week12: [Resource listing owner and votes is shown](https://github.com/bounswe/bounswe2022group1/issues/738)<br>
+Week12: [Android: Profile Edit Page](https://github.com/bounswe/bounswe2022group1/issues/709)
