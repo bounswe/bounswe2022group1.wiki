@@ -372,8 +372,8 @@ Week11: [Reviewing Mustafa's Issue](https://github.com/bounswe/bounswe2022group1
 Week11: [Resource (Notes,Discussion,Resource,Edit) functionality is done ](https://github.com/bounswe/bounswe2022group1/issues/721)<br>
 
 Week12: Attended to the PS and Group meeting.<br>
-Week12: [Revieweing Osman's Issue#702](https://github.com/bounswe/bounswe2022group1/issues/702)
-Week12: [Revieweing Osman's Issue#709](https://github.com/bounswe/bounswe2022group1/issues/709)
+Week12: [Revieweing Osman's Issue#702](https://github.com/bounswe/bounswe2022group1/issues/702)<br>
+Week12: [Revieweing Osman's Issue#709](https://github.com/bounswe/bounswe2022group1/issues/709)<br>
 Week12: [Resize of creating discussing post](https://github.com/bounswe/bounswe2022group1/issues/722)<br>
 Week12: [Review of Osman's Issue #731](https://github.com/bounswe/bounswe2022group1/issues/731)<br>
 Week12: [Review of Osman's PR#732](https://github.com/bounswe/bounswe2022group1/pull/732)<br>
@@ -381,4 +381,4 @@ Week12: [Review of Osman's PR#733](https://github.com/bounswe/bounswe2022group1/
 Week12: [Resource page bottom bar becomes shorter and save functionality is added](https://github.com/bounswe/bounswe2022group1/issues/736)<br>
 Week12: [Resource listing owner and votes is shown](https://github.com/bounswe/bounswe2022group1/issues/738)<br>
 Week12: [Reviewing Osman's Issue#709](https://github.com/bounswe/bounswe2022group1/issues/709)<br>
-Week12: [Revieweing Osman's Issue#734](https://github.com/bounswe/bounswe2022group1/issues/734)
+Week12: [Revieweing Osman's Issue#734](https://github.com/bounswe/bounswe2022group1/issues/734)<br>
