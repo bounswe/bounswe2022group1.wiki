@@ -374,5 +374,5 @@ Week11: [Resource (Notes,Discussion,Resource,Edit) functionality is done ](https
 Week12: Attended to the PS and Group meeting.<br>
 Week12: [Resize of creating discussing post](https://github.com/bounswe/bounswe2022group1/issues/722)<br>
 Week12: [Review of Osman's Issue #731](https://github.com/bounswe/bounswe2022group1/issues/731)<br>
-Week12: [Review of Osman's PR#732](https://github.com/bounswe/bounswe2022group1/pull/732)
-Week12: [Review of Osman's PR#733](https://github.com/bounswe/bounswe2022group1/pull/733)
+Week12: [Review of Osman's PR#732](https://github.com/bounswe/bounswe2022group1/pull/732)<br>
+Week12: [Review of Osman's PR#733](https://github.com/bounswe/bounswe2022group1/pull/733)<br>
