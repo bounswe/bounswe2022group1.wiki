@@ -201,3 +201,15 @@ Hi, I'm Kamil Korkut. I'm a senior computer engineering student at Bogazici Univ
 | Preparing individual part of milestone 2 | 1h | Documentation |
 | Implementing learning space page and some of its functionalities to the new version of the frontend project. | 12h | Task |
 </details>
+
+<details>
+<summary>Week 12</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending to the lecture | 1h | Lecture |
+| Attending to the p.s. | 2h | p.s. |
+| Attending to the meeting with frontend team | 1h | Meeting |
+| Changing functionality of adding resource and improving the design of displaying members on the learning space page | 4h | Task |
+</details>
