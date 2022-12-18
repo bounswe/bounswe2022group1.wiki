@@ -349,7 +349,30 @@ When it comes to talk about the interests, if you call me in the time between Se
 
 </ul>
 </details>
+
+
+<details>
+<summary>Week 8</summary>
+<ul>
+
+| Task | Duration | Type | Related Links |
+| --- | --- | --- | --- |
+| Regular meeting with the crew | 2h | Meeting | |
+| Regular class + PS hours | 4h | Watching | |
+| Studied ReactJS | 3h | Learning | https://reactjs.org/ | 
+| Frontend: Homepage  | 1d | Code | [579](https://github.com/bounswe/bounswe2022group1/issues/579) |
+| Meeting with the frontend crew | 4h | Meeting | |
+| Frontend: Cards version  | 3d | Code | [727](https://github.com/bounswe/bounswe2022group1/issues/727) |
+| Frontend: Creating Learning Space | 2d | Code | [728](https://github.com/bounswe/bounswe2022group1/issues/728) |
+| Backend: Photo of a Learning Space | 2d | Code | [729](https://github.com/bounswe/bounswe2022group1/issues/729) |
+| Backend: Cors problem | 2d | Code | [730](https://github.com/bounswe/bounswe2022group1/issues/730) |
+
+
 </ul>
+</details>
+</ul>
+
+
 
 
 
