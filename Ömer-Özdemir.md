@@ -382,3 +382,4 @@ Week12: [Resource page bottom bar becomes shorter and save functionality is adde
 Week12: [Resource listing owner and votes is shown](https://github.com/bounswe/bounswe2022group1/issues/738)<br>
 Week12: [Review Osman's Issue#709](https://github.com/bounswe/bounswe2022group1/issues/709)<br>
 Week12: [Review Osman's Issue#734](https://github.com/bounswe/bounswe2022group1/issues/734)<br>
+Week12: [Add/Remove favorite is added.](https://github.com/bounswe/bounswe2022group1/issues/739)<br>
