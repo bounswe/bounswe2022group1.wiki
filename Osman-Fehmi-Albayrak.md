@@ -153,7 +153,6 @@ I play video games and listen music in my spare time.
 
 <details>
 <summary>Week 12</summary>
-| Reviewed Omer's new resource page implementation | 10m | Review | [PR #737](https://github.com/bounswe/bounswe2022group1/pull/737) |
 <br>
 
 | Task | Duration | Type | Links |
