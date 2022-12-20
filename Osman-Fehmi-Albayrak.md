@@ -142,7 +142,7 @@ I play video games and listen music in my spare time.
 | --- | --- | --- | --- |
 | Improved android UI: Background, button, and text style changes | 2h | Task | [Issue #702](https://github.com/bounswe/bounswe2022group1/issues/702) |
 | Implemented a page for profile editing | 2h | Task | [Issue #709](https://github.com/bounswe/bounswe2022group1/issues/709) |
-| Reviewed Omer's new profile page implementation | 15m | Review | [PR #708](https://github.com/bounswe/bounswe2022group1/issues/708) |
+| Reviewed Omer's new profile page implementation | 15m | Review | [PR #704](https://github.com/bounswe/bounswe2022group1/pull/704) |
 | Necessary API updates for the profile page determined and requested from teammates | 1h | Feature Request | [Issue #711](https://github.com/bounswe/bounswe2022group1/issues/711) |
 | Necessary API updates for learning spaces determined and requested from teammates | 1h | Feature Request | [Issue #712](https://github.com/bounswe/bounswe2022group1/issues/712) |
 | Reviewed Omer's new profile page implementation | 10m | Review | [PR #714](https://github.com/bounswe/bounswe2022group1/pull/714) |
