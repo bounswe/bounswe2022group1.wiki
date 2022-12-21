@@ -366,6 +366,8 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Creating Learning Space | 2d | Code | [728](https://github.com/bounswe/bounswe2022group1/issues/728) |
 | Backend: Photo of a Learning Space | 2d | Code | [729](https://github.com/bounswe/bounswe2022group1/issues/729) |
 | Backend: Cors problem | 2d | Code | [730](https://github.com/bounswe/bounswe2022group1/issues/730) |
+| Frontend: Meeting with @ecesrkn | 3h | Code | [748](https://github.com/bounswe/bounswe2022group1/issues/748) |
+
 
 
 </ul>
