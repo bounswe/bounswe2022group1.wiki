@@ -2,7 +2,7 @@
 
 ![HFZB0378](https://user-images.githubusercontent.com/62199007/158642686-1d97afdb-7aa0-4228-9f9c-717bef90e4c2.JPG)
 
-I'm a senior student at Computer Engineering Department of Bogazici University.
+I'm a student at Computer Engineering Department of Bogazici University.
 
 You can use omer.ozdemir1@boun.edu.tr for contact.
 
