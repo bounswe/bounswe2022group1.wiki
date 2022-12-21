@@ -368,7 +368,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Backend: Cors problem | 2d | Code | [730](https://github.com/bounswe/bounswe2022group1/issues/730) |
 | Frontend: Meeting with @ecesrkn | 3h | Code | [748](https://github.com/bounswe/bounswe2022group1/issues/748) |
 | Frontend: Annotations #749 | 1h | Code | [749](https://github.com/bounswe/bounswe2022group1/issues/749) |
-
+| Frontend: Homepage and Resource Page are Merged | 3h | Code | [750](https://github.com/bounswe/bounswe2022group1/issues/750) |
 
 </ul>
 </details>
