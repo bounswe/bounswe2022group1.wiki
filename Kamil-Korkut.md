@@ -213,3 +213,16 @@ Hi, I'm Kamil Korkut. I'm a senior computer engineering student at Bogazici Univ
 | Attending to the meeting with frontend team | 1h | Meeting |
 | Changing functionality of adding resource and improving the design of displaying members on the learning space page | 4h | Task |
 </details>
+
+<details>
+<summary>Week 13</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attending to the lecture | 1h | Lecture |
+| Attending to the p.s. | 2h | p.s. |
+| Attending to the meeting with frontend team | 1h | Meeting |
+| Changing type of adding resource to markdown | 4h | Task |
+| Merging all of the frontend team's work | 2h | Task |
+</details>
