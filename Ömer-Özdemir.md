@@ -386,3 +386,4 @@ Week12: [Add/Remove favorite is added.](https://github.com/bounswe/bounswe2022gr
 Week12: [Welcome to budemi text in homepage is made sliding](https://github.com/bounswe/bounswe2022group1/issues/740)<br>
 Week12: [UI/UX improvement on resource page.](https://github.com/bounswe/bounswe2022group1/issues/745)<br>
 Week12: [Bug fix for profile page](https://github.com/bounswe/bounswe2022group1/issues/747)
+Week12: [Markdown is supported in resource page](https://github.com/bounswe/bounswe2022group1/issues/752)
