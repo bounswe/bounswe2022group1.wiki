@@ -18,8 +18,15 @@ I am a senior computer engineering student at Boğaziçi University.
   |Task|Duration|Type|
   |----|---------|----------|
   |Customer Milestone 2 presentations|3h|Meeting|
-  |Create outline for Milestone 2 reports [#651](https://github.com/bounswe/bounswe2022group1/issues/651)|2h|Documentation|
-  |Individual report [#649](https://github.com/bounswe/bounswe2022group1/issues/649)|1.5h|Documentation|
-  |UI/UX Web and Annotations part of Milestone 2 Group report [#648](https://github.com/bounswe/bounswe2022group1/issues/648)|2h |Documentation|
-|Reviewing [PR# 654](https://github.com/bounswe/bounswe2022group1/pull/654)|5m|Review|
+  |Individual report for Milestone 2 [#664](https://github.com/bounswe/bounswe2022group1/issues/664)|2h|Documentation|
+  |API Endpoints Part of Milestone 2 [#665](https://github.com/bounswe/bounswe2022group1/issues/665)|2.5h |Documentation|
+|Reviewing Ege's PR [PR# 635](https://github.com/bounswe/bounswe2022group1/pull/635)|10m|Review|
+</details>
+
+<details>
+  <summary>Week 11</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Attend course and ps|3h|Meeting|
 </details>
