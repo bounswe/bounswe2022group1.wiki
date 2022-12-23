@@ -28,5 +28,19 @@ I am a senior computer engineering student at Boğaziçi University.
 
   |Task|Duration|Type|
   |----|---------|----------|
-  |Attend course and ps|3h|Meeting|
+  |Attended the course and PS|3h|Meeting|
+
+</details>
+
+<details>
+  <summary>Week 12</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Attended the course and PS|3h|Meeting|
+  |Takin Notes Feature [#744](https://github.com/bounswe/bounswe2022group1/issues/744)|2.5h|Code|
+  |Edit learning space model fields as required by frontend and mobile team [#742](https://github.com/bounswe/bounswe2022group1/issues/742) |2h|Code|
+  |Reviewing Ege's PR [PR# 756](https://github.com/bounswe/bounswe2022group1/pull/756)|3m|Review|
+
+
 </details>
