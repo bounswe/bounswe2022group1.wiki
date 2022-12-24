@@ -393,3 +393,7 @@ Week12: [Remove favorite back-end connection is made](https://github.com/bounswe
 Week12: [User from id back-end infrastructure is made](https://github.com/bounswe/bounswe2022group1/issues/764)<br>
 Week12: [Review of Osman's PR#768](https://github.com/bounswe/bounswe2022group1/pull/768)<br>
 Week12: [Review of Osman's PR#771](https://github.com/bounswe/bounswe2022group1/pull/771)<br>
+Week12: [Api connection for getting all notes in resource is made](https://github.com/bounswe/bounswe2022group1/issues/777)<br>
+Week12: [Editting note back-end connection is made ](https://github.com/bounswe/bounswe2022group1/issues/781)<br>
+Week12: [Creating a note back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/782)<br>
+Week12: [Content edit back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/783)<br>
