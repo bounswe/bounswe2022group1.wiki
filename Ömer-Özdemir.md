@@ -397,3 +397,4 @@ Week12: [Api connection for getting all notes in resource is made](https://githu
 Week12: [Editting note back-end connection is made ](https://github.com/bounswe/bounswe2022group1/issues/781)<br>
 Week12: [Creating a note back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/782)<br>
 Week12: [Content edit back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/783)<br>
+Week12: [Review of Osman's PR#775](https://github.com/bounswe/bounswe2022group1/pull/775)
