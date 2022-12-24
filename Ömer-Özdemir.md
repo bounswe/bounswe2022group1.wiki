@@ -398,4 +398,5 @@ Week12: [Editting note back-end connection is made ](https://github.com/bounswe/
 Week12: [Creating a note back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/782)<br>
 Week12: [Content edit back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/783)<br>
 Week12: [Review of Osman's PR#775](https://github.com/bounswe/bounswe2022group1/pull/775)<br>
-Week12: [Chating with Suzan Uskudarli on Slack](https://github.com/bounswe/bounswe2022group1/issues/786)
+Week12: [Chating with Suzan Uskudarli on Slack](https://github.com/bounswe/bounswe2022group1/issues/786)<br>
+Week12: [Review of Mustafa's Issue#784](https://github.com/bounswe/bounswe2022group1/issues/784)<br>
