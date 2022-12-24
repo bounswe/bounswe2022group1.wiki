@@ -170,6 +170,7 @@ I play video games and listen music in my spare time.
 | Search bar moved to the home page | 30m | Task | [Issue #767](https://github.com/bounswe/bounswe2022group1/issues/767) |
 | Favorite learning spaces added to the home page | 2h | Task | [Issue #772](https://github.com/bounswe/bounswe2022group1/issues/772) |
 | Search View related Bug is fixed | 30m | Task | [Issue #773](https://github.com/bounswe/bounswe2022group1/issues/773) |
+| Learning Space List: More information displayed | 1h | Task | [Issue #774](https://github.com/bounswe/bounswe2022group1/issues/774) |
 </details>
 
 # CMPE352 Weekly Assesments
