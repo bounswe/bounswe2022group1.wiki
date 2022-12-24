@@ -168,6 +168,8 @@ I play video games and listen music in my spare time.
 | Reviewed Omer's UI/UX improvements | 10m | Review | [PR #746](https://github.com/bounswe/bounswe2022group1/pull/746) |
 | Reviewed Omer's photo upload implementation | 10m | Review | [PR #758](https://github.com/bounswe/bounswe2022group1/pull/758) |
 | Search bar moved to the home page | 30m | Task | [Issue #767](https://github.com/bounswe/bounswe2022group1/issues/767) |
+| Favorite learning spaces added to the home page | 2h | Task | [Issue #772](https://github.com/bounswe/bounswe2022group1/issues/772) |
+| Search View related Bug is fixed | 30m | Task | [Issue #773](https://github.com/bounswe/bounswe2022group1/issues/773) |
 </details>
 
 # CMPE352 Weekly Assesments
