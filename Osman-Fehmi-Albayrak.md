@@ -140,15 +140,22 @@ I play video games and listen music in my spare time.
 
 | Task | Duration | Type | Links |
 | --- | --- | --- | --- |
+| Reviewed Omer's Issue#694 | 10m | Review | [Issue #694](https://github.com/bounswe/bounswe2022group1/issues/694) |
+| Reviewed Omer's Issue#695 | 10m | Review | [Issue #695](https://github.com/bounswe/bounswe2022group1/issues/695) |
 | Improved android UI: Background, button, and text style changes | 2h | Task | [Issue #702](https://github.com/bounswe/bounswe2022group1/issues/702) |
+| Reviewed Omer's Issue#706 | 10m | Review | [Issue #706](https://github.com/bounswe/bounswe2022group1/issues/706) |
 | Implemented a page for profile editing | 2h | Task | [Issue #709](https://github.com/bounswe/bounswe2022group1/issues/709) |
 | Reviewed Omer's new profile page implementation | 15m | Review | [PR #704](https://github.com/bounswe/bounswe2022group1/pull/704) |
 | Necessary API updates for the profile page determined and requested from teammates | 1h | Feature Request | [Issue #711](https://github.com/bounswe/bounswe2022group1/issues/711) |
 | Necessary API updates for learning spaces determined and requested from teammates | 1h | Feature Request | [Issue #712](https://github.com/bounswe/bounswe2022group1/issues/712) |
+| Reviewed Omer's Issue#713 | 10m | Review | [Issue #713](https://github.com/bounswe/bounswe2022group1/issues/713) |
 | Reviewed Omer's new profile page implementation | 10m | Review | [PR #714](https://github.com/bounswe/bounswe2022group1/pull/714) |
+| Reviewed Omer's Issue#716| 10m | Review | [Issue #716](https://github.com/bounswe/bounswe2022group1/issues/716) |
 | Reviewed Omer's new resource page implementation | 10m | Review | [PR #717](https://github.com/bounswe/bounswe2022group1/pull/717) |
+| Reviewed Omer's Issue#721 | 10m | Review | [Issue #721](https://github.com/bounswe/bounswe2022group1/issues/721) |
 | Learning Space List page updated. | 3h | Task | [Issue #731](https://github.com/bounswe/bounswe2022group1/issues/731) |
 | Android navigation bar updated | 2h | Task | [Issue #734](https://github.com/bounswe/bounswe2022group1/issues/734) |
+| Reviewed Omer's Issue#736 | 10m | Review | [Issue #736](https://github.com/bounswe/bounswe2022group1/issues/736) |
 </details>
 
 <details>
