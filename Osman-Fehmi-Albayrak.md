@@ -158,7 +158,7 @@ I play video games and listen music in my spare time.
 | Task | Duration | Type | Links |
 | --- | --- | --- | --- |
 | Reviewed Omer's new resource page implementation | 10m | Review | [PR #737](https://github.com/bounswe/bounswe2022group1/pull/737) |
-
+| Reviewed Omer's UI/UX improvements | 10m | Review | [PR #746](https://github.com/bounswe/bounswe2022group1/pull/746) |
 </details>
 
 # CMPE352 Weekly Assesments
