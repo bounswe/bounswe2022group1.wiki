@@ -172,6 +172,7 @@ I play video games and listen music in my spare time.
 | Search View related Bug is fixed | 30m | Task | [Issue #773](https://github.com/bounswe/bounswe2022group1/issues/773) |
 | Learning Space List: More information displayed | 1h | Task | [Issue #774](https://github.com/bounswe/bounswe2022group1/issues/774) |
 | Favorite learning Spaces API connection is completed | 1h | Task | [Issue #778](https://github.com/bounswe/bounswe2022group1/issues/778) |
+| Reviewed Omer's Note related API connections | 10m | Review | [PR #776](https://github.com/bounswe/bounswe2022group1/pull/776) |
 </details>
 
 # CMPE352 Weekly Assesments
