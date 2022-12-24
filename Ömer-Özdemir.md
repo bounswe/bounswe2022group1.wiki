@@ -388,3 +388,6 @@ Week12: [UI/UX improvement on resource page.](https://github.com/bounswe/bounswe
 Week12: [Bug fix for profile page](https://github.com/bounswe/bounswe2022group1/issues/747)<br>
 Week12: [Markdown is supported in resource page](https://github.com/bounswe/bounswe2022group1/issues/752)<br>
 Week12: [Profile page image back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/755)<br>
+Week12: [Add favorite back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/762)
+Week12: [Remove favorite back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/763)
+Week12: [User from id back-end infrastructure is made](https://github.com/bounswe/bounswe2022group1/issues/764)<br>
