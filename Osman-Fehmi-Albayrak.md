@@ -195,6 +195,7 @@ I play video games and listen music in my spare time.
 | Resource Notes GET Bug fixed | 30m | Task | [Issue #806](https://github.com/bounswe/bounswe2022group1/issues/806) |
 | Editing Note Functionality implemented | 30m | Task | [Issue #807](https://github.com/bounswe/bounswe2022group1/issues/807) |
 | Reviewed Omer's Issue#810| 20m | Review | [Issue #810](https://github.com/bounswe/bounswe2022group1/issues/810) |
+| Reviewed Omer's up-down vote functionality | 15m | Review | [PR #809](https://github.com/bounswe/bounswe2022group1/pull/809) |
 </details>
 
 # CMPE352 Weekly Assesments
