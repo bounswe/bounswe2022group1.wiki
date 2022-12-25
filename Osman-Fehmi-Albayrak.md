@@ -180,6 +180,7 @@ I play video games and listen music in my spare time.
 | Reviewed Omer's Note related API connections | 10m | Review | [PR #776](https://github.com/bounswe/bounswe2022group1/pull/776) |
 | Resources of Fav. Learning Spaces are listed on the home page | 3h | Task | [Issue #793](https://github.com/bounswe/bounswe2022group1/issues/793) |
 | Making the navigation bar accessible from all pages | 2h | Task | [Issue #795](https://github.com/bounswe/bounswe2022group1/issues/795) |
+| Home Page Resource Owner Bug Fixed | 2h | Task | [Issue #799](https://github.com/bounswe/bounswe2022group1/issues/799) |
 </details>
 
 # CMPE352 Weekly Assesments
