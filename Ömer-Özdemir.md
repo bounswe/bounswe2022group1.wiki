@@ -413,3 +413,6 @@ Week12: [Review of Osman's Issue#767](https://github.com/bounswe/bounswe2022grou
 Week12: [Review of Osman's Issue#772](https://github.com/bounswe/bounswe2022group1/issues/772)<br>
 Week12: [Review of Osman's Issue#773](https://github.com/bounswe/bounswe2022group1/issues/773)<br>
 Week12: [Review of Osman's Issue#778 ](https://github.com/bounswe/bounswe2022group1/issues/778)<br>
+Week12: [Review of Osman's Issue#799](https://github.com/bounswe/bounswe2022group1/issues/799)<br>
+Week12: [Review of Osman's Issue#807](https://github.com/bounswe/bounswe2022group1/issues/807)<br>
+Week12: [Review of Osman's Issue#806](https://github.com/bounswe/bounswe2022group1/issues/806)<br>
