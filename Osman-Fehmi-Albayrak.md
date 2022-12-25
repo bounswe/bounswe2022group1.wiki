@@ -166,14 +166,23 @@ I play video games and listen music in my spare time.
 | --- | --- | --- | --- |
 | Reviewed Omer's new resource page implementation | 10m | Review | [PR #737](https://github.com/bounswe/bounswe2022group1/pull/737) |
 | Reviewed Omer's Issue#738 | 10m | Review | [Issue #738](https://github.com/bounswe/bounswe2022group1/issues/738) |
+| Reviewed Omer's Issue#739 | 5m | Review | [Issue #739](https://github.com/bounswe/bounswe2022group1/issues/739) |
+| Reviewed Omer's Issue#740 | 5m | Review | [Issue #740](https://github.com/bounswe/bounswe2022group1/issues/740) |
+| Reviewed Omer's Issue#745 | 10m | Review | [Issue #746](https://github.com/bounswe/bounswe2022group1/issues/745) |
 | Reviewed Omer's UI/UX improvements | 10m | Review | [PR #746](https://github.com/bounswe/bounswe2022group1/pull/746) |
+| Reviewed Omer's Issue#747 | 5m | Review | [Issue #747](https://github.com/bounswe/bounswe2022group1/issues/747) |
+| Reviewed Omer's Issue#752 | 10m | Review | [Issue #752](https://github.com/bounswe/bounswe2022group1/issues/752) |
+| Reviewed Omer's Issue#755 | 300m | Review | [Issue #755](https://github.com/bounswe/bounswe2022group1/issues/755) |
 | Reviewed Omer's photo upload implementation | 10m | Review | [PR #758](https://github.com/bounswe/bounswe2022group1/pull/758) |
-| Reviewed Omer's Issue#763| 20m | Review | [Issue #763](https://github.com/bounswe/bounswe2022group1/issues/763) |
+| Reviewed Omer's Issue#762 | 5m | Review | [Issue #762](https://github.com/bounswe/bounswe2022group1/issues/762) |
+| Reviewed Omer's Issue#763 | 20m | Review | [Issue #763](https://github.com/bounswe/bounswe2022group1/issues/763) |
+| Reviewed Omer's Issue#764 | 15m | Review | [Issue #764](https://github.com/bounswe/bounswe2022group1/issues/764) |
 | Search bar moved to the home page | 30m | Task | [Issue #767](https://github.com/bounswe/bounswe2022group1/issues/767) |
 | Favorite learning spaces added to the home page | 2h | Task | [Issue #772](https://github.com/bounswe/bounswe2022group1/issues/772) |
 | Search View related Bug is fixed | 30m | Task | [Issue #773](https://github.com/bounswe/bounswe2022group1/issues/773) |
 | Learning Space List: More information displayed | 2h | Task | [Issue #774](https://github.com/bounswe/bounswe2022group1/issues/774) |
 | Reviewed Omer's Issue#776 | 20m | Review | [Issue #776](https://github.com/bounswe/bounswe2022group1/issues/776) |
+| Reviewed Omer's Issue#777 | 5m | Review | [Issue #777](https://github.com/bounswe/bounswe2022group1/issues/777) |
 | Favorite learning Spaces API connection is completed | 1h | Task | [Issue #778](https://github.com/bounswe/bounswe2022group1/issues/778) |
 | Reviewed Omer's Issue#781| 20m | Review | [Issue #781](https://github.com/bounswe/bounswe2022group1/issues/781) |
 | Reviewed Omer's Issue#782| 20m | Review | [Issue #782](https://github.com/bounswe/bounswe2022group1/issues/782) |
