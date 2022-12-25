@@ -165,13 +165,18 @@ I play video games and listen music in my spare time.
 | Task | Duration | Type | Links |
 | --- | --- | --- | --- |
 | Reviewed Omer's new resource page implementation | 10m | Review | [PR #737](https://github.com/bounswe/bounswe2022group1/pull/737) |
+| Reviewed Omer's Issue#738 | 10m | Review | [Issue #738](https://github.com/bounswe/bounswe2022group1/issues/738) |
 | Reviewed Omer's UI/UX improvements | 10m | Review | [PR #746](https://github.com/bounswe/bounswe2022group1/pull/746) |
 | Reviewed Omer's photo upload implementation | 10m | Review | [PR #758](https://github.com/bounswe/bounswe2022group1/pull/758) |
+| Reviewed Omer's Issue#763| 20m | Review | [Issue #763](https://github.com/bounswe/bounswe2022group1/issues/763) |
 | Search bar moved to the home page | 30m | Task | [Issue #767](https://github.com/bounswe/bounswe2022group1/issues/767) |
 | Favorite learning spaces added to the home page | 2h | Task | [Issue #772](https://github.com/bounswe/bounswe2022group1/issues/772) |
 | Search View related Bug is fixed | 30m | Task | [Issue #773](https://github.com/bounswe/bounswe2022group1/issues/773) |
 | Learning Space List: More information displayed | 2h | Task | [Issue #774](https://github.com/bounswe/bounswe2022group1/issues/774) |
+| Reviewed Omer's Issue#776 | 20m | Review | [Issue #776](https://github.com/bounswe/bounswe2022group1/issues/776) |
 | Favorite learning Spaces API connection is completed | 1h | Task | [Issue #778](https://github.com/bounswe/bounswe2022group1/issues/778) |
+| Reviewed Omer's Issue#781| 20m | Review | [Issue #781](https://github.com/bounswe/bounswe2022group1/issues/781) |
+| Reviewed Omer's Issue#782| 20m | Review | [Issue #782](https://github.com/bounswe/bounswe2022group1/issues/782) |
 | Reviewed Omer's Note related API connections | 10m | Review | [PR #776](https://github.com/bounswe/bounswe2022group1/pull/776) |
 | Resources of Fav. Learning Spaces are listed on the home page | 3h | Task | [Issue #793](https://github.com/bounswe/bounswe2022group1/issues/793) |
 </details>
