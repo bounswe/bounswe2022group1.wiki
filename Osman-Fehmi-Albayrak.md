@@ -182,6 +182,7 @@ I play video games and listen music in my spare time.
 | Making the navigation bar accessible from all pages | 2h | Task | [Issue #795](https://github.com/bounswe/bounswe2022group1/issues/795) |
 | Home Page Resource Owner Bug Fixed | 2h | Task | [Issue #799](https://github.com/bounswe/bounswe2022group1/issues/799) |
 | Reviewed Omer's notes API connection | 15m | Review | [PR #803](https://github.com/bounswe/bounswe2022group1/pull/803) |
+| Resource Update Bug fixed | 1h | Task | [Issue #805](https://github.com/bounswe/bounswe2022group1/issues/805) |
 </details>
 
 # CMPE352 Weekly Assesments
