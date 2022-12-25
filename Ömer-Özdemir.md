@@ -402,3 +402,4 @@ Week12: [Chating with Suzan Uskudarli on Slack](https://github.com/bounswe/bouns
 Week12: [Review of Mustafa's Issue#784](https://github.com/bounswe/bounswe2022group1/issues/784)<br>
 Week12: [Review of Mustafa's Issue#785](https://github.com/bounswe/bounswe2022group1/issues/785)<br>
 Week12: [Review of Osman's Issie#793](https://github.com/bounswe/bounswe2022group1/issues/793)<br>
+Week12: [Review of Osman's Issue#795](https://github.com/bounswe/bounswe2022group1/issues/795)
