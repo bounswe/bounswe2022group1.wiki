@@ -179,6 +179,7 @@ I play video games and listen music in my spare time.
 | Reviewed Omer's Issue#782| 20m | Review | [Issue #782](https://github.com/bounswe/bounswe2022group1/issues/782) |
 | Reviewed Omer's Note related API connections | 10m | Review | [PR #776](https://github.com/bounswe/bounswe2022group1/pull/776) |
 | Resources of Fav. Learning Spaces are listed on the home page | 3h | Task | [Issue #793](https://github.com/bounswe/bounswe2022group1/issues/793) |
+| Making the navigation bar accessible from all pages | 2h | Task | [Issue #795](https://github.com/bounswe/bounswe2022group1/issues/795) |
 </details>
 
 # CMPE352 Weekly Assesments
