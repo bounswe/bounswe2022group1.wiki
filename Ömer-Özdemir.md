@@ -404,3 +404,4 @@ Week12: [Review of Mustafa's Issue#785](https://github.com/bounswe/bounswe2022gr
 Week12: [Review of Osman's Issie#793](https://github.com/bounswe/bounswe2022group1/issues/793)<br>
 Week12: [Review of Osman's Issue#795](https://github.com/bounswe/bounswe2022group1/issues/795)<br>
 Week12: [Review of Osman's PR#794](https://github.com/bounswe/bounswe2022group1/pull/794)<br>
+Week12: [Review of Osman's PR#800](https://github.com/bounswe/bounswe2022group1/pull/800)<br>
