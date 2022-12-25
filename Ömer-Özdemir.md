@@ -408,4 +408,8 @@ Week12: [Review of Osman's PR#800](https://github.com/bounswe/bounswe2022group1/
 Week12: [Review of Osman's Issue#805](https://github.com/bounswe/bounswe2022group1/issues/805)<br>
 Week12: [Review of Osman's PR#804](https://github.com/bounswe/bounswe2022group1/pull/804)<br>
 Week12: [Review of Osman's PR#808](https://github.com/bounswe/bounswe2022group1/pull/808)<br>
-Week12: [Implementation of upvote/downvote in resource page](https://github.com/bounswe/bounswe2022group1/issues/810)
+Week12: [Implementation of upvote/downvote in resource page](https://github.com/bounswe/bounswe2022group1/issues/810)<br>
+Week12: [Review of Osman's Issue#767](https://github.com/bounswe/bounswe2022group1/issues/767)<br>
+Week12: [Review of Osman's Issue#772](https://github.com/bounswe/bounswe2022group1/issues/772)<br>
+Week12: [Review of Osman's Issue#773](https://github.com/bounswe/bounswe2022group1/issues/773)<br>
+Week12: [Review of Osman's Issue#778 ](https://github.com/bounswe/bounswe2022group1/issues/778)<br>
