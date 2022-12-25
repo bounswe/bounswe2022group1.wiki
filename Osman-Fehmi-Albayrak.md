@@ -170,9 +170,10 @@ I play video games and listen music in my spare time.
 | Search bar moved to the home page | 30m | Task | [Issue #767](https://github.com/bounswe/bounswe2022group1/issues/767) |
 | Favorite learning spaces added to the home page | 2h | Task | [Issue #772](https://github.com/bounswe/bounswe2022group1/issues/772) |
 | Search View related Bug is fixed | 30m | Task | [Issue #773](https://github.com/bounswe/bounswe2022group1/issues/773) |
-| Learning Space List: More information displayed | 1h | Task | [Issue #774](https://github.com/bounswe/bounswe2022group1/issues/774) |
+| Learning Space List: More information displayed | 2h | Task | [Issue #774](https://github.com/bounswe/bounswe2022group1/issues/774) |
 | Favorite learning Spaces API connection is completed | 1h | Task | [Issue #778](https://github.com/bounswe/bounswe2022group1/issues/778) |
 | Reviewed Omer's Note related API connections | 10m | Review | [PR #776](https://github.com/bounswe/bounswe2022group1/pull/776) |
+| Resources of Fav. Learning Spaces are listed on the home page | 3h | Task | [Issue #793](https://github.com/bounswe/bounswe2022group1/issues/793) |
 </details>
 
 # CMPE352 Weekly Assesments
