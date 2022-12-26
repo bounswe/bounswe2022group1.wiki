@@ -380,6 +380,8 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: AWS Account | 1h | Management | [821](https://github.com/bounswe/bounswe2022group1/issues/821) |
 | Backend: Cors problem | 3h | Management | [730](https://github.com/bounswe/bounswe2022group1/issues/730) |
 | Frontend: Sync with the Mobile team | 2h | Management | [823](https://github.com/bounswe/bounswe2022group1/issues/823) |
+| Frontend: Create a Learning Space Page| 3h | Code | [828](https://github.com/bounswe/bounswe2022group1/issues/828) |
+
 </ul>
 </details>
 </ul>
