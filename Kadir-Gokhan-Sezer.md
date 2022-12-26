@@ -376,11 +376,14 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Forgot Password | 3h | Code | [819](https://github.com/bounswe/bounswe2022group1/issues/819) |
 | Frontend: Font is changed | 3h | Code | [824](https://github.com/bounswe/bounswe2022group1/issues/824)|
 | Frontend: New Profile Page | 3h | Code | [825](https://github.com/bounswe/bounswe2022group1/issues/825)|
+| Frontend: For Deployment | 2h | Management | [830](https://github.com/bounswe/bounswe2022group1/issues/830) |
 | Frontend: Sync of the team | 2h | Management | [820](https://github.com/bounswe/bounswe2022group1/issues/820) |
 | Frontend: AWS Account | 1h | Management | [821](https://github.com/bounswe/bounswe2022group1/issues/821) |
 | Backend: Cors problem | 3h | Management | [730](https://github.com/bounswe/bounswe2022group1/issues/730) |
 | Frontend: Sync with the Mobile team | 2h | Management | [823](https://github.com/bounswe/bounswe2022group1/issues/823) |
 | Frontend: Create a Learning Space Page| 3h | Code | [828](https://github.com/bounswe/bounswe2022group1/issues/828) |
+
+
 
 </ul>
 </details>
