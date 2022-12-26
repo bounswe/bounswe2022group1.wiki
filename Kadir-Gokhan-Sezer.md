@@ -387,6 +387,8 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Last Meeting | 2h | Management | [855](https://github.com/bounswe/bounswe2022group1/issues/855) |
 | Backend dev test bugfix | 1h | Review | [856]( https://github.com/bounswe/bounswe2022group1/pull/856) |
 | Frontend-Kadir -> Frontend: Homepage, Profile  | 1h | PR | [857]( https://github.com/bounswe/bounswe2022group1/pull/857) |
+| Unittests: content edit, fav, unfav user from id | 1h | Review | [858]( https://github.com/bounswe/bounswe2022group1/pull/858) |
+
 
 
 
