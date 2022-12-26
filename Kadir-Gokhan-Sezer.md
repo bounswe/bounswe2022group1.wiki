@@ -371,14 +371,15 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Homepage and Resource Page are Merged | 3h | Code | [750](https://github.com/bounswe/bounswe2022group1/issues/750) |
 | Frontend: Solving @ecesrkn problems | 1d | Code | [Link](https://github.com/bounswe/bounswe2022group1/commit/f45b76ef4904a187162095176383de7bbd76927f) |
 | Meeting with the Frontend team for sync | 3h | Management |  |
-| Frontend: Forgot Password| 3h | Code | [819](https://github.com/bounswe/bounswe2022group1/issues/819) |
-Frontend: Sync of the team
+| Frontend: Forgot Password | 3h | Code | [819](https://github.com/bounswe/bounswe2022group1/issues/819) |
+| Frontend: Sync of the team | 2h | Management | [820](https://github.com/bounswe/bounswe2022group1/issues/820) |
+| Frontend: AWS Account | 1h | Management | [821](https://github.com/bounswe/bounswe2022group1/issues/821) |
+| Frontend: Home Button | 3h | Code | [822](https://github.com/bounswe/bounswe2022group1/issues/822) |
+| Backend: Cors problem | 3h | Management | [730](https://github.com/bounswe/bounswe2022group1/issues/730) |
+| Frontend: Sync with the Mobile team | 2h | Management | [823](https://github.com/bounswe/bounswe2022group1/issues/823) |
+| Frontend: Font is changed | 3h | Code | [824](https://github.com/bounswe/bounswe2022group1/issues/824) 
 
-
-| Frontend: Forgot Password| 3h | Code | [819](https://github.com/bounswe/bounswe2022group1/issues/819) |
-| Frontend: Forgot Password| 3h | Code | [819](https://github.com/bounswe/bounswe2022group1/issues/819) |
-| Frontend: Forgot Password| 3h | Code | [819](https://github.com/bounswe/bounswe2022group1/issues/819) |
-| Frontend: Forgot Password| 3h | Code | [819](https://github.com/bounswe/bounswe2022group1/issues/819) |
+|
 </ul>
 </details>
 </ul>
