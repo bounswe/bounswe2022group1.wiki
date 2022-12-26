@@ -197,6 +197,7 @@ I play video games and listen music in my spare time.
 | Reviewed Omer's Issue#810| 20m | Review | [Issue #810](https://github.com/bounswe/bounswe2022group1/issues/810) |
 | Reviewed Omer's up-down vote functionality | 15m | Review | [PR #809](https://github.com/bounswe/bounswe2022group1/pull/809) |
 | Empty notes related Bug fixed | 30m | Task | [Issue #811](https://github.com/bounswe/bounswe2022group1/issues/811) |
+| Profile page is implemented | 2m | Task | [Issue #841](https://github.com/bounswe/bounswe2022group1/issues/841) |
 </details>
 
 # CMPE352 Weekly Assesments
