@@ -41,6 +41,18 @@ I am a senior computer engineering student at Boğaziçi University.
   |Takin Notes Feature [#744](https://github.com/bounswe/bounswe2022group1/issues/744)|2.5h|Code|
   |Edit learning space model fields as required by frontend and mobile team [#742](https://github.com/bounswe/bounswe2022group1/issues/742) |2h|Code|
   |Reviewing Ege's PR [PR# 756](https://github.com/bounswe/bounswe2022group1/pull/756)|3m|Review|
+  |Edit note feature is created. Patch method is implemented in noteAPIview [#770](https://github.com/bounswe/bounswe2022group1/pull/770) |30m| code|
+ |Get Method to get user id from username [#779](https://github.com/bounswe/bounswe2022group1/pull/779)|1.5h|Code|
+ |Connect Django project with env file [#789](https://github.com/bounswe/bounswe2022group1/pull/789)|2h|Code|
+ |Get method in getuseridAPIView was missing so I fixed it [#790](https://github.com/bounswe/bounswe2022group1/pull/790)|30m|Code|
+ |Profile image filed was an ImageFiled but mobile team requested it as TextField [#791](https://github.com/bounswe/bounswe2022group1/pull/791)|20m|Code|
+ |Patch method to update profile is implemented [#838](https://github.com/bounswe/bounswe2022group1/pull/838)|45m|Code|
+ |Unit tests for profile page, taking notes feature and getting user id [#849](https://github.com/bounswe/bounswe2022group1/pull/849)|2.5h|Code|
+ |Unit test for profileApiView patch method is implemented. [#860](https://github.com/bounswe/bounswe2022group1/pull/860)|30m|Code|
+ |Reviewing Ege's PR [PR #853](https://github.com/bounswe/bounswe2022group1/pull/853)|5m|Review|
+ |Reviewing Ege's PR [PR #858](https://github.com/bounswe/bounswe2022group1/pull/858)|3m|Review|
+ |Reviewing Ege's PR [PR #861](https://github.com/bounswe/bounswe2022group1/pull/861)|2m|Review|
+
 
 
 </details>
