@@ -384,6 +384,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Create a Learning Space Page| 3h | Code | [828](https://github.com/bounswe/bounswe2022group1/issues/828) |
 | empty url fields are replaced with non-empty string | 1h | Review | [852]( https://github.com/bounswe/bounswe2022group1/pull/852) |
 | Home Page Favorite Learning Spaces | 1h | Review | [848]( https://github.com/bounswe/bounswe2022group1/pull/848) |
+| Frontend: Last Meeting | 2h | Management | [855](https://github.com/bounswe/bounswe2022group1/issues/855) |
 
 
 </ul>
