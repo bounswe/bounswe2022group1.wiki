@@ -53,6 +53,10 @@ I am a senior computer engineering student at Boğaziçi University.
  |Reviewing Ege's PR [PR #858](https://github.com/bounswe/bounswe2022group1/pull/858)|3m|Review|
  |Reviewing Ege's PR [PR #861](https://github.com/bounswe/bounswe2022group1/pull/861)|2m|Review|
  |Update API documentation With New Features [#844](https://github.com/bounswe/bounswe2022group1/issues/844)|1h|Documentation|
+ |Reviewing Ege's Issue [#836](https://github.com/bounswe/bounswe2022group1/issues/836)|5m|Review|
+ |Reviewing Ege's Issue [#840](https://github.com/bounswe/bounswe2022group1/issues/840)|5m|Review|
+ |Reviewing Ege's Issue [#851](https://github.com/bounswe/bounswe2022group1/issues/851)|5m|Review|
+ |Reviewing Ege's Issue [#839](https://github.com/bounswe/bounswe2022group1/issues/839)|10m|Review|
 
 
 
