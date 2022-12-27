@@ -201,6 +201,7 @@ I play video games and listen music in my spare time.
 | Reviewed Omer's push to master branch | 30m | Review | [PR #843](https://github.com/bounswe/bounswe2022group1/pull/843) |
 | Home page empty favorite learning spaces design | 30m | Task | [Issue #847](https://github.com/bounswe/bounswe2022group1/issues/847) |
 | Learning space menu is favorite bug fix | 30m | Task | [Issue #865](https://github.com/bounswe/bounswe2022group1/issues/865) |
+| Trying to implement W3C Annotations, but failed | Too much time | Task | [Issue #876](https://github.com/bounswe/bounswe2022group1/issues/876) |
 </details>
 
 # CMPE352 Weekly Assesments
