@@ -389,8 +389,7 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend-Kadir -> Frontend: Homepage, Profile  | 1h | PR | [857]( https://github.com/bounswe/bounswe2022group1/pull/857) |
 | Unittests: content edit, fav, unfav user from id | 1h | Review | [858]( https://github.com/bounswe/bounswe2022group1/pull/858) |
 | Frontend-kadir -> Frontend  | 1h | PR | [867]( https://github.com/bounswe/bounswe2022group1/pull/867) |
-
-
+| Instructions of Frontend App Dependencies Updated | 1h | Review | [889](https://github.com/bounswe/bounswe2022group1/pull/889) |
 
 </ul>
 </details>
