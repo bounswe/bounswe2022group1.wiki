@@ -4,7 +4,7 @@
 
 I'm a student at Computer Engineering Department of Bogazici University.
 
-You can use omer.ozdemir1@boun.edu.tr for contact.
+You can use omer.ozdemir86@hotmail.com for contact.
 
 [Github Account: omerozdemir1 ](https://github.com/omerozdemir1)
 
