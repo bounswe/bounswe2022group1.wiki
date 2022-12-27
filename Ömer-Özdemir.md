@@ -421,4 +421,5 @@ Week12: [Review of Osman's PR#842](https://github.com/bounswe/bounswe2022group1/
 Week12: [Adding learning space of of my interest](https://github.com/bounswe/bounswe2022group1/issues/859)<br>
 Week12: [Studying for final customer milestone](https://github.com/bounswe/bounswe2022group1/issues/862)<br>
 Week12: [Reviewing Android app for bugs](https://github.com/bounswe/bounswe2022group1/issues/863)<br>
-Week12: [Review of Osman's PR#864](https://github.com/bounswe/bounswe2022group1/pull/864)
+Week12: [Review of Osman's PR#864](https://github.com/bounswe/bounswe2022group1/pull/864)<br>
+Week12: [Deliverables for Milestone3](https://github.com/bounswe/bounswe2022group1/pull/843)
