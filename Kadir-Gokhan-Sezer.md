@@ -398,6 +398,8 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: Profile Page | 1h | Code | [900](https://github.com/bounswe/bounswe2022group1/issues/900) |
 | Frontend: Forgot Password | 1h | Code | [902](https://github.com/bounswe/bounswe2022group1/issues/902) |
 | Frontend: Mock Data | 3h | Mock Data | [906](https://github.com/bounswe/bounswe2022group1/issues/906) |
+| Frontend: Last Sync | 1h | Mock Data | [9040](https://github.com/bounswe/bounswe2022group1/issues/940) |
+
 
 </ul>
 </details>
