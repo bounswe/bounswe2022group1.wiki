@@ -395,9 +395,9 @@ When it comes to talk about the interests, if you call me in the time between Se
 | Frontend: CI&CD | 1h | Technology | [898](https://github.com/bounswe/bounswe2022group1/issues/898) |
 | Currently, a user can see all notes, but a user can only see his/her own note. I fixed this bug | 1h | PR | [869]( https://github.com/bounswe/bounswe2022group1/pull/869) |
 | Frontend -> Master  | 1h | PR | [899]( https://github.com/bounswe/bounswe2022group1/pull/899) |
-
-
-
+| Frontend: Profile Page | 1h | Code | [900](https://github.com/bounswe/bounswe2022group1/issues/900) |
+| Frontend: Forgot Password | 1h | Code | [902](https://github.com/bounswe/bounswe2022group1/issues/902) |
+| Frontend: Mock Data | 3h | Mock Data | [906](https://github.com/bounswe/bounswe2022group1/issues/906) |
 
 </ul>
 </details>
