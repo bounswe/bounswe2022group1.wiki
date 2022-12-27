@@ -385,20 +385,22 @@ When it comes to talk about the interests, if you call me in the time between Se
 | empty url fields are replaced with non-empty string | 1h | Review | [852]( https://github.com/bounswe/bounswe2022group1/pull/852) |
 | Home Page Favorite Learning Spaces | 1h | Review | [848]( https://github.com/bounswe/bounswe2022group1/pull/848) |
 | Frontend: Last Meeting | 2h | Management | [855](https://github.com/bounswe/bounswe2022group1/issues/855) |
-| Backend dev test bugfix | 1h | Review | [856]( https://github.com/bounswe/bounswe2022group1/pull/856) |
-| Frontend-Kadir -> Frontend: Homepage, Profile  | 1h | PR | [857]( https://github.com/bounswe/bounswe2022group1/pull/857) |
-| Unittests: content edit, fav, unfav user from id | 1h | Review | [858]( https://github.com/bounswe/bounswe2022group1/pull/858) |
-| Frontend-kadir -> Frontend  | 1h | PR | [867]( https://github.com/bounswe/bounswe2022group1/pull/867) |
+| Backend dev test bugfix | 1h | Review-DevOps | [856]( https://github.com/bounswe/bounswe2022group1/pull/856) |
+| Frontend-Kadir -> Frontend: Homepage, Profile  | 1h | PR-DevOps | [857]( https://github.com/bounswe/bounswe2022group1/pull/857) |
+| Unittests: content edit, fav, unfav user from id | 1h | Review-DevOps | [858]( https://github.com/bounswe/bounswe2022group1/pull/858) |
+| Frontend-kadir -> Frontend  | 1h | PR-DevOps | [867]( https://github.com/bounswe/bounswe2022group1/pull/867) |
 | Instructions of Frontend App Dependencies Updated | 1h | Review | [889](https://github.com/bounswe/bounswe2022group1/pull/889) |
 | Frontend: Mock Data | 3h | Mock Data | [896](https://github.com/bounswe/bounswe2022group1/issues/896) |
-| Frontend: DockerHub | 1h | Technology | [897](https://github.com/bounswe/bounswe2022group1/issues/897) |
-| Frontend: CI&CD | 1h | Technology | [898](https://github.com/bounswe/bounswe2022group1/issues/898) |
+| Frontend: DockerHub | 1h | DevOps | [897](https://github.com/bounswe/bounswe2022group1/issues/897) |
+| Frontend: CI&CD | 1h | DevOps | [898](https://github.com/bounswe/bounswe2022group1/issues/898) |
 | Currently, a user can see all notes, but a user can only see his/her own note. I fixed this bug | 1h | PR | [869]( https://github.com/bounswe/bounswe2022group1/pull/869) |
-| Frontend -> Master  | 1h | PR | [899]( https://github.com/bounswe/bounswe2022group1/pull/899) |
+| Frontend -> Master  | 1h | PR-DevOps | [899]( https://github.com/bounswe/bounswe2022group1/pull/899) |
 | Frontend: Profile Page | 1h | Code | [900](https://github.com/bounswe/bounswe2022group1/issues/900) |
 | Frontend: Forgot Password | 1h | Code | [902](https://github.com/bounswe/bounswe2022group1/issues/902) |
 | Frontend: Mock Data | 3h | Mock Data | [906](https://github.com/bounswe/bounswe2022group1/issues/906) |
-| Frontend: Last Sync | 1h | Mock Data | [9040](https://github.com/bounswe/bounswe2022group1/issues/940) |
+| Frontend: Last Sync | 1h | Mock Data | [940](https://github.com/bounswe/bounswe2022group1/issues/940) |
+| Frontend: Mock Data | 1h | Mock Data | [936](https://github.com/bounswe/bounswe2022group1/issues/936) |
+| Frontend: Deployment of the final version | 1d | DevOps | [945](https://github.com/bounswe/bounswe2022group1/issues/945) |
 
 
 </ul>
