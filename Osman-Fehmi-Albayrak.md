@@ -202,6 +202,7 @@ I play video games and listen music in my spare time.
 | Home page empty favorite learning spaces design | 30m | Task | [Issue #847](https://github.com/bounswe/bounswe2022group1/issues/847) |
 | Learning space menu is favorite bug fix | 30m | Task | [Issue #865](https://github.com/bounswe/bounswe2022group1/issues/865) |
 | Trying to implement W3C Annotations, but failed | Too much time | Task | [Issue #876](https://github.com/bounswe/bounswe2022group1/issues/876) |
+| Creating mock data for the Milestone 3 | 2h | Task | [Issue #924](https://github.com/bounswe/bounswe2022group1/issues/924) |
 </details>
 
 # CMPE352 Weekly Assesments
