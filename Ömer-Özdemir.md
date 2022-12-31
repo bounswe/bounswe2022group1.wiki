@@ -422,4 +422,7 @@ Week12: [Adding learning space of of my interest](https://github.com/bounswe/bou
 Week12: [Studying for final customer milestone](https://github.com/bounswe/bounswe2022group1/issues/862)<br>
 Week12: [Reviewing Android app for bugs](https://github.com/bounswe/bounswe2022group1/issues/863)<br>
 Week12: [Review of Osman's PR#864](https://github.com/bounswe/bounswe2022group1/pull/864)<br>
-Week12: [Deliverables for Milestone3](https://github.com/bounswe/bounswe2022group1/pull/843)
+Week12: [Deliverables for Milestone3](https://github.com/bounswe/bounswe2022group1/pull/843)<br>
+Week12: [Review of Osman's Issue#841](https://github.com/bounswe/bounswe2022group1/issues/841)<br>
+Week12: [Review of Osman's Issue#847](https://github.com/bounswe/bounswe2022group1/issues/847)<br>
+Week12: [Review of Osman's Issue#865](https://github.com/bounswe/bounswe2022group1/issues/865)<br>
