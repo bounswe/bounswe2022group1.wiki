@@ -376,8 +376,8 @@ I was in active communication with other teams and implemented the necessary end
 * Everything related to sign-in and sign-up
 * Everything related to profile page except uploading image
 * Everything related to management of Android app
-* Reviewing Osman's work and giving feedback.
-* Reviewing Osman's work and fixing bugs.
+* Reviewing Team member's work and giving feedback.
+* Reviewing Team member's work and fixing bugs their bugs.
 * Studying and Presenting Android app in Customer Demos.
 
 
