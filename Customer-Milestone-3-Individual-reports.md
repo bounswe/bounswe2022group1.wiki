@@ -818,41 +818,45 @@ I have carried out online support to both the frontend and android teams in usin
 * I was resposible for Mockup & Scenarios for this term.
 * I have changed the requirements according to changes on the project as we go on with the project.
 * I have reviewed and changed necessary UML sequence diagrams.
-* I was responsible for documenting the changes on requirements for milestone 2.
-* I was responsible for setting the APK icon on android team.
+* I was responsible for documenting the changes on requirements for milestone 3.
+* I was responsible for changing the APK icon on android team.
+* I was responsible for adding navigation bar to change password page.
+* I was responsible for adding navigation bar to profile page.
+* I was responsible for adding new resources for presentation (20 of them).
+* I was in charge of code reviews for this milestone, approving pull requests etc...
+* I did background, text colouring for some pages.
 
 **Main Contributions:** 
 
-I took on being a part of Android team on the first meeting, I have played an active role on duty assignments throughout the project. I have started with the main page implementation and design, i have put on the necessary buttons and images. I have then worked on profile page which we access through main page. I have implemented and designed see profile page and edit profile change. I then worked on endpoint and database connection for these pages. I set the APK icon on Android APP. In the end i took notes on the milestone presentation for further improvements. I have wrote the requirement changes progress for this milestone 2.
+I took on being a part of Android team on the first meeting, I have played an active role on duty assignments throughout the project. I have started with the main page implementation and design, i have changed or improved the necessary buttons or images. I have then worked on profile page and fixed some bugs which we access through main page. I have implemented new features and designed see profile page and edit profile change. I then worked on endpoint and database connection for these pages. I set the new APK icon on Android APP. I have wrote the requirement changes progress for this milestone 3 group report.
 
 #### a. Code Related Significant Issues:
 
-* [profile page creation, functionality - Android #553](https://github.com/bounswe/bounswe2022group1/issues/553)
-* [Adding profile creation page for new users. #575](https://github.com/bounswe/bounswe2022group1/issues/575)
-* [Create - Edit Profile Page - Android #594](https://github.com/bounswe/bounswe2022group1/issues/594)
-* [Android Team - Milestone 2 Coding Part Finished #600](https://github.com/bounswe/bounswe2022group1/issues/600)
-* [Profile Page - Image POST API / Android #604](https://github.com/bounswe/bounswe2022group1/issues/604)
-* [APK Icon Set - Android #630](https://github.com/bounswe/bounswe2022group1/issues/630)
-
+* [Implementation and Editing Action Bar #707](https://github.com/bounswe/bounswe2022group1/issues/707)
+* [App Icon Changed - Android #877](https://github.com/bounswe/bounswe2022group1/issues/877)
+* [Added navigation bar to Change Password - Android #892](https://github.com/bounswe/bounswe2022group1/issues/892)
+* [Added navigation bar to Create Profile #893](https://github.com/bounswe/bounswe2022group1/issues/893)
+* Bugfix - Android #918](https://github.com/bounswe/bounswe2022group1/issues/918)
 
 #### a. Management Related Significant Issues:
 
-* [Customer Meeting Evaluation - Android Team #503](https://github.com/bounswe/bounswe2022group1/issues/503)
-* [Android Team Meeting #515](https://github.com/bounswe/bounswe2022group1/issues/515)
-* [Updating requirements to match current project plan - Android #585](https://github.com/bounswe/bounswe2022group1/issues/585)
-* [Profile Page Endpoints Change Proposal - Android #573](https://github.com/bounswe/bounswe2022group1/issues/572)
-* [Milestone 2 Tag #586](https://github.com/bounswe/bounswe2022group1/issues/586)
-* [Work Distribution - Android #587](https://github.com/bounswe/bounswe2022group1/issues/587)
-* [Requirement changes progress #647](https://github.com/bounswe/bounswe2022group1/issues/647)
+* [Navigation Bar on All Pages - Android #769](https://github.com/bounswe/bounswe2022group1/issues/769)
+* [Changing Budemi APK icon - Android #796](https://github.com/bounswe/bounswe2022group1/issues/796)
+* [Need to Add Navigation to Other Pages - Android #891](https://github.com/bounswe/bounswe2022group1/issues/891)
+* [Mock Data and Rehearsal for Milestone 3 - Android #920](https://github.com/bounswe/bounswe2022group1/issues/920)
+* [Adding resources for learning space Python #931](https://github.com/bounswe/bounswe2022group1/issues/931)
 
 **Pull Requests:**
 
-* [profile Changes - Android #545](https://github.com/bounswe/bounswe2022group1/pull/545)
-* [Android dev ahmet, profile page changes #599](https://github.com/bounswe/bounswe2022group1/pull/599)
+* [Android main #884](https://github.com/bounswe/bounswe2022group1/pull/884)
+* [navigation bar added to change password #888](https://github.com/bounswe/bounswe2022group1/pull/888)
+* [navigation bar added to create profile #894](https://github.com/bounswe/bounswe2022group1/pull/894)
+* [deleted android w/ omer #911](https://github.com/bounswe/bounswe2022group1/pull/911)
+* [Android main #886](https://github.com/bounswe/bounswe2022group1/pull/886)
 
 **Unit Tests:**
 
-* We have no unit tests implemented on android team due to it being not necessary.
+* We have no unit tests implemented on android team due to backend team already implementing them for api's and android team used human interactions to test possible edges.
 
 **Additional Information:** 
 
