@@ -1,5 +1,5 @@
 # Who am I?
-I am a 3rd grade computer engineering student from Bogazici University / Istanbul. I will be adding what i am doing for Cmpe352 courses to this wiki regularly.
+I am a 4th grade computer engineering student from Bogazici University / Istanbul. I will be adding what i am doing for Cmpe352 courses to this wiki regularly.
 # What am i interested in, would like to do in the future?
 I am interested in machine learning / deep learning and would like to use these specialities in my data analysis career.
 # What do i do in my free time?
@@ -299,5 +299,33 @@ Holiday
 
 ### Weekly Effort:
 * Attended P.S and Lecture.
+
+</details>
+
+<details>
+<summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Lecture and P.S | 4h | Meeting |
+| Coding and Management for Android Team. | 8h | Review |
+
+### Weekly Effort:
+* Attended team meeting and subgroup android meeting.
+
+</details>
+
+<details>
+<summary>Week 11</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Lecture and P.S | 4h | Meeting |
+| Finished and presented the final project as android team. | 8h | Review |
+
+### Weekly Effort:
+* Finished the project only final milestone report remains.
 
 </details>
