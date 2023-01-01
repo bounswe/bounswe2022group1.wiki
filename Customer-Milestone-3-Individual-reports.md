@@ -363,6 +363,11 @@ I was in active communication with other teams and implemented the necessary end
 * I was responsible for design and implementation of sign-up page
 * I introduced model-service-view pattern into our android repository.
 * I introduced retrofit library into our android repository.
+* I introduced new button design into our android repository.
+* I introduced new font styles into our android repository.
+* I changed all fonts in Android app to new ones mentioned just above
+* I was responsible for adding mock resource for the presentation
+* I was responsible for creating mock learning spaces for the presentation
 
 **Main Contributions:** 
 * I have implemented Learning Space Stage 2,3, listing all learning spaces and reset password api infrastructure for Android.
