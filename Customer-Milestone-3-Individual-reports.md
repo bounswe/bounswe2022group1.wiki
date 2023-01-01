@@ -836,7 +836,7 @@ I took on being a part of Android team on the first meeting, I have played an ac
 * [App Icon Changed - Android #877](https://github.com/bounswe/bounswe2022group1/issues/877)
 * [Added navigation bar to Change Password - Android #892](https://github.com/bounswe/bounswe2022group1/issues/892)
 * [Added navigation bar to Create Profile #893](https://github.com/bounswe/bounswe2022group1/issues/893)
-* Bugfix - Android #918](https://github.com/bounswe/bounswe2022group1/issues/918)
+* [Bugfix - Android #918](https://github.com/bounswe/bounswe2022group1/issues/918)
 
 #### a. Management Related Significant Issues:
 
