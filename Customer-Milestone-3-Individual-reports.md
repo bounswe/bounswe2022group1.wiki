@@ -502,7 +502,7 @@ I was in active communication with other teams and implemented the necessary end
 * Design of second phase of learning space: https://github.com/bounswe/bounswe2022group1/issues/520
 * Reviewing Osman's Work (The navigation bar): https://github.com/bounswe/bounswe2022group1/issues/519
 
-###Milestone 3
+### Milestone 3
 Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bounswe2022group1/issues/650)<br>
 Week10: [Introducing Jetpack library for Android app ](https://github.com/bounswe/bounswe2022group1/issues/652)<br>
 Week10: [New Button design and some configuration changes](https://github.com/bounswe/bounswe2022group1/issues/690)<br>
