@@ -524,38 +524,137 @@ I was in active communication with other teams and implemented the necessary end
 
 </details>
 
+
 <details>
-<summary>Kamil KORKUT</summary>
+<summary>Kamil Korkut</summary>
 
 **Member:** Kamil Korkut, Group 1, Front-end Team, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Kamil-Korkut)
 
-**Responsibilities:** 
+### Responsibilities:
+**Milestone 1**
+* I was responsible for implementing form validations for sign-in and sign-up pages.
+* I was responsible for designing and implementing the forgot password page.
+* I was responsible for reviewing issues.
+
+**Milestone 2**
 * I was responsible for implementing the dropdown menu for adding content on the learning space page, and connecting it to the add content api.
 * I was responsible for implementing the join button on the learning space page, and connecting it to the enroll api.
 * I was responsible for reviewing issues of the team members.
 
-**Main Contributions:** 
+**Final Milestone**
+* I was responsible for creating the learning space page.
+* I was responsible for connecting learning space page to the learning space api.
+* I was responsible for displaying learning space name on the learning space page.
+* I was responsible for displaying learning space create date on the learning space page.
+* I was responsible for displaying learning space tag on the learning space page.
+* I was responsible for displaying learning space description on the learning space page.
+* I was responsible for displaying learning space members as a list on the learning space page.
+* I was responsible for adding an add resource button on the learning space page.
+* I was responsible for creating the add resource page.
+* I was responsible for implementing a markdown editor in the resource page.
+* I was responsible for connecting add resource page to the add resource api.
+* I was responsible for adding a join button on the learning space page.
+* I was responsible for connecting join button to the join learning space api.
+* I was responsible for adding a favorite button on the learning space page.
+* I was responsible for connecting favorite button to the favorite learning space api.
+* I was responsible for adding an unfavorite button on the learning space page.
+* I was responsible for connecting unfavorite button to the unfavorite learning space api.
+* I was responsible for implementing a logic to display the favorite button if current user is not favorited the learning space, and to display the unfavorite button if current user is favorited the learning space.
+* I was responsible for reviewing my friends’ issues.
+
+
+
+### Main Contributions:
+**Milestone 1**
+* I have implemented form validations to sing-in and sign-up pages.
+* I have designed and implemented the forgot password page.
+* I have reviewed some issues.
+
+**Milestone 2**
 * I have implemented the add content dropdown menu on the learning space page.
 * I have implemented the join button and its functionality.
 * I have attended some of the front-end team meetings.
 * I have reviewed some of the issues of the team members.
 
-#### a. Code Related Significant Issues:
+**Final Milestone**
+* I have implemented the learning space page.
+* I have implemented connecting learning space page to the learning space api.
+* I have implemented displaying learning space name on the learning space page.
+* I have implemented displaying learning space create date on the learning space page.
+* I have implemented displaying learning space tag on the learning space page.
+* I have implemented displaying learning space description on the learning space page.
+* I have implemented displaying learning space members as a list on the learning space page.
+* I have implemented an add resource button on the learning space page.
+* I have implemented the add resource page.
+* I have implemented a markdown editor in the resource page.
+* I have implemented connecting add resource page to the add resource api.
+* I have implemented a join button on the learning space page.
+* I have implemented connecting join button to the join learning space api.
+* I have implemented a favorite button on the learning space page.
+* I have implemented connecting favorite button to the favorite learning space api.
+* I have implemented an unfavorite button on the learning space page.
+* I have implemented connecting unfavorite button to the unfavorite learning space api.
+* I have implemented a logic to display the favorite button if current user is not favorited the learning space, and to display the unfavorite button if current user is favorited the learning space.
+* I have reviewed my friends’ issues.
+
+
+### Code Related Significant Issues:
+**Milestone 1**
+* Frontend: Form Validation: [#396](https://github.com/bounswe/bounswe2022group1/issues/396)
+* Frontend: Creating Forgot Password Page: [#399](https://github.com/bounswe/bounswe2022group1/issues/399)
+
+**Milestone 2**
 * Learning Space Detail Page Design [#530](https://github.com/bounswe/bounswe2022group1/issues/530)
 * Frontend - Add content and Join [#563](https://github.com/bounswe/bounswe2022group1/issues/563)
 * Frontend: Connecting the join button to the enroll api [#611](https://github.com/bounswe/bounswe2022group1/issues/611)
 * Frontend: Add Content Dropdown Popup [#631](https://github.com/bounswe/bounswe2022group1/issues/631)
 
+**Final Milestone**
+* Missing tasks of milestone 2 [#683](https://github.com/bounswe/bounswe2022group1/issues/683)
+* Frontend: Add content functionality [#687](https://github.com/bounswe/bounswe2022group1/issues/687)
+* Frontend: Changing "content" to "resource" on the learning space page [#723](https://github.com/bounswe/bounswe2022group1/issues/723)
+* Frontend: Displaying Members on the Learning Space Page [#724](https://github.com/bounswe/bounswe2022group1/issues/724)
+* Frontend: Change Add Resource Functionality [#725](https://github.com/bounswe/bounswe2022group1/issues/725)
+* Frontend: Add Markdown Resource [#751](https://github.com/bounswe/bounswe2022group1/issues/751)
+* Frontend: Add Favorite and Unfavorite Functionalities [#792](https://github.com/bounswe/bounswe2022group1/issues/792)
+* Frontend: Display all LS info [#831](https://github.com/bounswe/bounswe2022group1/issues/831)
 
-#### a. Management Related Significant Issues:
+
+
+### Management Related Significant Issues:
+**Milestone 1**
+* Updating Personal Wiki Page [#310](https://github.com/bounswe/bounswe2022group1/issues/310)
+* Kamil Korkut - Individual Contribution Report [#461](https://github.com/bounswe/bounswe2022group1/issues/461)
+
+**Milestone 2**
 * Editing my part of the individual report [#662](https://github.com/bounswe/bounswe2022group1/issues/662)
 * Reviewed: [#530](https://github.com/bounswe/bounswe2022group1/issues/530), [PR#327](https://github.com/bounswe/bounswe2022group1/issues/327)
 
+**Final Milestone**
+* Meeting with Kamil to Shape Our Roadmap [#682](https://github.com/bounswe/bounswe2022group1/issues/682)
 
-**Pull Requests:**
+
+### Pull Requests:
+**Milestone 1**
+* React authentication page [PR #395](https://github.com/bounswe/bounswe2022group1/pull/395)
+
+**Milestone 2**
 * adding addcontent dropdown and join button [PR #612](https://github.com/bounswe/bounswe2022group1/pull/612)
 
+**Final Milestone**
+* learning space page is added [PR #684](https://github.com/bounswe/bounswe2022group1/pull/684)
+* add content functionality is added [PR #686](https://github.com/bounswe/bounswe2022group1/pull/686)
+* resource functionality and displaying members on learning space improved [PR #726](https://github.com/bounswe/bounswe2022group1/pull/726)
+* delete .next folder and update next.config [PR #833](https://github.com/bounswe/bounswe2022group1/pull/833)
+* add description display [PR #914](https://github.com/bounswe/bounswe2022group1/pull/914)
+
+
+### Unit Tests:
+We did not written any unit test.
+
+
 </details>
+
 
 <details>
 <summary>Ömer ÖZDEMİR</summary>
