@@ -330,10 +330,18 @@ I was in active communication with other teams and implemented the necessary end
   * I was responsible for changing the design when user enrolls in Learning Space 2.
   * I was responsible for changing the design when user leaves Learning Space 2.
 * I was responsible for everything related to Learning Space 3 (The resource page)
-  * I was responsible for listing the content in Learning Space Stage 3.
-  * I was responsible for listing all discussion in Learning Space Stage 3.
-  * I was responsible for posting discussion in Learning Space Stage 3.
-
+  * I was reponsible for supporting markdown text in resource page.
+  * I was responsible for design of bottom sheet layout in Learning Space 3.
+  * I was responsible for implementation of bottom sheet layout in Learning Space 3.
+  * I was responsible for showing the owner of content at the bottom in Learning Space 3.
+  * I was responsible for showing the number of up votes in bottom sheet layout in Learning Space 3.
+  * I was responsible for finding icon, text, clicking on functionality of notes in Learning Space 3.
+  * I was responsible for finding icon,text, clicking on functionality of discussion in Learning Space 3.
+    * I was responsible for showing the discussions held in Learning Space 3.
+  * I was responsible for finding icon,text, clicking on functionality of edit for note in Learning Space 3.
+  * I was responsible for finding icon,text, clicking on functionality of edit for resource in Learning Space 3.
+  * I was responsible for finding icon,text,clicking on functionality for up vote in Learning Space 3.
+  * I was responsible for finding icon,text,clicking on functionality for down vote in Learning Space 3.
 
 **Main Contributions:** 
 * I have implemented Learning Space Stage 2,3, listing all learning spaces and reset password api infrastructure for Android.
