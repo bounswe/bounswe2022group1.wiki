@@ -334,10 +334,11 @@ I was in active communication with other teams and implemented the necessary end
   * I was responsible for design of bottom sheet layout in Learning Space 3.
   * I was responsible for implementation of bottom sheet layout in Learning Space 3.
   * I was responsible for showing the owner of content at the bottom in Learning Space 3.
+  * I was responsible for showing say something at discussion part in Learning Space 3.
+  * I was responsible for finding icon,text,clicking on functionality of read in Learning Space 3.
   * I was responsible for showing the number of up votes in bottom sheet layout in Learning Space 3.
   * I was responsible for finding icon, text, clicking on functionality of notes in Learning Space 3.
   * I was responsible for finding icon,text, clicking on functionality of discussion in Learning Space 3.
-    * I was responsible for showing the discussions held in Learning Space 3.
   * I was responsible for finding icon,text, clicking on functionality of edit for note in Learning Space 3.
   * I was responsible for finding icon,text, clicking on functionality of edit for resource in Learning Space 3.
   * I was responsible for finding icon,text,clicking on functionality for up vote in Learning Space 3.
