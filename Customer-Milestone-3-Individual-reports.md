@@ -343,6 +343,19 @@ I was in active communication with other teams and implemented the necessary end
   * I was responsible for finding icon,text, clicking on functionality of edit for resource in Learning Space 3.
   * I was responsible for finding icon,text,clicking on functionality for up vote in Learning Space 3.
   * I was responsible for finding icon,text,clicking on functionality for down vote in Learning Space 3.
+* I was responsible for everything related to profile page except uploading image
+  * I was responsible for introducing new UI for profile page.
+  * I was responsible for showing the profile photo of the user.
+  * I was responsible for showing the user id of the user.
+  * I was responsible for showing the enrolled courses of the user.
+  * I was responsible for the clicking on functionality of enrolled courses of the user
+  * I was responsible for showing the e-mail of the user
+  * I was responsible for showing about me of the user
+  * I was responsible for icon,text,clicking on functionality of channge password and edit profile
+* I was responsible for introducing Marquee Text in home page.
+* I was responsible for fixing typos in Android.
+* I was responsible for design and implementation of sign-in page
+* I was responsible for design and implementation of sign-up page
 
 **Main Contributions:** 
 * I have implemented Learning Space Stage 2,3, listing all learning spaces and reset password api infrastructure for Android.
