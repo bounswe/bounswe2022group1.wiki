@@ -3,10 +3,117 @@
 
 **Member:** Osman Fehmi Albayrak, Group1, Android, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Osman-Fehmi-Albayrak)
 
-**Responsibilities:** I was assigned: Preparing a sidebar, a page for changing password, a list displaying learning spaces and creating learning space functionality for Android application. Other than these, I was responsible for reviewing other teammates works, issues, pull requests and helping them.
+**Responsibilities:** 
+<br>
 
-**Main Contributions:** I have created a sidebar for displaying main categories of learning spaces, namely: Art, Science, Math, Technology and Engineering. I implemented a page displays learning spaces according to the selected category from the sidebar. I added learning space create functionality to this page. Omer and I provided a structure about API requests authorization and parameters for following at the rest of the project. I made the API connection of previosly designed Change Password page. I prepared a page for resetting forgotten passwords and connected it to the Sign In page. I prepared a search page for learning spaces and directed users from the home page. I generated the APK of our application.
+*Milestone1*:
+<br>
+* I was responsible for reviewing and updating the Class Diagram of our application. 
+* I am in the android sub-group, therefore, I was responsible for implementation of the android app with my team. 
+* I prepared a project plan for the android team, kept track of it and updated through the development process. 
+* I was responsible for reviewing others issues and helping them.
+<br>
 
+*Milestone2*:
+<br>
+* I was responsible for implementing a sidebar
+* I was responsible for implementing a page for changing password
+* I was responsible for implementing a list displaying learning spaces 
+* I was responsible for implementing the creating learning space functionality
+* I was responsible for reviewing other teammates works, issues, pull requests and helping them.
+<br>
+
+*Final Milestone*:
+<br>
+* I was responsible for preparing a new UI/UX design for the app
+* I was responsible for redesigning our application according to the new UI design
+* I was responsible for improving our UI/UX design
+* I was responsible for determining the Final Milestone objectives
+* I was responsible for testing the android application
+* I was responsible for fixing if bugs occur
+* I was responsible for implementing annotations. 
+* I was responsible for preparing the home page
+* I was responsible for implementing a profile editing page
+* I was responsible for implementing image file upload API connections
+* I was responsible for creating mock data for the presentation
+* I was responsible for attending PSs and meetings. 
+* I was responsible for reviewing my teammates' works, helping their problems.
+* I was responsible for reviewing my teammates' issues and their pull requests.
+
+**Main Contributions:** 
+<br>
+
+*Milestone1*:
+<br>
+* I have created a Kotlin Project and pushed to our android branch. We followed that structure and updated it as needed.
+* I have implemented a swipe view for the team, so this component can be used in other pages.
+* Also implemented a Landing Page which gives general idea about fundamental features of our app.
+* I have reviewed and updated the UML Class Diagram of the app. Prepared a project plan for android team.
+<br>
+
+*Milestone2*:
+<br>
+* I have created a sidebar for displaying main categories of learning spaces
+* Determined main categories for learning spaces: Art, Science, Math, Technology and Engineering 
+* I implemented a page displays learning spaces according to the selected category from the sidebar
+* I added learning space create functionality to this page
+* Omer and I provided a structure about API requests authorization and parameters for following at the rest of the project*
+* I made the API connection of previosly designed Change Password page
+* I prepared a page for resetting forgotten passwords and connected it to the Sign In page
+* I prepared a search page for learning spaces and directed users from the home page
+* I generated the APK of our application.
+<br>
+
+*Final Milestone*:
+<br>
+* We chose our app's color palette with Mustafa
+* We designed the new UI/UX with Omer
+* Determined what are the objectives for the Final Milestone
+* Implemented a page for profile editing:
+    * I redesigned this page according to the new UI
+    * I added an icon for empty photo
+    * I implemented upload image functionality:
+        * Upon clicking upload image button an image picker shows up
+        * User selects image from their device
+        * Image is pulled to the applicaiton
+    * I made this icon selected image if there is one
+    * I added "x" button for deleting the selected image
+    * Converted the uploaded image into Base64 String format
+    * Requested endpoint update; changing image field type to a string
+    * After the update I connected the endpoint to our API call
+    * Returned user to the profile page
+* Updated learning space list page according to the new UI and new endpoints:
+    * Introduced the new card view to the learning spaces list
+    * Binded the card view to the list
+    * I specified learning space names, descriptions, created ats and owner fields on these cards
+    * Requested updating fields of the related endpoints from the backend team
+    * After the endpoint update I displayed information on related areas
+    * Since description field added to the learning space:
+        * I updated learning space create dialog by adding a description input field
+        * Updated the Learning Space create API call according to the new endpoint
+* Updated the sidebar according to the new UI and added couple of more functionalities to it:
+    * Budemi app logo was added to the top of it
+    * A line added for dividing logo and buttons
+    * Going to profile functionality moved here from the home page
+    * Signing out functionality moved here from the home page
+    * Sidebar's width is decreased since it was overlaping nearly the whole screen
+    * Made sidebar accessible from all pages
+* Prepared the home page: 
+    * Searchview moved to the homepage: 
+        * Its color updated according to the new color palette
+        * Upon clicking to the view user is directed to the search page
+    * A view for favorite learning spaces added:
+        * Cards designed for learning space list is used here
+        * Added an empty card for displaying if there are no fav. learning spaces
+        * Clicking functionality added: user is directed to the related learning space
+    * A view for fav. learning space's resources added:
+        * When user swipes favorite learning space on the list above resources are updated according to it
+        * Clicking to a resource sends user to the resource page
+        * Added empty resource view if there are no resources
+* Implemented the note editing functionality
+    * Made backend connections
+    * When user clicked to save button, the page is refreshed and new note is pulled from the backend
+* I created ~10 realistic posts for the presentation and software package:
 #### a. Code Related Significant Issues:
 * Initial implementation of the side bar: [Issue #517](https://github.com/bounswe/bounswe2022group1/issues/517)
 * Initial implementation of the list of Learning Spaces: [Issue #518](https://github.com/bounswe/bounswe2022group1/issues/518)
