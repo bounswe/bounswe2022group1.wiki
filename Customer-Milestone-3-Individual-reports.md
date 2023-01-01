@@ -382,19 +382,36 @@ I was in active communication with other teams and implemented the necessary end
 
 
 #### a. Code Related Significant Issues:
-Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bounswe2022group1/issues/650)<br>
-Week10: [Introducing Jetpack library for Android app ](https://github.com/bounswe/bounswe2022group1/issues/652)<br>
-Week10: [New Button design and some configuration changes](https://github.com/bounswe/bounswe2022group1/issues/690)<br>
-Week10: [Design improvement for Android](https://github.com/bounswe/bounswe2022group1/issues/692)<br>
-Week11: [Learning Space Resource and Members new design](https://github.com/bounswe/bounswe2022group1/issues/695)<br>
-Week11: [Learning Space Menu is created.](https://github.com/bounswe/bounswe2022group1/issues/694)<br>
-Week11: [Redesign of profile page](https://github.com/bounswe/bounswe2022group1/issues/705)<br>
-Week11: [Sign-in and Sign-up design changes are made](https://github.com/bounswe/bounswe2022group1/issues/706)<br>
-Week11: [Profile page enrolled learning spaces is seen](https://github.com/bounswe/bounswe2022group1/issues/713)<br>
-Week11: [Bug fix for sign-up and forgot-password pages](https://github.com/bounswe/bounswe2022group1/issues/715)<br>
-Week11: [Resource page new design is introduced. ](https://github.com/bounswe/bounswe2022group1/issues/716)<br>
-Week11: [Resource (Notes,Discussion,Resource,Edit) functionality is done ](https://github.com/bounswe/bounswe2022group1/issues/721)<br>
-Week12: [Resize of creating discussing post](https://github.com/bounswe/bounswe2022group1/issues/722)<br>
+Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bounswe2022group1/issues/650)
+Week10: [Introducing Jetpack library for Android app ](https://github.com/bounswe/bounswe2022group1/issues/652)
+Week10: [New Button design and some configuration changes](https://github.com/bounswe/bounswe2022group1/issues/690)
+Week10: [Design improvement for Android](https://github.com/bounswe/bounswe2022group1/issues/692)
+Week11: [Learning Space Resource and Members new design](https://github.com/bounswe/bounswe2022group1/issues/695)
+Week11: [Learning Space Menu is created.](https://github.com/bounswe/bounswe2022group1/issues/694)
+Week11: [Redesign of profile page](https://github.com/bounswe/bounswe2022group1/issues/705)
+Week11: [Sign-in and Sign-up design changes are made](https://github.com/bounswe/bounswe2022group1/issues/706)
+Week11: [Profile page enrolled learning spaces is seen](https://github.com/bounswe/bounswe2022group1/issues/713)
+Week11: [Bug fix for sign-up and forgot-password pages](https://github.com/bounswe/bounswe2022group1/issues/715)
+Week11: [Resource page new design is introduced. ](https://github.com/bounswe/bounswe2022group1/issues/716)
+Week11: [Resource (Notes,Discussion,Resource,Edit) functionality is done ](https://github.com/bounswe/bounswe2022group1/issues/721)
+Week12: [Resize of creating discussing post](https://github.com/bounswe/bounswe2022group1/issues/722)
+Week12: [Resource page bottom bar becomes shorter and save functionality is added](https://github.com/bounswe/bounswe2022group1/issues/736)
+Week12: [Resource listing owner and votes is shown](https://github.com/bounswe/bounswe2022group1/issues/738)<br>
+Week12: [Add/Remove favorite is added.](https://github.com/bounswe/bounswe2022group1/issues/739)<br>
+Week12: [Welcome to budemi text in homepage is made sliding](https://github.com/bounswe/bounswe2022group1/issues/740)<br>
+Week12: [UI/UX improvement on resource page.](https://github.com/bounswe/bounswe2022group1/issues/745)<br>
+Week12: [Bug fix for profile page](https://github.com/bounswe/bounswe2022group1/issues/747)<br>
+Week12: [Markdown is supported in resource page](https://github.com/bounswe/bounswe2022group1/issues/752)<br>
+Week12: [Profile page image back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/755)<br>
+Week12: [Add favorite back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/762)<br>
+Week12: [Remove favorite back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/763)<br>
+Week12: [User from id back-end infrastructure is made](https://github.com/bounswe/bounswe2022group1/issues/764)<br>
+Week12: [Api connection for getting all notes in resource is made](https://github.com/bounswe/bounswe2022group1/issues/777)<br>
+Week12: [Editting note back-end connection is made ](https://github.com/bounswe/bounswe2022group1/issues/781)<br>
+Week12: [Creating a note back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/782)<br>
+Week12: [Content edit back-end connection is made](https://github.com/bounswe/bounswe2022group1/issues/783)<br>
+Week12: [Implementation of upvote/downvote in resource page](https://github.com/bounswe/bounswe2022group1/issues/810)<br>
+
 
 
 
