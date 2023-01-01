@@ -577,6 +577,29 @@ Week11: [Taking notes functionality is needed.](https://github.com/bounswe/bouns
 Week12: [Deliverables for Milestone3](https://github.com/bounswe/bounswe2022group1/pull/843)<br>
 
 **Pull Requests:**<br>
+### Milestone 1
+* Budemi android main: https://github.com/bounswe/bounswe2022group1/pull/397
+* Bug fix for user logout (user_token is set to "") : https://github.com/bounswe/bounswe2022group1/pull/452
+* Milestone1 individual .md files are added : https://github.com/bounswe/bounswe2022group1/pull/451
+
+### Milestone 2
+* Api connection for GetContent, AddContent and Enroll is made - https://github.com/bounswe/bounswe2022group1/pull/584
+* Learning Space Add Content is done - https://github.com/bounswe/bounswe2022group1/pull/592
+* learningSpace2, topic click lands content page - https://github.com/bounswe/bounswe2022group1/pull/596
+* API connection for various endpoints is done. - https://github.com/bounswe/bounswe2022group1/pull/603
+* New back-end connections for android and some bug fixes - https://github.com/bounswe/bounswe2022group1/pull/605
+* Discussion is fully completed. Some design changes for learning space is made - https://github.com/bounswe/bounswe2022group1/pull/610
+* Some design changes for add content - https://github.com/bounswe/bounswe2022group1/pull/624
+* Budemi android version for milestone 2 is completed. - https://github.com/bounswe/bounswe2022group1/pull/632
+  * Reviewing Osman's change password PR - [PR #568](https://github.com/bounswe/bounswe2022group1/pull/568) 
+  * Reviewing Osman's Change Password and Learning Spaces PR - [PR #593](https://github.com/bounswe/bounswe2022group1/pull/593) 
+  * Reviewing Osman's Android: Members parameters passed for learning space PR- [PR #597](https://github.com/bounswe/bounswe2022group1/pull/597) 
+  * Reviewing Osman's bug fix PR - [PR #598](https://github.com/bounswe/bounswe2022group1/pull/598) 
+  * Reviewing Ahmet's Android dev ahmet, profile page changes PR - [PR #599](https://github.com/bounswe/bounswe2022group1/pull/599)
+  * Reviewing Osman's Forgot password page implemented PR - [PR #606](https://github.com/bounswe/bounswe2022group1/pull/606)
+  * Reviewing Osman's LS Search Implemented PR - [PR #627](https://github.com/bounswe/bounswe2022group1/pull/627)
+
+### Milestone 3
 [Milestone3 deliverables](https://github.com/bounswe/bounswe2022group1/pull/843)<br>
 [Up vote and down vote functionality is implemented](https://github.com/bounswe/bounswe2022group1/pull/809)<br>
 [Notes api connection is made](https://github.com/bounswe/bounswe2022group1/pull/803)<br>
