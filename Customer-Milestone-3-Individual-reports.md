@@ -5,26 +5,34 @@
 
 **Responsibilities:** 
 <br>
+<details>
+<summary>
+Milestone1:
+</summary>
 
-*Milestone1*:
-<br>
 * I was responsible for reviewing and updating the Class Diagram of our application. 
 * I am in the android sub-group, therefore, I was responsible for implementation of the android app with my team. 
 * I prepared a project plan for the android team, kept track of it and updated through the development process. 
 * I was responsible for reviewing others issues and helping them.
-<br>
+</details>
 
-*Milestone2*:
-<br>
+<details>
+<summary>
+Milestone2:
+</summary>
+
 * I was responsible for implementing a sidebar
 * I was responsible for implementing a page for changing password
 * I was responsible for implementing a list displaying learning spaces 
 * I was responsible for implementing the creating learning space functionality
 * I was responsible for reviewing other teammates works, issues, pull requests and helping them.
-<br>
+</details>
 
-*Final Milestone*:
-<br>
+<details>
+<summary>
+Final Milestone:
+</summary>
+
 * I was responsible for preparing a new UI/UX design for the app
 * I was responsible for redesigning our application according to the new UI design
 * I was responsible for improving our UI/UX design
@@ -39,20 +47,26 @@
 * I was responsible for attending PSs and meetings. 
 * I was responsible for reviewing my teammates' works, helping their problems.
 * I was responsible for reviewing my teammates' issues and their pull requests.
+</details>
 
 **Main Contributions:** 
 <br>
+<details>
+<summary>
+Milestone1:
+</summary>
 
-*Milestone1*:
-<br>
 * I have created a Kotlin Project and pushed to our android branch. We followed that structure and updated it as needed.
 * I have implemented a swipe view for the team, so this component can be used in other pages.
 * Also implemented a Landing Page which gives general idea about fundamental features of our app.
 * I have reviewed and updated the UML Class Diagram of the app. Prepared a project plan for android team.
-<br>
+</details>
 
-*Milestone2*:
-<br>
+<details>
+<summary>
+Milestone2:
+</summary>
+
 * I have created a sidebar for displaying main categories of learning spaces
 * Determined main categories for learning spaces: Art, Science, Math, Technology and Engineering 
 * I implemented a page displays learning spaces according to the selected category from the sidebar
@@ -62,10 +76,13 @@
 * I prepared a page for resetting forgotten passwords and connected it to the Sign In page
 * I prepared a search page for learning spaces and directed users from the home page
 * I generated the APK of our application.
-<br>
+</details>
 
-*Final Milestone*:
-<br>
+<details>
+<summary>
+Final Milestone:
+</summary>
+
 * We chose our app's color palette with Mustafa
 * We designed the new UI/UX with Omer
 * Determined what are the objectives for the Final Milestone
@@ -113,8 +130,25 @@
 * Implemented the note editing functionality
     * Made backend connections
     * When user clicked to save button, the page is refreshed and new note is pulled from the backend
-* I created ~10 realistic posts for the presentation and software package:
+* I created ~10 realistic posts for the presentation and software package
+</details>
+
 #### a. Code Related Significant Issues:
+<details>
+<summary>
+Milestone1:
+</summary>
+
+* Implementing an initial Landing Page: [Issue #339](https://github.com/bounswe/bounswe2022group1/issues/339)
+* Implementing a swipe view for Landing Page and others: [Issue #391](https://github.com/bounswe/bounswe2022group1/issues/391)
+* Integrating the swipe view into the Landing Page: [Issue #393](https://github.com/bounswe/bounswe2022group1/issues/393)
+</details>
+
+<details>
+<summary>
+Milestone2:
+</summary>
+
 * Initial implementation of the side bar: [Issue #517](https://github.com/bounswe/bounswe2022group1/issues/517)
 * Initial implementation of the list of Learning Spaces: [Issue #518](https://github.com/bounswe/bounswe2022group1/issues/518)
 * Preparing API call structure: [Issue #590](https://github.com/bounswe/bounswe2022group1/issues/590)
@@ -124,11 +158,88 @@
 * Implementing the reset password page: [Issue #609](https://github.com/bounswe/bounswe2022group1/issues/609)
 * Implementing the search functionality for learning spaces: [Issue #628](https://github.com/bounswe/bounswe2022group1/issues/628)
 * APK generation: [Issue #629](https://github.com/bounswe/bounswe2022group1/issues/629)
+</details>
+
+<details>
+<summary>
+Final Milestone:
+</summary>
+
+* Improved android UI: Background, button, and text style changes: [Issue #702](https://github.com/bounswe/bounswe2022group1/issues/702)
+* Implemented a page for profile editing: [Issue #709](https://github.com/bounswe/bounswe2022group1/issues/709)
+* Learning Space List page updated: [Issue #731](https://github.com/bounswe/bounswe2022group1/issues/731)
+* Android navigation bar updated: [Issue #734](https://github.com/bounswe/bounswe2022group1/issues/734)
+* Search bar moved to the home page: [Issue #767](https://github.com/bounswe/bounswe2022group1/issues/767)
+* Favorite learning spaces added to the home page: [Issue #772](https://github.com/bounswe/bounswe2022group1/issues/772)
+* Search View related Bug is fixed: [Issue #773](https://github.com/bounswe/bounswe2022group1/issues/773)
+* Favorite learning Spaces API connection is completed: [Issue #778](https://github.com/bounswe/bounswe2022group1/issues/778)
+* Resources of Fav. Learning Spaces are listed on the home page: [Issue #793](https://github.com/bounswe/bounswe2022group1/issues/793)
+* Making the navigation bar accessible from all pages: [Issue #795](https://github.com/bounswe/bounswe2022group1/issues/795)
+* Home Page Resource Owner Bug Fixed: [Issue #799](https://github.com/bounswe/bounswe2022group1/issues/799)
+* Resource Update Bug fixed: [Issue #805](https://github.com/bounswe/bounswe2022group1/issues/805)
+* Resource Notes GET Bug fixed: [Issue #806](https://github.com/bounswe/bounswe2022group1/issues/806)
+* Editing Note Functionality implemented: [Issue #807](https://github.com/bounswe/bounswe2022group1/issues/807)
+* Empty notes related Bug fixed: [Issue #811](https://github.com/bounswe/bounswe2022group1/issues/811)
+* Profile page is implemented: [Issue #841](https://github.com/bounswe/bounswe2022group1/issues/841)
+* Home page empty favorite learning spaces design: [Issue #847](https://github.com/bounswe/bounswe2022group1/issues/847)
+* Learning space menu is favorite bug fix: [Issue #865](https://github.com/bounswe/bounswe2022group1/issues/865)
+* Trying to implement W3C Annotations, but failed: [Issue #876](https://github.com/bounswe/bounswe2022group1/issues/876)
+</details>
 
 #### a. Management Related Significant Issues:
+<details>
+<summary>
+Milestone1:
+</summary>
 
+* Reviewing the Class Diagram: [Issue #290](https://github.com/bounswe/bounswe2022group1/issues/290)
+* Initializing and Structuring Project File: [Issue #341](https://github.com/bounswe/bounswe2022group1/issues/341)
+* Preparing the Project Plan for the Android Team: [Issue #441](https://github.com/bounswe/bounswe2022group1/issues/441)
+* Deliverable folder created and merged to the Master: [Issue #448](https://github.com/bounswe/bounswe2022group1/issues/448)
+* Updating Scenario & Mockups for Android: [Issue #443](https://github.com/bounswe/bounswe2022group1/issues/443)
+</details>
+
+<details>
+<summary>
+Milestone2:
+</summary>
+
+* Customer meeting evaluation: [Issue #503](https://github.com/bounswe/bounswe2022group1/issues/503)
+* Deciding the template of our application: [Issue #504](https://github.com/bounswe/bounswe2022group1/issues/504)
+* Sharing what works should be done by each team member: [Issue #516](https://github.com/bounswe/bounswe2022group1/issues/516)
+* Catching each others work and downloading docker: [Issue #544](https://github.com/bounswe/bounswe2022group1/issues/544)
+* Meeting with back-end: [Issue #625](https://github.com/bounswe/bounswe2022group1/issues/625)
+* Android UI/UX for Milestone2: [Issue #643](https://github.com/bounswe/bounswe2022group1/issues/625)
+</details>
+
+<details>
+<summary>
+Final Milestone:
+</summary>
+
+* Preparing UI/UX design Android for Milestone2 with Omer: [Issue #643](https://github.com/bounswe/bounswe2022group1/issues/643)
+* Determining the objectives for the Milestone3: [Issue #689](https://github.com/bounswe/bounswe2022group1/issues/689)
+* Necessary API updates for the profile page determined and requested from teammates: [Issue #711](https://github.com/bounswe/bounswe2022group1/issues/711)
+* Necessary API updates for learning spaces determined and requested from teammates: [Issue #712](https://github.com/bounswe/bounswe2022group1/issues/712)
+* Creating mock data for the Milestone 3: [Issue #924](https://github.com/bounswe/bounswe2022group1/issues/924)
+</details>
 
 **Pull Requests:**
+<details>
+<summary>
+Milestone1:
+</summary>
+
+* Prepared deliverables file: [PR #447](https://github.com/bounswe/bounswe2022group1/pull/447)
+* Initial setup and the Landing Page: [PR #337](https://github.com/bounswe/bounswe2022group1/pull/337)
+* Helped initial design of sign in and sign up pages: [PR #353](https://github.com/bounswe/bounswe2022group1/pull/353)
+</details>
+
+<details>
+<summary>
+Milestone2:
+</summary>
+
 * API call structure and change password API connection: [PR #568](https://github.com/bounswe/bounswe2022group1/pull/568)
 * Learning space categorization and direction, bug fix for change password: [PR #593](https://github.com/bounswe/bounswe2022group1/pull/593)
 * Learning space list passes members list parameter for learning space page: [PR #597](https://github.com/bounswe/bounswe2022group1/pull/597)
@@ -137,11 +248,59 @@
 * Reviewing Omer's add content page PR: [PR #592](https://github.com/bounswe/bounswe2022group1/pull/592) 
 * Reviewing Omer's add discussion implementation: [PR #610](https://github.com/bounswe/bounswe2022group1/pull/610) 
 * Reviewing Omer's Milestone2 directories: [PR #610](https://github.com/bounswe/bounswe2022group1/pull/610)
+</details>
 
-**Unit Tests:** I haven't implemented any unit tests.
+<details>
+<summary>
+Final Milestone:
+</summary>
 
-**Additional Information:** We had many meetings during the development process and helped each others a lot. We splitted works should be done until the milestone 2 during these meetings, but some pages were not implemented. As a team we tried to complete those pages, for me, I implemented forgot, change password page and search page for learning spaces additionally. Further, we could have been more prepared for the milestone2. We will try harder for the next milestone.
+* Android: UI improvements: [PR #703](https://github.com/bounswe/bounswe2022group1/pull/703)
+* Profile edit page implemented: [PR #710](https://github.com/bounswe/bounswe2022group1/pull/710)
+* Learning Space List UI updated: [PR #732](https://github.com/bounswe/bounswe2022group1/pull/732)
+* Android: Navigation Bar Improvements: [PR #733](https://github.com/bounswe/bounswe2022group1/pull/733)
+* Search bar moved to the home page: [PR #768](https://github.com/bounswe/bounswe2022group1/pull/768)
+* Favorite learning spaces are listed on home page: [PR #771](https://github.com/bounswe/bounswe2022group1/pull/771) 
+* Learning Space list connections done: [PR #775](https://github.com/bounswe/bounswe2022group1/pull/775) 
+* Resources of Fav. Learning Spaces on the Home Page: [PR #794](https://github.com/bounswe/bounswe2022group1/pull/794)
+* Android Home Page: Resource owner bug fixed: [PR #800](https://github.com/bounswe/bounswe2022group1/pull/800)
+* Resource Update Bug fixed: [PR #804](https://github.com/bounswe/bounswe2022group1/pull/804)
+* Notes bug fixed, update functionality implemented: [PR #808](https://github.com/bounswe/bounswe2022group1/pull/808)
+* Empty notes related bug fix: [PR #811](https://github.com/bounswe/bounswe2022group1/pull/811)
+* Profile page implementation is done: [PR #842](https://github.com/bounswe/bounswe2022group1/pull/842)
+* Home Page Favorite Learning Spaces: [PR #848](https://github.com/bounswe/bounswe2022group1/pull/848)
+* Check is favorite: [PR #864](https://github.com/bounswe/bounswe2022group1/pull/864)
+* Deliverable folder created and updated for android: [PR #916](https://github.com/bounswe/bounswe2022group1/pull/916)
+* APK added for deliverables: [PR #942](https://github.com/bounswe/bounswe2022group1/pull/942)
+</details>
 
+**Unit Tests:** I haven't implemented any unit tests. Since UI/UX depends on human interaction and endpoints are already tested by backend team, we did manual testing for possible cases.
+
+**Additional Information:** 
+<br>
+<details>
+<summary>
+Milestone1:
+</summary>
+
+We had meetings constantly with the android team and helped each other a lot during the development.
+</details>
+
+<details>
+<summary>
+Milestone2:
+</summary>
+
+We had many meetings during the development process and helped each others a lot. We splitted works should be done until the milestone 2 during these meetings, but some pages were not implemented. As a team we tried to complete those pages, for me, I implemented forgot, change password page and search page for learning spaces additionally. Further, we could have been more prepared for the milestone2. We will try harder for the next milestone.
+</details>
+
+<details>
+<summary>
+Final Milestone:
+</summary>
+
+It was my and other android team members' first time dealing with Kotlin. We had tough times through the development process of this project. As a good side, I am now at a nice level of developing android applications by using Kotlin though I don't prefer it. However, we failed to implement annotations functionality no matter how hard we try. This mainly because of we are not familiar with Kotlin and its tools. Another possible factor is that we started as 4 people on android team, but at the end of the day we were 2 people. Maybe, we could have managed the process better and devoted more time to implement annotations. On the other hand, we have improved our UI and UX a lot since the Milestone 2. These improvements were so satisfying for us. Besides these technical difficulties, developing a software product with other team members gave me lots of ideas about my future career. I learnt a lot about working with a team, its difficulties and advantages. To sum up, it was tough and enlightening process, and I am as thankful as I am exhausted.  
+</details>
 </details>
 
 <details>
