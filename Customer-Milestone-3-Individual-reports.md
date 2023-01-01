@@ -382,16 +382,20 @@ I was in active communication with other teams and implemented the necessary end
 
 
 #### a. Code Related Significant Issues:
-* Android API Infrastructure for back-end APIs: https://github.com/bounswe/bounswe2022group1/issues/623
-* Learning Space Stage 3 functionality is fully implemented. : https://github.com/bounswe/bounswe2022group1/issues/622
-* Learning Space Stage 2 Functionality is implemented.: https://github.com/bounswe/bounswe2022group1/issues/621
-* Add Content design is implemented.: https://github.com/bounswe/bounswe2022group1/issues/619
-* Add Content functionality is implemented: https://github.com/bounswe/bounswe2022group1/issues/618
-* Leave Button Functionality is implemented: https://github.com/bounswe/bounswe2022group1/issues/615
-* Bug fix for profile page: https://github.com/bounswe/bounswe2022group1/issues/543
-* Design of third phase of learning space: https://github.com/bounswe/bounswe2022group1/issues/521
-* Design of second phase of learning space: https://github.com/bounswe/bounswe2022group1/issues/520
-* Reviewing Osman's Work (The navigation bar): https://github.com/bounswe/bounswe2022group1/issues/519
+Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bounswe2022group1/issues/650)<br>
+Week10: [Introducing Jetpack library for Android app ](https://github.com/bounswe/bounswe2022group1/issues/652)<br>
+Week10: [New Button design and some configuration changes](https://github.com/bounswe/bounswe2022group1/issues/690)<br>
+Week10: [Design improvement for Android](https://github.com/bounswe/bounswe2022group1/issues/692)<br>
+Week11: [Learning Space Resource and Members new design](https://github.com/bounswe/bounswe2022group1/issues/695)<br>
+Week11: [Learning Space Menu is created.](https://github.com/bounswe/bounswe2022group1/issues/694)<br>
+Week11: [Redesign of profile page](https://github.com/bounswe/bounswe2022group1/issues/705)<br>
+Week11: [Sign-in and Sign-up design changes are made](https://github.com/bounswe/bounswe2022group1/issues/706)<br>
+Week11: [Profile page enrolled learning spaces is seen](https://github.com/bounswe/bounswe2022group1/issues/713)<br>
+Week11: [Bug fix for sign-up and forgot-password pages](https://github.com/bounswe/bounswe2022group1/issues/715)<br>
+Week11: [Resource page new design is introduced. ](https://github.com/bounswe/bounswe2022group1/issues/716)<br>
+Week11: [Resource (Notes,Discussion,Resource,Edit) functionality is done ](https://github.com/bounswe/bounswe2022group1/issues/721)<br>
+Week12: [Resize of creating discussing post](https://github.com/bounswe/bounswe2022group1/issues/722)<br>
+
 
 
 #### a. Management Related Significant Issues:
