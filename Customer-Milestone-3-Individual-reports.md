@@ -538,28 +538,29 @@ Week12: [Implementation of upvote/downvote in resource page](https://github.com/
 
 
 #### a. Management Related Significant Issues:
-* Milestone 2 objectives for the Android team - https://github.com/bounswe/bounswe2022group1/issues/504
-* Android meeting 20.11.2022 - https://github.com/bounswe/bounswe2022group1/issues/516
-* Meeting with Android team - https://github.com/bounswe/bounswe2022group1/issues/544
-* Android preparing for milestone2 - https://github.com/bounswe/bounswe2022group1/issues/616
-* Meeting with Back-end Team - https://github.com/bounswe/bounswe2022group1/issues/625
+Week2: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/311)
+Week2: [Initialization of Android Studio](https://github.com/bounswe/bounswe2022group1/issues/316)
+Week4: [Review of Sync of Android app](https://github.com/bounswe/bounswe2022group1/issues/346)
+Week4: [Meeting with the Android team for milestone1](https://github.com/bounswe/bounswe2022group1/issues/356)
+Week5: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/385)
+Week5: [Another Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/386)
+Week5: [Android mockup and scenario for milestone1](https://github.com/bounswe/bounswe2022group1/issues/455)
+Week6: [Milestone 2 objectives for the Android team ](https://github.com/bounswe/bounswe2022group1/issues/504)
+Week7: [Android meeting 20.11.2022](https://github.com/bounswe/bounswe2022group1/issues/516)
+Week8: [Android meeting](https://github.com/bounswe/bounswe2022group1/issues/544)
+Week9: [Meeting for milestone2 back-end connection](https://github.com/bounswe/bounswe2022group1/issues/616)
+Week9: [Meeting with Back-end Team ](https://github.com/bounswe/bounswe2022group1/issues/625)
+Week9: [Budemi android version for milestone 2 is completed. ](https://github.com/bounswe/bounswe2022group1/pull/632)<br>
+Week9: [Milestone2 and Milestone3 folders were missing. Pull-request.](https://github.com/bounswe/bounswe2022group1/pull/642)<br>
+Week10: [Group Review and UI/UX Android for Milestone2.](https://github.com/bounswe/bounswe2022group1/issues/643)<br>
+Week10: [Objectives for Android Team until Milestone3](https://github.com/bounswe/bounswe2022group1/issues/689)<br>
+Week11: [Upvote and Unvote functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/697)<br>
+Week11: [Edit resource functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/698)<br>
+Week11: [Taking notes functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/699)<br>
+Week12: [Deliverables for Milestone3](https://github.com/bounswe/bounswe2022group1/pull/843)<br>
 
 **Pull Requests:**
-* Api connection for GetContent, AddContent and Enroll is made - https://github.com/bounswe/bounswe2022group1/pull/584
-* Learning Space Add Content is done - https://github.com/bounswe/bounswe2022group1/pull/592
-* learningSpace2, topic click lands content page - https://github.com/bounswe/bounswe2022group1/pull/596
-* API connection for various endpoints is done. - https://github.com/bounswe/bounswe2022group1/pull/603
-* New back-end connections for android and some bug fixes - https://github.com/bounswe/bounswe2022group1/pull/605
-* Discussion is fully completed. Some design changes for learning space is made - https://github.com/bounswe/bounswe2022group1/pull/610
-* Some design changes for add content - https://github.com/bounswe/bounswe2022group1/pull/624
-* Budemi android version for milestone 2 is completed. - https://github.com/bounswe/bounswe2022group1/pull/632
-  * Reviewing Osman's change password PR - [PR #568](https://github.com/bounswe/bounswe2022group1/pull/568) 
-  * Reviewing Osman's Change Password and Learning Spaces PR - [PR #593](https://github.com/bounswe/bounswe2022group1/pull/593) 
-  * Reviewing Osman's Android: Members parameters passed for learning space PR- [PR #597](https://github.com/bounswe/bounswe2022group1/pull/597) 
-  * Reviewing Osman's bug fix PR - [PR #598](https://github.com/bounswe/bounswe2022group1/pull/598) 
-  * Reviewing Ahmet's Android dev ahmet, profile page changes PR - [PR #599](https://github.com/bounswe/bounswe2022group1/pull/599)
-  * Reviewing Osman's Forgot password page implemented PR - [PR #606](https://github.com/bounswe/bounswe2022group1/pull/606)
-  * Reviewing Osman's LS Search Implemented PR - [PR #627](https://github.com/bounswe/bounswe2022group1/pull/627)
+
 
 
 **Unit Tests:**
