@@ -81,7 +81,7 @@
 * [CMPE451 - Individual Report - Milestone 2](https://github.com/bounswe/bounswe2022group1/wiki/Customer-Milestone-2---Individual-reports)
 * [CMPE451 Group Review (Milestone 2)](https://github.com/bounswe/bounswe2022group1/wiki/Customer-Milestone-2-Group-Review)
 * [CMPE451- Individual Report- Milestone 3](https://github.com/bounswe/bounswe2022group1/wiki/Customer-Milestone-3-Individual-reports)
-* [CMPE451 Group Review (Milestone 3)](https://github.com/bounswe/bounswe2022group1/wiki/Customer-Milestone-3-Individual-reports)
+* [CMPE451 Group Review (Milestone 3)](https://github.com/bounswe/bounswe2022group1/wiki/Customer-Milestone-3-Group-Review)
 
 
 ***
