@@ -806,6 +806,7 @@ I have carried out online support to both the frontend and android teams in usin
 <details>
 <summary>Ahmet Cemil YAZICI</summary>
 
+
 **Member:** Ahmet Cemil YAZICI, Group 1, Android Team, Online Learning Project(Budemi), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
 
 **Responsibilities:** 
