@@ -472,6 +472,24 @@ I was in active communication with other teams and implemented the necessary end
 * I was responsible for creating mock learning spaces for the presentation
 
 **Main Contributions:** 
+### Milestone 1
+* I have implemented sign-up page for Android.
+* I introduced retrofit library for our use from now on for api requests. 
+* I introduced nice front-end designs to the team for our own use from now on.
+* I introduced model-service-view pattern into our android repository.
+* I participated in writing the android mockup scenario for milestone 1.
+* I participated into the all group meetings both Android and overall team.
+* I reviewed my team member's work.
+* I solved my team member's problems that they encounter in Android Studio.
+* I introduced Android label to our repository.
+
+### Milestone 2
+* I have implemented Learning Space Stage 2,3, listing all learning spaces and reset password api infrastructure for Android.
+* Me and Osman figured out how to send post request with header. 
+* I participated into the all group meetings both Android and overall team.
+* I reviewed my team member's work.
+* I solved my team member's problems that they encounter in Android Studio.
+### Milestone 3
 * Everything related to UI/UX improvement of Android app
 * Everything related to Learning Space 2 (The menu page)
 * Everything related to Learning Space 3 (The resource page)
