@@ -301,18 +301,26 @@ I was in active communication with other teams and implemented the necessary end
 **Member:** Ömer Özdemir, Group 1, Android Team, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/%C3%96mer-%C3%96zdemir)
 
 **Responsibilities:** 
-* I was responsible for writing api infrastructure of reset password.
-* I was responsible for reviewing my team member's work.
-* I was responsible for arranging meetings with my team members in Android.
+* I was responsible for attending to the all Problem Sessions, Group Meetings, Android Meetings.
+* I was responsible for introducing template design for Android app.
+* I was responsible for introducing new UI for Android.
+* I was responsible for improving UX for Android.
+* I was responsible for determining objectives for Milestone3 for Android.
 * I was responsible for distribution of the work to be done each member (Who should do Learning Space Stage1,2,3 etc.).
-* I was responsible for writing api infrastructure of listing all learning spaces in budemi.
-* I was responsible for all the functionalities and design of Learning Space Stage 2.
+* I was responsible for making our design consistent with front-end.
+* I was responsible for reviewing my team members' issues and pull-requests.
+* I was responsible for hands-on testing on Android.
+* I was responsible for detecting and fixing bugs on Android
+* I was responsible for filling Android related things in Milestone 3
+* I was responsible for sync of Android with back-end and front-end
+* I was responsible for studying and showing Android in Milestone 3 Customer Demo
+* I was responsible for everything related to Learning Space 3 (The resource page)
   * I was responsible for add content page in Learning Space 2.
   * I was responsible for enroll functionality in Learning Space 2.
   * I was responsible for leave functionality in Learning Space 2.
   * I was responsible for listing all contents in Learning Space 2.
   * I was responsible for listing all members of Learning Space 2.
-* I was responsible for all the functionalities and design of Learning Space Stage 3.
+* I was responsible for everything related to Learning Space 2 (The menu page)
   * I was responsible for listing the content in Learning Space Stage 3.
   * I was responsible for listing all discussion in Learning Space Stage 3.
   * I was responsible for posting discussion in Learning Space Stage 3.
