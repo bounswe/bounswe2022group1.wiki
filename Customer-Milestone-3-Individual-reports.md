@@ -565,7 +565,7 @@ Week5: [Android mockup and scenario for milestone1](https://github.com/bounswe/b
 Week6: [Milestone 2 objectives for the Android team ](https://github.com/bounswe/bounswe2022group1/issues/504)<br>
 Week7: [Android meeting 20.11.2022](https://github.com/bounswe/bounswe2022group1/issues/516)<br>
 Week8: [Android meeting](https://github.com/bounswe/bounswe2022group1/issues/544)<br>
-Week9: [Meeting for milestone2 back-end connection](https://github.com/bounswe/bounswe2022group1/issues/616)<br>
+Week9: [Android preparing for milestone2](https://github.com/bounswe/bounswe2022group1/issues/616)<br>
 Week9: [Meeting with Back-end Team ](https://github.com/bounswe/bounswe2022group1/issues/625)<br>
 Week9: [Budemi android version for milestone 2 is completed. ](https://github.com/bounswe/bounswe2022group1/pull/632)<br>
 Week9: [Milestone2 and Milestone3 folders were missing. Pull-request.](https://github.com/bounswe/bounswe2022group1/pull/642)<br>
