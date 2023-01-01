@@ -484,6 +484,25 @@ I was in active communication with other teams and implemented the necessary end
 
 
 #### a. Code Related Significant Issues:
+### Milestone 1
+* Final design of sign-up page: https://github.com/bounswe/bounswe2022group1/issues/360
+* Android Sign-up page - Message disappears after 2000ms: https://github.com/bounswe/bounswe2022group1/issues/388
+* Android Sign-up page back-end connection: https://github.com/bounswe/bounswe2022group1/issues/384
+* Sign-in and Sign-up pages for Android Application: https://github.com/bounswe/bounswe2022group1/issues/333
+
+### Milestone 2
+* Android API Infrastructure for back-end APIs: https://github.com/bounswe/bounswe2022group1/issues/623
+* Learning Space Stage 3 functionality is fully implemented. : https://github.com/bounswe/bounswe2022group1/issues/622
+* Learning Space Stage 2 Functionality is implemented.: https://github.com/bounswe/bounswe2022group1/issues/621
+* Add Content design is implemented.: https://github.com/bounswe/bounswe2022group1/issues/619
+* Add Content functionality is implemented: https://github.com/bounswe/bounswe2022group1/issues/618
+* Leave Button Functionality is implemented: https://github.com/bounswe/bounswe2022group1/issues/615
+* Bug fix for profile page: https://github.com/bounswe/bounswe2022group1/issues/543
+* Design of third phase of learning space: https://github.com/bounswe/bounswe2022group1/issues/521
+* Design of second phase of learning space: https://github.com/bounswe/bounswe2022group1/issues/520
+* Reviewing Osman's Work (The navigation bar): https://github.com/bounswe/bounswe2022group1/issues/519
+
+###Milestone 3
 Week10: [Android: Header Authorization Parameter](https://github.com/bounswe/bounswe2022group1/issues/650)<br>
 Week10: [Introducing Jetpack library for Android app ](https://github.com/bounswe/bounswe2022group1/issues/652)<br>
 Week10: [New Button design and some configuration changes](https://github.com/bounswe/bounswe2022group1/issues/690)<br>
