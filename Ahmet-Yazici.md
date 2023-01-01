@@ -1,5 +1,5 @@
 # Who am I?
-I am a 4th grade computer engineering student from Bogazici University / Istanbul. I will be adding what i am doing for Cmpe352 courses to this wiki regularly.
+I am a 4th grade computer engineering student from Bogazici University / Istanbul. I will be adding what i am doing for Cmpe352,Cmpe451 courses to this wiki regularly.
 # What am i interested in, would like to do in the future?
 I am interested in machine learning / deep learning and would like to use these specialities in my data analysis career.
 # What do i do in my free time?
