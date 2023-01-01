@@ -576,7 +576,7 @@ Week11: [Edit resource functionality is needed.](https://github.com/bounswe/boun
 Week11: [Taking notes functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/699)<br>
 Week12: [Deliverables for Milestone3](https://github.com/bounswe/bounswe2022group1/pull/843)<br>
 
-**Pull Requests:**
+**Pull Requests:**<br>
 [Milestone3 deliverables](https://github.com/bounswe/bounswe2022group1/pull/843)<br>
 [Up vote and down vote functionality is implemented](https://github.com/bounswe/bounswe2022group1/pull/809)<br>
 [Notes api connection is made](https://github.com/bounswe/bounswe2022group1/pull/803)<br>
