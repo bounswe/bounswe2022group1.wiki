@@ -559,6 +559,21 @@ Week11: [Taking notes functionality is needed.](https://github.com/bounswe/bouns
 Week12: [Deliverables for Milestone3](https://github.com/bounswe/bounswe2022group1/pull/843)<br>
 
 **Pull Requests:**
+[Milestone3 deliverables](https://github.com/bounswe/bounswe2022group1/pull/843)
+[Up vote and down vote functionality is implemented](https://github.com/bounswe/bounswe2022group1/pull/809)
+[Notes api connection is made](https://github.com/bounswe/bounswe2022group1/pull/803)
+[Note and Content api connections are made](https://github.com/bounswe/bounswe2022group1/pull/776)
+[Profile page image and more back-end connection is made](https://github.com/bounswe/bounswe2022group1/pull/758)
+[UI/UX improvement on resource page and Markdown support.](https://github.com/bounswe/bounswe2022group1/pull/746)
+[Resource and resource listing update for better UX.](https://github.com/bounswe/bounswe2022group1/pull/737)
+[Resource page new design is introduced](https://github.com/bounswe/bounswe2022group1/pull/717)
+[Profile Page enrolled courses are seen and redirected](https://github.com/bounswe/bounswe2022group1/pull/714)
+[Sign-in and Sign-up design changes](https://github.com/bounswe/bounswe2022group1/pull/708)
+[Profile page new design is introduced. ](https://github.com/bounswe/bounswe2022group1/pull/704)
+[Design improvement for Android app is done.](https://github.com/bounswe/bounswe2022group1/pull/693)
+[New Button design and some config changes](https://github.com/bounswe/bounswe2022group1/pull/691)
+[Jetpack Library configuration for Android](https://github.com/bounswe/bounswe2022group1/pull/679)
+
 
 
 
