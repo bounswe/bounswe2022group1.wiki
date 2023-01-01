@@ -370,11 +370,15 @@ I was in active communication with other teams and implemented the necessary end
 * I was responsible for creating mock learning spaces for the presentation
 
 **Main Contributions:** 
-* I have implemented Learning Space Stage 2,3, listing all learning spaces and reset password api infrastructure for Android.
-* Me and Osman figured out how to send post request with header. 
-* I participated into the all group meetings both Android and overall team.
-* I reviewed my team member's work.
-* I solved my team member's problems that they encounter in Android Studio.
+* Everything related to UI/UX improvement of Android app
+* Everything related to Learning Space 2 (The menu page)
+* Everything related to Learning Space 3 (The resource page)
+* Everything related to sign-in and sign-up
+* Everything related to profile page except uploading image
+* Everything related to management of Android app
+* Reviewing Osman's work and giving feedback.
+* Reviewing Osman's work and fixing bugs.
+* Studying and Presenting Android app in Customer Demos.
 
 
 #### a. Code Related Significant Issues:
