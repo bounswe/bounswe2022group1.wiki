@@ -518,18 +518,18 @@ Week12: [Implementation of upvote/downvote in resource page](https://github.com/
 
 
 #### a. Management Related Significant Issues:
-Week2: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/311)
-Week2: [Initialization of Android Studio](https://github.com/bounswe/bounswe2022group1/issues/316)
-Week4: [Review of Sync of Android app](https://github.com/bounswe/bounswe2022group1/issues/346)
-Week4: [Meeting with the Android team for milestone1](https://github.com/bounswe/bounswe2022group1/issues/356)
-Week5: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/385)
-Week5: [Another Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/386)
-Week5: [Android mockup and scenario for milestone1](https://github.com/bounswe/bounswe2022group1/issues/455)
-Week6: [Milestone 2 objectives for the Android team ](https://github.com/bounswe/bounswe2022group1/issues/504)
-Week7: [Android meeting 20.11.2022](https://github.com/bounswe/bounswe2022group1/issues/516)
-Week8: [Android meeting](https://github.com/bounswe/bounswe2022group1/issues/544)
-Week9: [Meeting for milestone2 back-end connection](https://github.com/bounswe/bounswe2022group1/issues/616)
-Week9: [Meeting with Back-end Team ](https://github.com/bounswe/bounswe2022group1/issues/625)
+Week2: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/311)<br>
+Week2: [Initialization of Android Studio](https://github.com/bounswe/bounswe2022group1/issues/316)<br>
+Week4: [Review of Sync of Android app](https://github.com/bounswe/bounswe2022group1/issues/346)<br>
+Week4: [Meeting with the Android team for milestone1](https://github.com/bounswe/bounswe2022group1/issues/356)<br>
+Week5: [Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/385)<br>
+Week5: [Another Meeting with the Android team](https://github.com/bounswe/bounswe2022group1/issues/386)<br>
+Week5: [Android mockup and scenario for milestone1](https://github.com/bounswe/bounswe2022group1/issues/455)<br>
+Week6: [Milestone 2 objectives for the Android team ](https://github.com/bounswe/bounswe2022group1/issues/504)<br>
+Week7: [Android meeting 20.11.2022](https://github.com/bounswe/bounswe2022group1/issues/516)<br>
+Week8: [Android meeting](https://github.com/bounswe/bounswe2022group1/issues/544)<br>
+Week9: [Meeting for milestone2 back-end connection](https://github.com/bounswe/bounswe2022group1/issues/616)<br>
+Week9: [Meeting with Back-end Team ](https://github.com/bounswe/bounswe2022group1/issues/625)<br>
 Week9: [Budemi android version for milestone 2 is completed. ](https://github.com/bounswe/bounswe2022group1/pull/632)<br>
 Week9: [Milestone2 and Milestone3 folders were missing. Pull-request.](https://github.com/bounswe/bounswe2022group1/pull/642)<br>
 Week10: [Group Review and UI/UX Android for Milestone2.](https://github.com/bounswe/bounswe2022group1/issues/643)<br>
