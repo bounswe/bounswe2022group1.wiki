@@ -314,13 +314,22 @@ I was in active communication with other teams and implemented the necessary end
 * I was responsible for filling Android related things in Milestone 3
 * I was responsible for sync of Android with back-end and front-end
 * I was responsible for studying and showing Android in Milestone 3 Customer Demo
-* I was responsible for everything related to Learning Space 3 (The resource page)
-  * I was responsible for add content page in Learning Space 2.
-  * I was responsible for enroll functionality in Learning Space 2.
-  * I was responsible for leave functionality in Learning Space 2.
-  * I was responsible for listing all contents in Learning Space 2.
-  * I was responsible for listing all members of Learning Space 2.
 * I was responsible for everything related to Learning Space 2 (The menu page)
+  * I was responsible for finding icon, text, clicking on functionality for resources in Learning Space 2.
+    * I was responsible for listing all resources in Learning Space 2.
+    * I was responsible for showing the owner of the resource in Learning Space 2.
+    * I was responsible for showing the number of up votes of the resource in Learning Space 2.
+  * I was responsible for finding icon, text, clicking on functionality for enroll in Learning Space 2.
+  * I was responsible for finding icon, text, clicking on functionality for leave in Learning Space 2.
+  * I was responsible for finding icon, text, clicking on functionality for members in Learning Space 2.
+    * I was responsible for listing all members of Learning Space 2.
+  * I was responsible for finding icon, text, clicking on functionality for add favorite in Learning Space 2.
+  * I was responsible for finding icon, text, clicking on functionality for remove favorite in Learning Space 2.
+  * I was responsible for finding icon, text, clicking on functionality for add resource in Learning Space 2.
+    * I was responsible for design and implementation of add resource page.
+  * I was responsible for changing the design when user enrolls in Learning Space 2.
+  * I was responsible for changing the design when user leaves Learning Space 2.
+* I was responsible for everything related to Learning Space 3 (The resource page)
   * I was responsible for listing the content in Learning Space Stage 3.
   * I was responsible for listing all discussion in Learning Space Stage 3.
   * I was responsible for posting discussion in Learning Space Stage 3.
