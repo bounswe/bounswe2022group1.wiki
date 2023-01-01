@@ -782,6 +782,9 @@ Week12: [Deliverables for Milestone3](https://github.com/bounswe/bounswe2022grou
 We haven't written any unit test. Since UI/UX testing is done via human computer interaction and back-end already written unit-tests for their apis, we have done it manually for all possible cases.
 
 **Additional Information:**
+It was my and other android team members' first time dealing with Kotlin. Since Kotlin is a compiled language not an interpreted one, it is hard to develop apps in a short amount of time. We had tough times through the development process of this project. As a good side, I am now at a nice level of developing android applications by using Kotlin though I don't prefer it. However, we failed to implement annotations functionality no matter how hard we try. This mainly because of we are not familiar with Kotlin and its tools. Another possible factor is that we started as 4 people on android team, but at the end of the day we were 2 people. Maybe, we could have managed the process better and devoted more time to implement annotations. On the other hand, we have improved our UI and UX a lot since the Milestone 2. These improvements were so satisfying for us. Besides these technical difficulties, developing a software product with other team members gave me lots of ideas about my future career. I learnt a lot about working with a team, its difficulties and advantages. To sum up, it was tough and enlightening process, and I am as thankful as I am exhausted.
+
+
 
 
 </details>
