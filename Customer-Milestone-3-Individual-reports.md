@@ -309,7 +309,9 @@ I was in active communication with other teams and implemented the necessary end
 * I was responsible for distribution of the work to be done each member (Who should do Learning Space Stage1,2,3 etc.).
 * I was responsible for making our design consistent with front-end.
 * I was responsible for reviewing my team members' issues and pull-requests.
+* I was responsible for reviewing my team member's work.
 * I was responsible for hands-on testing on Android.
+* I was responsible for arranging meetings with my team members in Android.
 * I was responsible for detecting and fixing bugs on Android
 * I was responsible for filling Android related things in Milestone 3
 * I was responsible for sync of Android with back-end and front-end
@@ -331,6 +333,7 @@ I was in active communication with other teams and implemented the necessary end
   * I was responsible for changing the design when user leaves Learning Space 2.
 * I was responsible for everything related to Learning Space 3 (The resource page)
   * I was reponsible for supporting markdown text in resource page.
+  * I was responsible for listing the resource in Learning Space Stage 3.
   * I was responsible for design of bottom sheet layout in Learning Space 3.
   * I was responsible for implementation of bottom sheet layout in Learning Space 3.
   * I was responsible for showing the owner of content at the bottom in Learning Space 3.
@@ -339,6 +342,8 @@ I was in active communication with other teams and implemented the necessary end
   * I was responsible for showing the number of up votes in bottom sheet layout in Learning Space 3.
   * I was responsible for finding icon, text, clicking on functionality of notes in Learning Space 3.
   * I was responsible for finding icon,text, clicking on functionality of discussion in Learning Space 3.
+  * I was responsible for implementation of posting discussion in Learning Space 3.
+  * I was responsible for listing all discussion in Learning Space Stage 3.
   * I was responsible for finding icon,text, clicking on functionality of edit for note in Learning Space 3.
   * I was responsible for finding icon,text, clicking on functionality of edit for resource in Learning Space 3.
   * I was responsible for finding icon,text,clicking on functionality for up vote in Learning Space 3.
@@ -351,11 +356,13 @@ I was in active communication with other teams and implemented the necessary end
   * I was responsible for the clicking on functionality of enrolled courses of the user
   * I was responsible for showing the e-mail of the user
   * I was responsible for showing about me of the user
-  * I was responsible for icon,text,clicking on functionality of channge password and edit profile
+  * I was responsible for icon,text,clicking on functionality of change password and edit profile
 * I was responsible for introducing Marquee Text in home page.
 * I was responsible for fixing typos in Android.
 * I was responsible for design and implementation of sign-in page
 * I was responsible for design and implementation of sign-up page
+* I introduced model-service-view pattern into our android repository.
+* I introduced retrofit library into our android repository.
 
 **Main Contributions:** 
 * I have implemented Learning Space Stage 2,3, listing all learning spaces and reset password api infrastructure for Android.
