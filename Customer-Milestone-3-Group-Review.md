@@ -392,11 +392,19 @@ What we are planning to implement for final milestone:
 * Reset Password: http://3.89.218.253:8000/app/forget-password/
 * Enrolled Learning Spaces List: http://3.89.218.253:8000/app/enrolled-learning-spaces/
 * Leave Learning Space: http://3.89.218.253:8000/app/leave-learning-space/
+* User from ID: http://3.89.218.253:8000/app/user-from-id/
+* Favorite a Learning Space: http://3.89.218.253:8000/app/favorite/
+* Unfavorite a Learning Space: http://3.89.218.253:8000/app/unfavorite/
+* Note: http://3.89.218.253:8000/app/note/
+* User from Username: http://3.89.218.253:8000/app/user_id_from_username/
+* Annotation: http://3.89.218.253:8001//app/annotation/
+* Delete an annotation: http://3.89.218.253:8001//app/delete-annotation/
 
 ▪ Three examples of API calls corresponding to core functionality of your application,
 with instructions to access the functionality
 
-  [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/c2722cc093bd32e096c2?action=collection%2Fimport)
+ [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/21795478-1fe38532-dcb1-4ff8-b48e-7241cdd7a964?action=collection%2Ffork&collection-url=entityId%3D21795478-1fe38532-dcb1-4ff8-b48e-7241cdd7a964%26entityType%3Dcollection%26workspaceId%3D18221bf3-8b94-41b2-b92d-be7fb0287f64)
+
 
 
 
