@@ -27,6 +27,7 @@
 ### Profile page
 
 [pages/profile/index.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/pages/profile/index.js)
+
 [components/profile/Sidebar.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/profile/Sidebar.js)
 
 <img width="1324" alt="image" src="https://user-images.githubusercontent.com/43001709/210265088-1e4d066c-dddc-461f-843f-79aea1dbcc9a.png">
@@ -40,8 +41,11 @@
 ### Homepage
 
 [pages/homepage/index.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/pages/homepage/index.js)
+
 [components/homepage/Footer.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/homepage/Footer.js)
+
 [components/homepage/Forum.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/homepage/Forum.js)
+
 [components/homepage/SearchBar.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/homepage/SearchBar.js)
 
 <img width="1325" alt="image" src="https://user-images.githubusercontent.com/43001709/210265130-b14d26e4-e1f1-460a-8287-7f238afdf725.png">
@@ -61,9 +65,13 @@
 ### Learning space - detail page
 
 [/pages/detail/[id].js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/pages/detail/%5Bid%5D.js)
+
 [/components/detail/DetailContributors.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/detail/DetailContributors.js)
+
 [/components/detail/DetailInfoPage.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/detail/DetailInfoPage.js)
+
 [/components/detail/DetailMain.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/detail/DetailMain.js)
+
 [Footer.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/detail/Footer.js)
 
 <img width="1321" alt="image" src="https://user-images.githubusercontent.com/43001709/210265216-57ce1535-fd30-483d-a259-07d4f199fde8.png">
@@ -72,11 +80,17 @@
 ### Resource - View
 
 [/pages/resource/[id].js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/pages/resource/%5Bid%5D.js)
+
 [/components/resource/ResourceSidebar.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/resource/ResourceSidebar.js)
+
 [/components/resource/subpages/Contributors.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/resource/subpages/Contributors.js)
+
 [/components/resource/subpages/Main.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/resource/subpages/Main.js)
+
 [/components/resource/subpages/PersonalNotes.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/resource/subpages/PersonalNotes.js)
+
 [/components/resource/subpages/ProfileCard.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/resource/subpages/ProfileCard.js)
+
 [index.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/resource/subpages/index.js)
 
 <img width="998" alt="image" src="https://user-images.githubusercontent.com/43001709/210265293-cd25edb7-12e4-47bd-a48c-73855df845d9.png">
@@ -102,7 +116,9 @@
 ### Add resource
 
 [/pages/addcontent/[id].js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/pages/addcontent/%5Bid%5D.js)
+
 [/components/addcontent/AddContentPage.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/addcontent/AddContentPage.js)
+
 [/components/addcontent/ContentAdd.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/addcontent/ContentAdd.js)
 
 <img width="993" alt="image" src="https://user-images.githubusercontent.com/43001709/210265715-ab6cc185-ed02-4db4-9dfc-157f23356520.png">
@@ -110,7 +126,9 @@
 ### Edit resource
 
 [/pages/edit-resource/[id].js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/pages/edit-resource/%5Bid%5D.js)
+
 [/components/edit-resource/EditResourcePage.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/edit-resource/EditResourcePage.js)
+
 [/components/edit-resource/ResourceEdit.js](https://github.com/bounswe/bounswe2022group1/blob/frontend/frontend/components/edit-resource/ResourceEdit.js)
 
 <img width="997" alt="image" src="https://user-images.githubusercontent.com/43001709/210265860-3732a316-42e2-4717-8307-70bfdccf9b1b.png">
