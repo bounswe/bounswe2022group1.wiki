@@ -1319,7 +1319,7 @@ I actually noted what I have done in this [link](https://github.com/bounswe/boun
 * I was responsible for preparing API endpoint docs for the endpoints I have written. 
 
  
-**Main Contributions for Milestone 3:** The backend team at Budemi (consistin of me and Kadir Kalkan) worked really well together and were super organized. We were able to create a bunch of endpoints that made things easier for the frontend and mobile teams, and it was all because we had such a strong team dynamic. We all helped each other out and learned from each other throughout the project. My specific responsibilities included implementing and bugfixing the codebase, annotations, and deployment. I've listed my contributions below for you to check out.
+**Main Contributions for Milestone 3:** The backend team at Budemi (consisting of me and Kadir Kalkan) worked really well together and were super organized. We were able to create a bunch of endpoints that made things easier for the frontend and mobile teams, and it was all because we had such a strong team dynamic. We all helped each other out and learned from each other throughout the project. My specific responsibilities included implementing and bugfixing the codebase, annotations, and deployment. I've listed my contributions below for you to check out.
 
 * I bug fixed the profile page (when user enrolled and then disenrolled, our backend still showed her as enrolled). 
 * I implemented a functionality to favorite and unfavorite learning spaces (app/favorite and app/unfavorite). 
