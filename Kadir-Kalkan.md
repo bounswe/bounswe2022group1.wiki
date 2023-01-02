@@ -61,3 +61,17 @@ I am a senior computer engineering student at Boğaziçi University.
 
 
 </details>
+
+<details>
+  <summary>Week 13</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Attended Customer Milestone 3 presentations|3h|Meeting|
+  |Create Learning Spaces and Add Resources [#944](https://github.com/bounswe/bounswe2022group1/issues/944)|3.5h|Documentation|
+  |Unit Tests Part of the Final Milestone [#954](https://github.com/bounswe/bounswe2022group1/issues/954) |2h|Documentation|
+  |Individual Milestone Report [#953](https://github.com/bounswe/bounswe2022group1/issues/953) |3h|Documentation|
+  |API Endpoints Part of the Final Milestone [#952](https://github.com/bounswe/bounswe2022group1/issues/952) |2.5h|Documentation|
+  
+
+</details>
