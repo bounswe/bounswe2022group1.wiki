@@ -653,16 +653,16 @@ Final Milestone
 **Responsibilities:**
 
 - I was responsible for adding new fields to learning space model
-- I was responsible for implementing taking note to a content endpoint
+- I was responsible for implementing taking notes to a content endpoint
 - I was responsible for implementing a previously created note edit endpoint
-- I was responsible for implementing a get method to retrieve user id from username
+- I was responsible for implementing a get method to retrieve the user id from the username
 - I was responsible for adding .env files to the backend project
 - I was responsible for changing the type of the image field of the profile model to TextField
 - I was responsible for updating the API documentation with new endpoints and changes in existing endpoints
 - I was responsible for writing unit tests for the endpoints that I implemented
-- I was responsible for implementing profile page update endpoint
-- I was responsible for implementing unit test for new endpoints
-- I was responsible for creating meaningful learning spaces an adding resources to these learning spaces on the deployed application
+- I was responsible for implementing the profile page update endpoint
+- I was responsible for implementing unit tests for new endpoints
+- I was responsible for creating meaningful learning spaces and adding resources to these learning spaces on the deployed application
 - I was responsible for fixing the bug in the taking note feature (A user can only see his/her own note)
 - I was responsible for writing API Endpoints Part of the Final Milestone
 - I was responsible for writing Individual Milestone Report for the Final Milestone
@@ -671,17 +671,17 @@ Final Milestone
 -  I was responsible for meeting with my team members to get ready for the Final Milestone presentation 
  
 **Main Contributions:**
-As a member of the Budemi backend team, I was responsible for a range of tasks that contributed significantly to the success of the application. I implemented several API endpoints, including those for taking and editing notes and updating user profiles. These features were crucial to the functionality and usability of the application. Additionally, I was responsible for debugging and resolving issues, such as the bug that prevented users from seeing other user's notes. I also created meaningful learning spaces and added resources to these learning spaces on the deployed application, which helped us to present a more realistic application. In addition to these implementation tasks, I played a vital role in the review process, providing valuable feedback and guidance on my team member's pull requests and issues. I also contributed to the team's preparation for the final milestone presentation by participating in meetings and collaborating with my teammates. Overall, my contributions were instrumental in the successful development and deployment of the Budemi application.
+As a member of the Budemi backend team, I was responsible for a range of tasks that contributed significantly to the success of the application. I implemented several API endpoints, including those for taking and editing notes and updating user profiles. These features were crucial to the functionality and usability of the application. Additionally, I was responsible for debugging and resolving issues, such as the bug that prevented users from seeing other users' notes. I also created meaningful learning spaces and added resources to these learning spaces on the deployed application, which helped us to present a more realistic application. In addition to these implementation tasks, I played a vital role in the review process, providing valuable feedback and guidance on my team member's pull requests and issues. I also contributed to the team's preparation for the final milestone presentation by participating in meetings and collaborating with my teammates. Overall, my contributions were instrumental in the successful development and deployment of the Budemi application.
 
-- I edited learning space model fields as front-end and mobile team requested
-- I implemented new endpoints such as taking notes, editing notes, getting user id from username and updating profile page
-- I added .env files to the backend project in order to run the project in different platforms
-- I changed the type of the image field of the profile model to TextField because in that way other team would implement their functionalities easily
+- I edited learning space model fields as the front-end and mobile teams requested
+- I implemented new endpoints such as taking notes, editing notes, getting the user id from the username, and updating the profile page
+- I added .env files to the backend project to run the project on different platforms
+- I changed the type of the image field of the profile model to TextField because in that way other teams would implement their functionalities easily
 - I edited the API documentation with new features for easy understanding of endpoints
-- I implemented unit test for the new endpoints
-- I created meaningful learning spaces an added resources to these learning spaces on the deployed application in order to present our application to the customer more realistic
+- I implemented unit tests for the new endpoints
+- I created meaningful learning spaces and added resources to these learning spaces on the deployed application to present our application to the customer more realistic
 - I fixed the bug in the taking note feature (A user can only see his/her own note)
-- I contributed to creation of Final Milestone by adding API Endpoints and Unit Tests parts
+- I contributed to the creation of Final Milestone by adding API Endpoints and Unit Tests parts
 - I added Individual Milestone Report for the Final Milestone
 - I reviewed my backend team member Ege's pull requests and issues
 -  I attended project meetings regularly
@@ -717,20 +717,19 @@ As a member of the Budemi backend team, I was responsible for a range of tasks t
 **Unit Tests:**
 Unit tests are an essential part of the software development process, and are particularly important for the backend of our application Budemi. By writing unit tests for the backend, we can verify that the code is doing what it's supposed to do and that it is handling edge cases and error conditions correctly. This can help us catch bugs early on and prevent them from becoming more serious issues down the line. In addition, unit tests can make it easier to maintain and update the backend code over time, as we can use them to ensure that changes don't break any existing functionality. Overall, unit tests are an important tool for ensuring the quality and reliability of the backend of our application, and are well worth the effort to implement.
 
-- I implemented unit tests for profile endpoint
-- I implemented unit tests for note endpoint
-- I implemented unit tests for getting user id endpoint
+- I implemented unit tests for the profile endpoint
+- I implemented unit tests for the note endpoint
+- I implemented unit tests for the getting user id endpoint
 
 * [Unit tests for profile page, taking notes feature and getting user id](https://github.com/bounswe/bounswe2022group1/pull/849)
 * [Unit test for profileApiView patch method is implemented](https://github.com/bounswe/bounswe2022group1/pull/860)
 
 
 **Additional Information:**
-Despite facing the challenge of losing one of our team members to the front-end team, the backend team was able to successfully implement all of the planned functionalities for the Budemi application.  Despite the setbacks, our backend team (me and Ege) was able to stay focused and motivated, and was able to deliver a high-quality product on time. This achievement is a testament to the team's dedication and hard work, and is a testament to the team's ability to adapt and overcome challenges. Additionally, I was in active communication with front-end and mobile teams, and provided the necessary endpoints when they requested them.
+Despite facing the challenge of losing one of our team members to the front-end team, the back-end team was able to successfully implement all of the planned functionalities for the Budemi application.  Despite the setbacks, our backend team (me and Ege) was able to stay focused and motivated and was able to deliver a high-quality product on time. This achievement is a testament to the team's dedication and hard work and is a testament to the team's ability to adapt and overcome challenges. Additionally, I was in active communication with front-end and mobile teams and provided the necessary endpoints when they requested them.
 
 </details>
 </details>
-
 
 
 
