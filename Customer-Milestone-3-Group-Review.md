@@ -378,7 +378,7 @@ Milestone3:
   | Frontend: Change Add Resource Functionality | [Issue#725](https://github.com/bounswe/bounswe2022group1/pull/725)|
   | Frontend: Add Markdown Resource | [Issue#751](https://github.com/bounswe/bounswe2022group1/pull/751)|
   | Frontend: Add Favorite and Unfavorite Functionalities | [Issue#792](https://github.com/bounswe/bounswe2022group1/pull/792)|
-  | Frontend: Display all LS info| [Issue#831](https://github.com/bounswe/bounswe2022group1/pull/831)|
+  | Frontend: Display all LS info | [Issue#831](https://github.com/bounswe/bounswe2022group1/pull/831)|
  
   |Pull Request Title|Link|
   |-----|:--------:|
