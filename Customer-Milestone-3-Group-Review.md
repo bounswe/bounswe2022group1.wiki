@@ -885,10 +885,10 @@ Provide a scenario that encompasses all core functionalities of your project. De
 # Project Artifacts
 
 ## Manuals
-
-### System Manual for Android
+### for Android
 - Use Pixel 3a XL API 33 for emulator
-- Download [APK](https://github.com/bounswe/bounswe2022group1/blob/master/app-debug.apk) and use Android Studio
+  - Download [APK](https://github.com/bounswe/bounswe2022group1/blob/master/app-debug.apk) and use Android Studio
+  - [Or use android folder to build project with Android Studio](https://github.com/bounswe/bounswe2022group1/tree/master/android)
 - System Requirements:
   - 64-bit Microsoft® Windows® 8/10/11
   - x86_64 CPU architecture; 2nd generation Intel Core or newer, or AMD CPU with support for a [Windows Hypervisor] 
