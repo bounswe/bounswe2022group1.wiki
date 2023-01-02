@@ -345,4 +345,22 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 </details>
 
 
+<details>
+  <summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Meeting with Android Team #613 | 2h | Meeting |
+| Backend - Deployment into AWS #614 | 3h | Implementation |
+| I have prepared tests for discussion and search #635 | 2.30h | Implementation |
+| Backend Second Milestone Codebase organization #640 | 2.30h | Implementation |
+| Customer Milestone 2 | 4h | Meeting |
+| Milestone 2: Writing Executive Summary #666 | 1h | Task |
+| Milestone 2: Writing Standards Section #668  | 0.30h | Task |
+| Milestone 2: Added group review #671  | 1h | Task |
+
+</details>
+
+
 
