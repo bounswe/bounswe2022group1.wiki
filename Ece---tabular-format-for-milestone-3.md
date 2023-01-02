@@ -32,7 +32,7 @@
 
   |Pull Request Title|Link|
   |-----|:--------:|
-|Frontend resourcev1 - logo fix #871||
+|Frontend resourcev1 - logo fix |[PR#871](https://github.com/bounswe/bounswe2022group1/pull/871)|
 |personal notes is now only one single note |[PR#870](https://github.com/bounswe/bounswe2022group1/pull/870)|
 |empty url fields are replaced with non-empty string |[PR#854](https://github.com/bounswe/bounswe2022group1/pull/854)|
 |Frontend resourcev1 Edit resource & my notes |[PR#852](https://github.com/bounswe/bounswe2022group1/pull/852)|
