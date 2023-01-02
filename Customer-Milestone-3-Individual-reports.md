@@ -1436,8 +1436,8 @@ I have played an active role on duty assignments throughout the project. I have 
 * [Sequence Diagram Revisions](https://github.com/bounswe/bounswe2022group1/issues/309)
 * [Android Team Meeting](https://github.com/bounswe/bounswe2022group1/issues/357)
 * [Modifying Requirements](https://github.com/bounswe/bounswe2022group1/issues/421)
-* [Creating Individual Report Template for Milestone 1](https://github.com/bounswe/bounswe2022group1/issues/421)
-* [Scenario & Mockups](https://github.com/bounswe/bounswe2022group1/issues/421)
+* [Creating Individual Report Template for Milestone 1](https://github.com/bounswe/bounswe2022group1/issues/424)
+* [Scenario & Mockups](https://github.com/bounswe/bounswe2022group1/issues/438)
 
 #### a. Code Related Significant Issues for Milestone 2:
 
@@ -1448,7 +1448,7 @@ I have played an active role on duty assignments throughout the project. I have 
 * [Profile Page - Image POST API / Android #604](https://github.com/bounswe/bounswe2022group1/issues/604)
 * [APK Icon Set - Android #630](https://github.com/bounswe/bounswe2022group1/issues/630)
 
-#### a. Management Related Significant Issues for Milestone 2:
+#### b. Management Related Significant Issues for Milestone 2:
 
 * [Customer Meeting Evaluation - Android Team #503](https://github.com/bounswe/bounswe2022group1/issues/503)
 * [Android Team Meeting #515](https://github.com/bounswe/bounswe2022group1/issues/515)
@@ -1466,7 +1466,7 @@ I have played an active role on duty assignments throughout the project. I have 
 * [Added navigation bar to Create Profile #893](https://github.com/bounswe/bounswe2022group1/issues/893)
 * [Bugfix - Android #918](https://github.com/bounswe/bounswe2022group1/issues/918)
 
-#### a. Management Related Significant Issues for Milestone 3:
+#### b. Management Related Significant Issues for Milestone 3:
 
 * [Navigation Bar on All Pages - Android #769](https://github.com/bounswe/bounswe2022group1/issues/769)
 * [Changing Budemi APK icon - Android #796](https://github.com/bounswe/bounswe2022group1/issues/796)
