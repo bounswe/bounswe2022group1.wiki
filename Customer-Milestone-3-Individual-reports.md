@@ -305,14 +305,23 @@ It was my and other android team members' first time dealing with Kotlin. We had
 <br>
 </details>
 
+
 <details>
 <summary>Mustafa ATAY</summary>
 
 **Member:**
-Mustafa Atay, Group1, Backend, Online Learning Project (OLP) - Budemi, [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Mustafa-Atay)
+Mustafa Atay, Group1, Backend (milestone 1 and 2), Frontend (milestone 3), Online Learning Project (OLP) - Budemi, [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Mustafa-Atay)
 
 **Responsibilities:**
 
+<details>
+<summary>Milestone 1</summary>
+ I was responsible for creating the initial Django project. I took responsibility for dockerization. I organized the file structure so that all teams could work together. Also, I was responsible for updating the fundamental features page. I added some selected Udemy courses to the group's Udemy account. Moreover, I prepared the project plan for backend team and API documentation.
+
+</details>
+
+<details>
+<summary>Milestone 2</summary>
 - I was responsible for adding environment variables to the backend project.
 - I was responsible for creating models and serializers for the learning space.
 - I was responsible for implementing content and learning space APIs.
@@ -326,43 +335,125 @@ Mustafa Atay, Group1, Backend, Online Learning Project (OLP) - Budemi, [Personal
 - I was responsible for writing unit tests for the endpoints that I implemented.
 - I was responsible for reviewing the issue and pull requests of my friends.
 - I was responsible for explaining how to use docker to run backend code to the Android team.
+</details>
+
+<details>
+<summary>Milestone 3</summary>
+- I was responsible for creating a new theme with colors and fonts and a new logo.
+- I was responsible for implementing theme change in frontend.
+- I was responsible for updating UI of profile pages and sidebar.
+- I was responsible for updating footer.
+- I was responsible for updating favicon of website.
+- I was responsible for researching annotations on frontend.
+- I was responsible for implementing text and image annotations on frontend.
+- I was responsible for connecting text and image annotatitons to our backend.
+- I was responsible for updating UI of landing page and detail page.
+- I was responsible for debugging "newly added learning space not shown" error.
+- I was responsible for updating UI of resource page.
+- I was responsible for updating UI of add and edit resource pages.
+- I was responsible for fixing "bugy profile page update functionality".
+- I was responsible for updating UX and UI of profile page.
+- I was responsible for creating mock data for the final presentation.
+</details>
 
 **Main Contributions:**
 
-- I added usage of environment variables to the backend project.
-- I created and updated models and serializers for the learning space.
-- I implemented content and learning space endpoints (/app/content/, /app/learning-space/). Those endpoints both provide creating (put) and getting (get) data.
-- I implemented the content-list endpoint (/app/content-list/).
-- I implemented enroll endpoint (/app/enroll/).
-- I implemented "edit content API" (/app/content/) which was the first API for updating a model. I use partial update (PUT method).
-- I solved an issue about not being able to log out.
-- I worked on a bug preventing running backend tests.
-- I implemented image upload and retrieve functionality.
-- I updated API documentation according to the endpoints I wrote and updated.
-- I wrote unit tests for the endpoints that I implemented (learning space, content, content list, enroll).
-- I reviewed the issue and pull requests of my friends.
-- I explained how to use docker to run backend code to the Android team.
+<details>
+<summary>Milestone 1</summary>
+I have made further contributions while initializing the project. I dockerized the backend project. I took a role while selecting the tech stack we will use as a team. Moreover, I updated the fundamental features page, added Udemy courses to our group account, and prepared project plan and API documentation.
+
+</details>
+
+<details>
+<summary>Milestone 2</summary>
+I was responsible for implementing the initial models, serializers, update method, and image uploading for the project. I took the lead in researching and learning about these areas in Django, which helped make the work of my teammates easier. In addition, I actively participated in weekly meetings and played a key role in determining the frontend UX and backend design for the project.
+</details>
+
+<details>
+<summary>Milestone 3</summary>
+After failure of web during the milestone 2 presentation, I switched from the backend team to the frontend team because I had more experience with React than other members of the backend team. I wanted to contribute to the team by creating a new UI and bringing the Android and frontend teams together under one theme. In addition to updating the UI, I also worked to improve the organization of the team and followed up with each member's progress, including Hüseyin Seyid Kaplan, to meet deadlines. On the technical side, I implemented fully functional text and image annotations that followed W3 standards, and also helped the backend team implement the annotations API. I believe my efforts in the frontend team had a significant impact in milestone 3 and also had a positive influence on backend and android teams.
+
+</details>
 
 #### a. Code Related Significant Issues:
 
+<details>
+<summary>Milestone 1</summary>
+- Dockerization and Deployment into AWS EC2: https://github.com/bounswe/bounswe2022group1/issues/345
+- Initialization of project: https://github.com/bounswe/bounswe2022group1/issues/354
+- Organizing file structure: https://github.com/bounswe/bounswe2022group1/issues/352
+</details>
+
+<details>
+<summary>Milestone 2</summary>
 - [Backend - models for learning space](https://github.com/bounswe/bounswe2022group1/issues/507)
 - [Backend - fix "module not found: knox" error](https://github.com/bounswe/bounswe2022group1/issues/506)
 - [Backend - edit content api](https://github.com/bounswe/bounswe2022group1/issues/533)
 - [Backend: Logout Endpoint](https://github.com/bounswe/bounswe2022group1/issues/531)
 - [Backend - [BUG] Can Not Run Unittests](https://github.com/bounswe/bounswe2022group1/issues/539)
 - [Backend - Implementing Image Upload](https://github.com/bounswe/bounswe2022group1/issues/546)
+</details>
+
+<details>
+<summary>Milestone 3</summary>
+- [Frontend - Creating New UI Theme](https://github.com/bounswe/bounswe2022group1/issues/720)
+- [Frontend - Updating UI of Profile Pages and Side Bar](https://github.com/bounswe/bounswe2022group1/issues/753)
+- [Frontend - Updating Footer](https://github.com/bounswe/bounswe2022group1/issues/754)
+- [Frontend - updating favicon](https://github.com/bounswe/bounswe2022group1/issues/784)
+- [Frontend - Annotation Research](https://github.com/bounswe/bounswe2022group1/issues/785)
+- [Frontend - Updating UI of Landing Page, and Detail Page](https://github.com/bounswe/bounswe2022group1/issues/874)
+- [Frontend - Newly Added Learning Space Not Show Error](https://github.com/bounswe/bounswe2022group1/issues/875)
+- [Frontend - Updating UI of Resource Page](https://github.com/bounswe/bounswe2022group1/issues/878)
+- [Frontend - Updating UI of Add and Edit Resource Pages](https://github.com/bounswe/bounswe2022group1/issues/879)
+- [Frontend - Profile Page Update Functionality Not Working](https://github.com/bounswe/bounswe2022group1/issues/880)
+- [Frontend - Updating UX/UI of Profile Page](https://github.com/bounswe/bounswe2022group1/issues/882)
+</details>
 
 #### a. Management Related Significant Issues:
 
+<details>
+<summary>Milestone 1</summary>
+- Checking and updating fundamental features page: https://github.com/bounswe/bounswe2022group1/issues/304
+- Adding courses to Udemy account: https://github.com/bounswe/bounswe2022group1/issues/328
+- Preparing project plan: https://github.com/bounswe/bounswe2022group1/issues/459
+- Preparing API documentation: https://github.com/bounswe/bounswe2022group1/issues/403
+</details>
+
+<details>
+<summary>Milestone 2</summary>
 - [[BUG] issue template doesn't work](https://github.com/bounswe/bounswe2022group1/issues/508)
 - [Backend - updating API Doc](https://github.com/bounswe/bounswe2022group1/issues/595)
+</details>
+
+<details>
+<summary>Milestone 3</summary>
+- [Changing Theme and Logo](https://github.com/bounswe/bounswe2022group1/issues/719)
+- [Backend - updating API Doc](https://github.com/bounswe/bounswe2022group1/issues/595)
+- [Mustafa Atay - Creating Mock Data](https://github.com/bounswe/bounswe2022group1/issues/883)
+- [Mustafa Atay - Milestone 3 Reports](https://github.com/bounswe/bounswe2022group1/issues/958)
+</details>
 
 **Pull Requests:**
 
+<details>
+<summary>Milestone 1</summary>
+- Organize The Folder Structure : https://github.com/bounswe/bounswe2022group1/pull/350
+</details>
+
+<details>
+<summary>Milestone 2</summary>
 - [Backend First Models, Serializers and Implementation of Environment Variables](https://github.com/bounswe/bounswe2022group1/pull/513)
 - [Backend Content Update Api](https://github.com/bounswe/bounswe2022group1/pull/538)
 - [Backend image storing](https://github.com/bounswe/bounswe2022group1/pull/571)
 - [Backend tests](https://github.com/bounswe/bounswe2022group1/pull/633)
+</details>
+
+<details>
+<summary>Milestone 3</summary>
+- [Frontend UI update](https://github.com/bounswe/bounswe2022group1/pull/766)
+- [Frontend Annotations](https://github.com/bounswe/bounswe2022group1/pull/846)
+- [update ui of landing page, detail page and fix containers](https://github.com/bounswe/bounswe2022group1/pull/873)
+</details>
 
 **Unit Tests:**
 
@@ -374,9 +465,14 @@ Codes are here: [#633](https://github.com/bounswe/bounswe2022group1/pull/633)
 - I prepared unit tests for content enroll
 
 **Additional Information:**
-I implemented the first models, serializers, update method, and image uploading of the project. I researched and explored those Django-related areas first and made my friends' work easier. Moreover, I always contributed to our weekly meetings actively. I have a high impact on deciding our high-level UI and backend design.
+
+<details>
+<summary>Milestone 1</summary>
+I had been working on this project and fulfilling my responsibilities as expected since the beginning of the class. I took further responsibility while creating initial Django project and application. However, I had a family-related urgency last week of the Milestone 1 deadline (27.10.2022 - 30.10.2022) and had to return to my family house. Unfortunately, I couldn't contribute a lot during that period.
+</details>
 
 </details>
+
 
 
 <details>
