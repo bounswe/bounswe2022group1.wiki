@@ -464,6 +464,20 @@ Milestone3:
 | Commands of the nextjs is added | [656](https://github.com/bounswe/bounswe2022group1/pull/656) |
 | Instructions of frontend is added to Readme | [667](https://github.com/bounswe/bounswe2022group1/pull/667) |
 
+  |Milestone 3 Pull Request Title|Link|
+  |-----|:--------:|
+| (Review) empty url fields are replaced with non-empty string | [852]( https://github.com/bounswe/bounswe2022group1/pull/852) |
+| (Review) Home Page Favorite Learning Spaces  | [#848](https://github.com/bounswe/bounswe2022group1/pull/848) |
+| (Review) Instructions of Frontend App Dependencies Updated | [889](https://github.com/bounswe/bounswe2022group1/pull/889) |
+| (Review) Backend dev test bugfix | [856]( https://github.com/bounswe/bounswe2022group1/pull/856) |
+| Frontend-Kadir -> Frontend: Homepage, Profile |  [857]( https://github.com/bounswe/bounswe2022group1/pull/857) |
+| (Review) Unittests: content edit, fav, unfav user from id | [858]( https://github.com/bounswe/bounswe2022group1/pull/858) |
+| Frontend-kadir -> Frontend | [866]( https://github.com/bounswe/bounswe2022group1/pull/866) |
+| Frontend-Kadir -> Frontend: Homepage, Profile | [867]( https://github.com/bounswe/bounswe2022group1/pull/867) |
+| Frontend-kadir -> Frontend | [867]( https://github.com/bounswe/bounswe2022group1/pull/867) |
+| (Rewview) Currently, a user can see all notes, but a user can only see his/her own note. I fixed this bug | [869]( https://github.com/bounswe/bounswe2022group1/pull/869) |
+| Frontend -> Master | [899]( https://github.com/bounswe/bounswe2022group1/pull/899)|
+
 #### Ahmet Cemil YAZICI
   |Issue Title|Link|
   |-----|:--------:|
