@@ -453,7 +453,7 @@ also provide instructions for use with an emulator.
 # Software Package
 
 ## Deployed Software
-Our frontend software is deployed at http://budemii.space/homepage  an the backend software is deployed at: http://3.89.218.253:8000/. The annotations server is running at  http://3.89.218.253:8001/. 
+Our frontend software is deployed at http://budemii.space/  an the backend software is deployed at: http://3.89.218.253:8000/. The annotations server is running at  http://3.89.218.253:8001/. 
 
 
 ## Final Release
