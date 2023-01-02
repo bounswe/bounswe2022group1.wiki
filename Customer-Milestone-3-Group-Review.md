@@ -818,11 +818,6 @@ Milestone3:
   |Added the deleted readme.md - Milestone 1|[PR Link](https://github.com/bounswe/bounswe2022group1/pull/460)|
 
 
-
-## Status of Deliverables 
-
-▪ Explain the changes you have made in Milestone 1 deliverables if you have made any  
-
 ## Progress according to requirements
 
 We have implemented the following requirements. Note: annotations are missing in frontend.
