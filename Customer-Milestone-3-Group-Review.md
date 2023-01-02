@@ -422,6 +422,6 @@ We haven't started implementing the Annotations into the project for this Milest
 
 ## Standards
 
-As we did not implement annotations yet, we did not have a chance to use W3C standards in implementing web annotations. In the following weeks, we will implement the annotations fully suiting the W3C standards. Apart from that, backend team writes their APIs as suiting REST standards: hence they write REST APIs. Such a suiting to REST standards facilitate mobile and frontend's adoption to our endpoints. 
+We implemented annotations in both the backend and frontend, following W3C standards. In the backend, we created a separate application, completely separate from the main backend app for annotations. Moreover, we store the annotations adhering to W3C standards. The frontend also adheres to the same standards to use W3C web annotations.   In addition, the backend team wrote their APIs in a way that adheres to REST standards, making it easier for the mobile and frontend teams to use our endpoints. By adhering to these standards, we were able to facilitate the adoption of our APIs by other teams.
 
 #### Author: Ege Onur Tağa
