@@ -836,7 +836,7 @@ Week11: [Upvote and Unvote functionality is needed.](https://github.com/bounswe/
 Week11: [Edit resource functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/698)<br>
 Week11: [Taking notes functionality is needed.](https://github.com/bounswe/bounswe2022group1/issues/699)<br>
 Week12: [Deliverables for Milestone3](https://github.com/bounswe/bounswe2022group1/pull/843)<br>
-Week13: [Milestone3: Group Review](https://github.com/bounswe/bounswe2022group1/issues/948)
+Week13: [Milestone3: Group Review](https://github.com/bounswe/bounswe2022group1/issues/948)<br>
 Week13: [Milestone 3: Scenario and Mockup for Android](https://github.com/bounswe/bounswe2022group1/issues/957)
 
 **Pull Requests:**<br>
