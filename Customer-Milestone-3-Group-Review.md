@@ -931,6 +931,25 @@ We implemented annotations in both the backend and frontend, following W3C stand
 
 ### Frontend
 **User:**
+  - First a user should sign in to the system, if user doesn't have an account, must create an account via sign up page.
+![image](https://user-images.githubusercontent.com/32467338/210268691-eb82a1b5-18a2-4ec0-9cb6-cc6e1b6b4452.png)
+  - After authorization credentials entered, user is directed to the profile page where user's favourite spaces and infos listed.
+![image](https://user-images.githubusercontent.com/32467338/210268803-b0d7561f-7a10-4aed-9253-49bc536183b3.png)
+![image](https://user-images.githubusercontent.com/32467338/210268875-0d29add9-c58d-471b-92a4-e79c04afb8f8.png)
+  - User can edit 'About Me' section via clicking to the pencil icon or change profile photo by clicking on current photo.
+![image](https://user-images.githubusercontent.com/32467338/210269085-056e405d-6dfd-456f-aca7-ef29f63bd168.png)
+  - User can change password via 'Change Password' section in left sidebar.
+![image](https://user-images.githubusercontent.com/32467338/210269128-721e6f30-7ab3-4c10-b25b-c147ead20d6b.png)
+  - User can do these 4 actions on home page: switching to the home page, viewing a learning space, searching with typing or clicking on any tag and adding a new learning space.
+![image](https://user-images.githubusercontent.com/32467338/210269457-0b58ce81-1660-43e7-8597-69ddbfceef30.png)
+  - User can create a new learning space by filling the required fields.
+![image](https://user-images.githubusercontent.com/32467338/210269552-c9fa4fed-e2ac-430e-a6bc-8165a66eed2f.png)
+  - User can do these 6 actions on space detail page: joining or leaving from space, adding a new resource to the current learning space if is member of space, joining or leaving from space, seeing the resource list, seeing the members of this learning space, seeing the creating date of this learning space and adding favourite space list of learning space.
+![image](https://user-images.githubusercontent.com/32467338/210270187-b9bd34c2-bf77-4ce6-b76a-b635eb275438.png)
+  - By clicking on any resource, user is directed to resource detail page. In this page user can do such actions: displaying the contributors and notes on the left sidebar, giving an upvote or a downvote for this resource, looking at annotations, doing annotations, commenting on annotations and entering a comment for discussion.
+![image](https://user-images.githubusercontent.com/32467338/210271293-36644bf3-4316-4921-8b69-610ca7ac352c.png)
+![image](https://user-images.githubusercontent.com/32467338/210271304-d301c014-a730-4f0d-8e61-b9558bac0bac.png)
+![image](https://user-images.githubusercontent.com/32467338/210271395-a114a5b2-699f-4183-8dab-826dae6934a5.png)
 
 **System:**
   - 64-bit Microsoft® Windows® 8/10/11
