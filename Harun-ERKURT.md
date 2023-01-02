@@ -239,6 +239,107 @@ Hi, I am Harun. I am a computer engineering student at Boğaziçi University. I 
 
 </details>
 
+<details>
+  <summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended weekly meeting   | 1h | Meeting |
+| Attended the customer milestone.   | 4h | Meeting |
+| Development of Sign in page for Android App [#439](https://github.com/bounswe/bounswe2022group1/issues/439)  | 8h | Task |
+| Participated to Meeting [#13](https://github.com/bounswe/bounswe2022group1/wiki/Meeting-%2313)   | 1h | Meeting |
+| [Meeting with the Android team for milestone1](https://github.com/bounswe/bounswe2022group1/issues/440) | 2h | Meeting |
+| Harun ERKURT - Individual Contribution Report  | 1h | Task |
+| Preparing a presentation and scenarios for Milestone 1 Customer Meeting | 1h | Task |
+
+</details>
+
+
+<details>
+  <summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting, PS and Lecture  | 4h | Meeting |
+| Android sign-in page is connected to the backend [442](https://github.com/bounswe/bounswe2022group1/issues/442)   | 4h | Implementation |
+| Meeting with the Android team [445](https://github.com/bounswe/bounswe2022group1/issues/445) | 4h | Meeting |
+| Meeting with the Android team [446](https://github.com/bounswe/bounswe2022group1/issues/446) | 6h | Meeting |
+
+</details>
+
+
+<details>
+  <summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting, PS and Lecture  | 4h | Meeting |
+| Studying Retrofit   | 6h | Research |
+
+
+</details>
+
+
+<details>
+  <summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS and Lecture  | 3h | Meeting |
+| Attended the weekly meeting  | 2h | Meeting |
+| Studying Kotlin   | 10h | Research |
+
+
+</details>
+
+
+<details>
+  <summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS and Lecture  | 3h | Meeting |
+| Attended the weekly meeting  | 1h | Meeting |
+| Meeting with Android Team [544](https://github.com/bounswe/bounswe2022group1/issues/544) | 4h | Meeting |
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS and Lecture  | 3h | Meeting |
+| Attended the weekly meeting  | 1h | Meeting |
+| Development of Homepage [#542](https://github.com/bounswe/bounswe2022group1/issues/542) | 4h | Implementation |
+| Development of New Architecture for android app [#639](https://github.com/bounswe/bounswe2022group1/issues/639) | 12h | Implementation |
+| Add open source softwares to the project. Update Gradle and adjust all settings of the app [#639](https://github.com/bounswe/bounswe2022group1/issues/639) | 4h | Implementation |
+| Make all the designs in the application from scratch [#639](https://github.com/bounswe/bounswe2022group1/issues/639) | 15h | Implementation |
+| Development of Splash Screen [#639](https://github.com/bounswe/bounswe2022group1/issues/639) | 6h | Implementation |
+| Backend Connection [#639](https://github.com/bounswe/bounswe2022group1/issues/639) | 8h | Implementation |
+
+
+</details>
+
+
+<details>
+  <summary>Week 10</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Meeting with Android Team | 2h | Meeting |
+| Group Review and UI/UX Android for Milestone2. | 3h | Implementation |
+| Customer Milestone 2 | 4h | Meeting |
+| Re-reading and editing of all milestone 2  | 3h | Task |
+
+</details>
 
 
 </details>
