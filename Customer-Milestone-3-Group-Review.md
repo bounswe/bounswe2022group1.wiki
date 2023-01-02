@@ -981,14 +981,19 @@ We implemented annotations in both the backend and frontend, following W3C stand
 ![image](https://user-images.githubusercontent.com/32467338/210271304-d301c014-a730-4f0d-8e61-b9558bac0bac.png)
 ![image](https://user-images.githubusercontent.com/32467338/210271395-a114a5b2-699f-4183-8dab-826dae6934a5.png)
 
-**System:**
+**System for development mode:**
   - 64-bit Microsoft® Windows® 8/10/11
   - x86_64 CPU architecture; 2nd generation Intel Core or newer, or AMD CPU with support for a [Windows Hypervisor] 
   - 8 GB RAM or more
   - 8 GB of available disk space minimum (IDE + Required Packages)
   - 1280 x 800 minimum screen resolution
   - Run the code with `npm run dev` command in `frontend` folder
+  - Dockerize the application if you want via "docker build ."
   - Then you can use the BUDEMİ application
+
+**System for production mode:**
+ - You just need realiable internet connection and a browser.
+ - Then, go the budemii.space url.
 
 ## Software Requirements Specification (SRS)
 
