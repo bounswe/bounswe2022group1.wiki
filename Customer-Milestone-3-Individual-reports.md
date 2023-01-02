@@ -399,22 +399,16 @@ I implemented the first models, serializers, update method, and image uploading 
 * Preparation of milestone1
 
 </details>
-<br>
-
 <details>
 <summary> Milestone2: </summary>
 
 Preparing a homepage, preparing a splash screen, making the relevant settings on android studio. Developing a new architecture because the existing architecture has shortcomings.
 
 </details>
-<br>
-
 <details>
 <summary> Final Milestone: </summary>
 
 </details>
-<br>
-
 **Main Contributions:** 
 
 <details>
@@ -432,24 +426,17 @@ Preparing a homepage, preparing a splash screen, making the relevant settings on
 * I made an introduction to all group 1 about how to use github to have less conflict
 * I helped prepare the android related chapters for the milestone 1 report.
 
-
 </details>
-<br>
-
 <details>
 <summary> Milestone2: </summary>
 
 I developed a new architecture to strengthen the communication of the application with the backend, to reduce the errors that can be received and to develop better code. I also uploaded these codes to the android_main branch. I prepared the design for the home page and prepared the splash screen. Since I haven't been able to combine the codes of my other friends yet, we didn't show it during the presentation, but we will show it in the milestone 3 presentation.
 
 </details>
-<br>
-
 <details>
 <summary> Final Milestone: </summary>
 
 </details>
-<br>
-
 #### a. Code Related Significant Issues:
 
 <details>
@@ -460,8 +447,6 @@ I developed a new architecture to strengthen the communication of the applicatio
 * Signin Page Backend Connection and Design: https://github.com/bounswe/bounswe2022group1/issues/442
 
 </details>
-<br>
-
 <details>
 <summary> Milestone2: </summary>
 
@@ -472,14 +457,10 @@ I developed a new architecture to strengthen the communication of the applicatio
 * Integrating open source codes and libraries that can be used in the application: [Issue #639](https://github.com/bounswe/bounswe2022group1/issues/639)
 
 </details>
-<br>
-
 <details>
 <summary> Final Milestone: </summary>
 
 </details>
-<br>
-
 #### a. Management Related Significant Issues:
 
 <details>
@@ -496,8 +477,6 @@ I developed a new architecture to strengthen the communication of the applicatio
 * Android mockup and scenario for milestone1: https://github.com/bounswe/bounswe2022group1/issues/455
 
 </details>
-<br>
-
 <details>
 <summary> Milestone2: </summary>
 
@@ -507,14 +486,10 @@ I developed a new architecture to strengthen the communication of the applicatio
 * Meeting with Android team: [Issue #544](https://github.com/bounswe/bounswe2022group1/issues/544)
 
 </details>
-<br>
-
 <details>
 <summary> Final Milestone: </summary>
 
 </details>
-<br>
-
 **Pull Requests:**
 
 <details>
@@ -525,19 +500,14 @@ I developed a new architecture to strengthen the communication of the applicatio
 * Adding Android Latest Files to Master : https://github.com/bounswe/bounswe2022group1/pull/436
 
 </details>
-<br>
-
 <details>
 <summary> Milestone2: </summary>
 
 </details>
-<br>
-
 <details>
 <summary> Final Milestone: </summary>
 
 </details>
-<br>
 
 **Unit Tests:** I haven't implemented any unit tests.
 
@@ -549,23 +519,18 @@ I developed a new architecture to strengthen the communication of the applicatio
 It was difficult to determine in which language and platform we will do the project. My suggestion was to develop in flutter and I had flutter experience, but in the meeting, we decided to develop the project in kotlin and android studio. But since no one knows about kotlin and android studio, I researched courses about kotlin and android studio and shared them with my team.
 
 </details>
-<br>
-
 <details>
 <summary> Milestone2: </summary>
 
 I tried to develop a new architecture for android because the existing application had a lot of bugs and it was prolonging the code development process. Like other groups, a new architecture was needed for a better and more beautiful-looking application, but there was not enough time to migrate all the code to the existing architecture before the presentation. However, I have uploaded my enhancements to the android_main branch.
 
 </details>
-<br>
-
 <details>
 <summary> Final Milestone: </summary>
 
 </details>
-<br>
-
 </details>
+
 <details>
 <summary>Kadir Kalkan</summary>
 
