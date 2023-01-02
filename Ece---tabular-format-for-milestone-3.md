@@ -32,6 +32,11 @@
 
   |Pull Request Title|Link|
   |-----|:--------:|
+|Frontend resourcev1 - logo fix #871||
+|personal notes is now only one single note |[PR#870](https://github.com/bounswe/bounswe2022group1/pull/870)|
+|empty url fields are replaced with non-empty string |[PR#854](https://github.com/bounswe/bounswe2022group1/pull/854)|
+|Frontend resourcev1 Edit resource & my notes |[PR#852](https://github.com/bounswe/bounswe2022group1/pull/852)|
+|Frontend resourcev1 |[PR#832](https://github.com/bounswe/bounswe2022group1/pull/832)|
   |Contents detail page - type: text (static) |[PR#524](https://github.com/bounswe/bounswe2022group1/pull/524), [PR#529](https://github.com/bounswe/bounswe2022group1/pull/529) |
 |Frontend content|[PR#588](https://github.com/bounswe/bounswe2022group1/pull/588)|
   |_Review:_ Milestone 1 report and approve pull request|[PR#476](https://github.com/bounswe/bounswe2022group1/issues/476)|
