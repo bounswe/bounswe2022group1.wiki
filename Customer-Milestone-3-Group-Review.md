@@ -599,9 +599,9 @@ You can install npm via https://docs.npmjs.com/downloading-and-installing-node-j
 
        2-Click on Open
 
-       3-Choose the directory deliverables/CMPE451_Customer_Presentation_Milestone_X/android folder
+       3-Choose the directory android folder
 
-       4-Click on Run
+       4-Click on Run (Use Pixel 3A XL API 33 for better experience)
 
 
 
