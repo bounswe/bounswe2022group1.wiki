@@ -21,6 +21,44 @@
 Tabular format
 
 #### Osman Fehmi Albayrak
+
+<details>
+<summary>
+Milestone1:
+</summary>
+
+  |Issue Title|Link|
+  |-----|:--------:|
+  | Reviewing the UML Class Diagram | [Issue #290](https://github.com/bounswe/bounswe2022group1/issues/290) |
+  | Decided tools with team members | [Issue #315](https://github.com/bounswe/bounswe2022group1/issues/315) |
+  | Initial pages for android | [Issue #333](https://github.com/bounswe/bounswe2022group1/issues/333) |
+  | Organized our Kotlin Project folder | [Issue #341](https://github.com/bounswe/bounswe2022group1/issues/341) |
+  | Implemented the Landing Page for android | [Issue #339](https://github.com/bounswe/bounswe2022group1/issues/339) |
+  | Android team meeting - planning for Milestone1 | [Issue #356](https://github.com/bounswe/bounswe2022group1/issues/356) |
+  | Android team meeting - Kotlin backend connection | [Issue #385](https://github.com/bounswe/bounswe2022group1/issues/385) |
+  | Android team meeting - finalizing project for Milestone1 | [Issue #386](https://github.com/bounswe/bounswe2022group1/issues/386) |
+  | Implemented a swipe view for android | [Issue #391](https://github.com/bounswe/bounswe2022group1/issues/391) |
+  | Integrated the swipe view into the Landing Page | [Issue #393](https://github.com/bounswe/bounswe2022group1/issues/393) |
+  | Android team meeting - function implementations | [Issue #414](https://github.com/bounswe/bounswe2022group1/issues/414) |
+  | Designed a page for changing password | [Issue #422](https://github.com/bounswe/bounswe2022group1/issues/422) |
+  | Reviewed Sign-in page | [Issue #439](https://github.com/bounswe/bounswe2022group1/issues/439) |
+  | Prepared and updated Project Plan for android team | [Issue #441](https://github.com/bounswe/bounswe2022group1/issues/441) |
+  | Updated Scenario & Mockup for android | [Issue #443](https://github.com/bounswe/bounswe2022group1/issues/443) |
+  | Prepared Milestone1 deliverables for android | [Issue #446](https://github.com/bounswe/bounswe2022group1/issues/446) |
+  | Prepared structure for Milestone1 deliverables | [Issue #448](https://github.com/bounswe/bounswe2022group1/issues/448) |
+
+  | Pull Request Title                                  |                              Link                               |
+  | --------------------------------------------------- | :-------------------------------------------------------------: |
+  | Prepared folder for Milestone1 deliverables         | [PR#447](https://github.com/bounswe/bounswe2022group1/pull/447) |
+  | Initial setup and the landing page                  | [PR#337](https://github.com/bounswe/bounswe2022group1/pull/337) |
+  | Helped initial design of sign in and sign up pages: | [PR#353](https://github.com/bounswe/bounswe2022group1/pull/353) |
+</details>
+
+<details>
+<summary>
+Milestone2:
+</summary>
+
   |Issue Title|Link|
   |-----|:--------:|
   | Android team meeting for customer meeting evaluation | [Issue #503](https://github.com/bounswe/bounswe2022group1/issues/503) |
@@ -41,7 +79,6 @@ Tabular format
   | Android APK file generation | [Issue #629](https://github.com/bounswe/bounswe2022group1/issues/628) |
   | Preparing android UI/UX for Milestone2 with Omer| [Issue #643](https://github.com/bounswe/bounswe2022group1/issues/643) |
 
-
   |Pull Request Title|Link|
   |-----|:--------:|
   | Change password functionality and API call structure | [PR #568](https://github.com/bounswe/bounswe2022group1/pull/568) |
@@ -54,6 +91,61 @@ Tabular format
   | Reviewing Omer's add discussion implementation PR | [PR #610](https://github.com/bounswe/bounswe2022group1/pull/610) |
   | Reviewing Omer's Milestone2 directories PR | [PR #610](https://github.com/bounswe/bounswe2022group1/pull/610) |
   | Reviewing Omer's Milestone2 bug fix PR | [PR #644](https://github.com/bounswe/bounswe2022group1/pull/644) |
+</details>
+
+<details>
+<summary>
+Final Milestone:
+</summary>
+
+  |Issue Title|Link|
+  |-----|:--------:|
+  | Android team meeting for customer meeting evaluation | [Issue #503](https://github.com/bounswe/bounswe2022group1/issues/503) |
+  | Improved android UI: Background, button, and text style changes | [Issue #702](https://github.com/bounswe/bounswe2022group1/issues/702) |
+  | Implemented a page for profile editing | [Issue #709](https://github.com/bounswe/bounswe2022group1/issues/709) |
+  | Learning Space List page updated | [Issue #731](https://github.com/bounswe/bounswe2022group1/issues/731) |
+  | Android navigation bar updated | [Issue #734](https://github.com/bounswe/bounswe2022group1/issues/734) |
+  | Search bar moved to the home page | [Issue #767](https://github.com/bounswe/bounswe2022group1/issues/767) |
+  | Favorite learning spaces added to the home page | [Issue #772](https://github.com/bounswe/bounswe2022group1/issues/772) |
+  | Search View related Bug is fixed | [Issue #773](https://github.com/bounswe/bounswe2022group1/issues/773) |
+  | Favorite learning Spaces API connection is completed | [Issue #778](https://github.com/bounswe/bounswe2022group1/issues/778) |
+  | Resources of Fav. Learning Spaces are listed on the home page | [Issue #793](https://github.com/bounswe/bounswe2022group1/issues/793) |
+  | Making the navigation bar accessible from all pages | [Issue #795](https://github.com/bounswe/bounswe2022group1/issues/795) |
+  | Home Page Resource Owner Bug Fixed | [Issue #799](https://github.com/bounswe/bounswe2022group1/issues/799) |
+  | Resource Update Bug fixed | [Issue #805](https://github.com/bounswe/bounswe2022group1/issues/805) |
+  | Resource Notes GET Bug fixed | [Issue #806](https://github.com/bounswe/bounswe2022group1/issues/806) |
+  | Editing Note Functionality implemented | [Issue #807](https://github.com/bounswe/bounswe2022group1/issues/807) |
+  | Empty notes related Bug fixed | [Issue #811](https://github.com/bounswe/bounswe2022group1/issues/811) |
+  | Profile page is implemented | [Issue #841](https://github.com/bounswe/bounswe2022group1/issues/841) |
+  | Home page empty favorite learning spaces design | [Issue #847](https://github.com/bounswe/bounswe2022group1/issues/847) |
+  | Learning space menu is favorite bug fix | [Issue #865](https://github.com/bounswe/bounswe2022group1/issues/865) |
+  | Trying to implement W3C Annotations, but failed | [Issue #876](https://github.com/bounswe/bounswe2022group1/issues/876) |
+  | Preparing UI/UX design Android for Milestone2 with Omer | [Issue #643](https://github.com/bounswe/bounswe2022group1/issues/643) |
+  | Determining the objectives for the Milestone3 | [Issue #689](https://github.com/bounswe/bounswe2022group1/issues/689) |
+  | Necessary API updates for the profile page determined and requested from teammates | [Issue #711](https://github.com/bounswe/bounswe2022group1/issues/711) |
+  | Necessary API updates for learning spaces determined and requested from teammates | [Issue #712](https://github.com/bounswe/bounswe2022group1/issues/712) |
+  | Creating mock data for the Milestone 3 | [Issue #924](https://github.com/bounswe/bounswe2022group1/issues/924) |
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  | Android: UI improvements | [PR #703](https://github.com/bounswe/bounswe2022group1/pull/703) |
+  | Profile edit page implemented | [PR #710](https://github.com/bounswe/bounswe2022group1/pull/710) |
+  | Learning Space List UI updated | [PR #732](https://github.com/bounswe/bounswe2022group1/pull/732) |
+  | Android: Navigation Bar Improvements | [PR #733](https://github.com/bounswe/bounswe2022group1/pull/733) |
+  | Search bar moved to the home page | [PR #768](https://github.com/bounswe/bounswe2022group1/pull/768) |
+  | Favorite learning spaces are listed on home page | [PR #771](https://github.com/bounswe/bounswe2022group1/pull/771) | 
+  | Learning Space list connections done | [PR #775](https://github.com/bounswe/bounswe2022group1/pull/775) | 
+  | Resources of Fav. Learning Spaces on the Home Page | [PR #794](https://github.com/bounswe/bounswe2022group1/pull/794) |
+  | Android Home Page: Resource owner bug fixed | [PR #800](https://github.com/bounswe/bounswe2022group1/pull/800) |
+  | Resource Update Bug fixed | [PR #804](https://github.com/bounswe/bounswe2022group1/pull/804) |
+  | Notes bug fixed, update functionality implemented | [PR #808](https://github.com/bounswe/bounswe2022group1/pull/808) |
+  | Empty notes related bug fix | [PR #811](https://github.com/bounswe/bounswe2022group1/pull/811) |
+  | Profile page implementation is done | [PR #842](https://github.com/bounswe/bounswe2022group1/pull/842) |
+  | Home Page Favorite Learning Spaces | [PR #848](https://github.com/bounswe/bounswe2022group1/pull/848) |
+  | Check is favorite | [PR #864](https://github.com/bounswe/bounswe2022group1/pull/864) |
+  | Deliverable folder created and updated for android | [PR #916](https://github.com/bounswe/bounswe2022group1/pull/916) |
+  | APK added for deliverables | [PR #942](https://github.com/bounswe/bounswe2022group1/pull/942) |
+</details>
 
 
 
