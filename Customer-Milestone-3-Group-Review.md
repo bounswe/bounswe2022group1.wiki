@@ -908,7 +908,7 @@ We implemented annotations in both the backend and frontend, following W3C stand
 
 ## Scenarios
 
-Provide a scenario that encompasses all core functionalities of your project. Describe in detail the work that has been completed related to the features necessary to realize this scenario using your application.
+[Web: Scenario](https://github.com/bounswe/bounswe2022group1/wiki/Scenarios)
 
 
 # Project Artifacts
