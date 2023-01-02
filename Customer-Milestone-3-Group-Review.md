@@ -755,7 +755,7 @@ with instructions to access the functionality
 
 ## Annotations
 
-We haven't started implementing the Annotations into the project for this Milestone. In the following weeks, we are going to implement Annotations on text and images for the content pages.
+We have successfully implemented text and image annotations on the web version of our application using the Recogito.js and Annotorious.js libraries, which ensure compliance with W3 standards. Users can create, update, and delete annotations, as well as reply to existing ones. In contrast, implementing annotations on the Android version was more challenging due to the lack of Kotlin libraries, so annotations are currently not available on that platform. We have designed a visually appealing user interface that fits with our theme and placed a strong emphasis on user experience in the design of the annotations. In addition, we have implemented a simple cache system to reduce API calls and ensure that annotations are fully synchronized with our backend.
 
 ## Standards
 
