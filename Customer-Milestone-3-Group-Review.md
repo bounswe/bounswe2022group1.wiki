@@ -310,6 +310,16 @@ Tabular format
 
   |Pull Request Title|Link|
   |-----|:--------:|
+  |Implemented user_id to user retrieve functionality - Milestone 3|[Implemented user_id to user retrieve functionality](https://github.com/bounswe/bounswe2022group1/pull/756)|
+  |Backend dev favorite learning spaces - Milestone 3|[Backend dev favorite learning spaces](https://github.com/bounswe/bounswe2022group1/pull/760)|
+  |Implemented editing content - Milestone 3|[Implemented editing content](https://github.com/bounswe/bounswe2022group1/pull/761)|
+  |I implemented annotations support on the backend - Milestone 3|[I implemented annotations support on the backend.](https://github.com/bounswe/bounswe2022group1/pull/788)|
+  |Bugfixed the multiple favorites problem - Milestone 3|[Bugfixed the multiple favorites problem](https://github.com/bounswe/bounswe2022group1/pull/837)|
+  |Fixed the bug in the patch methd of profileApiView - Milestone 3|[Fixed the bug in the patch methd of profileApiView](https://github.com/bounswe/bounswe2022group1/pull/853)|
+  |Backend dev test bugfix - Milestone 3|[Backend dev test bugfix](https://github.com/bounswe/bounswe2022group1/pull/856)|
+  |Unittests: content edit, fav, unfav user from id - Milestone 3|[Unittests: content edit, fav, unfav user from id](https://github.com/bounswe/bounswe2022group1/pull/858)|
+  | Tests for get, post, patch, delete for annotation - Milestone 3| [Tests for get, post, patch, delete for annotation](https://github.com/bounswe/bounswe2022group1/pull/861) |
+  | Backend-Final Customer Milestone update - Milestone 3| [Backend-Final Customer Milestone update](https://github.com/bounswe/bounswe2022group1/pull/923)|
   |Backend dev discussion - Milestone 2|[Backend dev discussion](https://github.com/bounswe/bounswe2022group1/pull/547)|
   |Revert "Backend dev discussion" - Milestone 2|[Revert "Backend dev discussion"](https://github.com/bounswe/bounswe2022group1/pull/549)|
   |Backend dev discussion forum - Milestone 2|[Backend dev discussion forum](https://github.com/bounswe/bounswe2022group1/pull/550)|
@@ -323,6 +333,12 @@ Tabular format
   | Reviewing Kadir Kalkan's valid unique e-mail bugfix PR - Milestone 2 | [PR #566](https://github.com/bounswe/bounswe2022group1/pull/566) |
   | Reviewing Kadir Kalkan's password reset PR - Milestone 2 | [PR #562](https://github.com/bounswe/bounswe2022group1/pull/562) |
   | Reviewing Kadir Kalkan's profile page PR - Milestone 2| [PR #554](https://github.com/bounswe/bounswe2022group1/pull/554) |
+  |Added communicator in parentheses - Milestone 1|[PR Link](https://github.com/bounswe/bounswe2022group1/pull/300)|
+  |Backend-dev login-logout functionalities - Milestone 1|[PR Link](https://github.com/bounswe/bounswe2022group1/pull/364)|
+  |Added test cases for login, logout, register - Milestone 1|[PR Link](https://github.com/bounswe/bounswe2022group1/pull/367)|
+  |Adding the latest version of docker-configure.yml and Dockerfile - Milestone 1|[PR Link](https://github.com/bounswe/bounswe2022group1/pull/426)|
+  |Merging Backend-Development for the Customer Meeting - Milestone 1|[PR Link](https://github.com/bounswe/bounswe2022group1/pull/431)|
+  |Added the deleted readme.md - Milestone 1|[PR Link](https://github.com/bounswe/bounswe2022group1/pull/460)|
 
 
 
