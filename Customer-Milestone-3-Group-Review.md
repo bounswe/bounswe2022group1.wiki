@@ -446,6 +446,52 @@ Milestone3:
 | Frontend: Report of Group Meeting 28.11.2022 | [559](https://github.com/bounswe/bounswe2022group1/issues/559)|
 | Frontend: Extra group meeting with @ecesrkn |  [661](https://github.com/bounswe/bounswe2022group1/issues/661)|
   
+  |Milestone 3 Issue Title|Link|
+  |-----|:--------:|
+| Frontend: Homepage  | [579](https://github.com/bounswe/bounswe2022group1/issues/579) |
+| Frontend: Cards version  | [727](https://github.com/bounswe/bounswe2022group1/issues/727) |
+| Frontend: Creating Learning Space |  [728](https://github.com/bounswe/bounswe2022group1/issues/728) |
+| Backend: Photo of a Learning Space  | [729](https://github.com/bounswe/bounswe2022group1/issues/729) |
+| Backend: Cors problem  | [730](https://github.com/bounswe/bounswe2022group1/issues/730) |
+| Frontend: Meeting with @ecesrkn  | [748](https://github.com/bounswe/bounswe2022group1/issues/748) |
+| Frontend: Annotations #749  | [749](https://github.com/bounswe/bounswe2022group1/issues/749) |
+| Frontend: Homepage and Resource Page are Merged | [750](https://github.com/bounswe/bounswe2022group1/issues/750) |
+| Frontend: Solving @ecesrkn problems | [Link](https://github.com/bounswe/bounswe2022group1/commit/f45b76ef4904a187162095176383de7bbd76927f) |
+| Frontend: Home Button  | [822](https://github.com/bounswe/bounswe2022group1/issues/822) |
+| Frontend: New Version of the Homepage | [827](https://github.com/bounswe/bounswe2022group1/issues/827)|
+| Frontend: Forgot Password  | [819](https://github.com/bounswe/bounswe2022group1/issues/819) |
+| Frontend: Font is changed | [824](https://github.com/bounswe/bounswe2022group1/issues/824)|
+| Frontend: New Profile Page| [825](https://github.com/bounswe/bounswe2022group1/issues/825)|
+| Frontend: For Deployment| [830](https://github.com/bounswe/bounswe2022group1/issues/830) |
+| Frontend: Sync of the team | [820](https://github.com/bounswe/bounswe2022group1/issues/820) |
+| Frontend: AWS Account  | [821](https://github.com/bounswe/bounswe2022group1/issues/821) |
+| Backend: Cors problem  | [730](https://github.com/bounswe/bounswe2022group1/issues/730) |
+| Frontend: Sync with the Mobile team | [823](https://github.com/bounswe/bounswe2022group1/issues/823) |
+| Frontend: Create a Learning Space Page | [828](https://github.com/bounswe/bounswe2022group1/issues/828) |
+| empty url fields are replaced with non-empty string  | [852]( https://github.com/bounswe/bounswe2022group1/pull/852) |
+| Home Page Favorite Learning Spaces  | [848]( https://github.com/bounswe/bounswe2022group1/pull/848) |
+| Frontend: Last Meeting  | [855](https://github.com/bounswe/bounswe2022group1/issues/855) |
+| Backend dev test bugfix | [856]( https://github.com/bounswe/bounswe2022group1/pull/856) |
+| Frontend-Kadir -> Frontend: Homepage, Profile   | [857]( https://github.com/bounswe/bounswe2022group1/pull/857) |
+| Unittests: content edit, fav, unfav user from id | [858]( https://github.com/bounswe/bounswe2022group1/pull/858) |
+| Frontend-kadir -> Frontend  | [867]( https://github.com/bounswe/bounswe2022group1/pull/867) |
+| Instructions of Frontend App Dependencies Updated | [889](https://github.com/bounswe/bounswe2022group1/pull/889) |
+| Frontend: Mock Data  | [896](https://github.com/bounswe/bounswe2022group1/issues/896) |
+| Frontend: DockerHub  | [897](https://github.com/bounswe/bounswe2022group1/issues/897) |
+| Frontend: CI&CD  | [898](https://github.com/bounswe/bounswe2022group1/issues/898) |
+| Currently, a user can see all notes, but a user can only see his/her own note. I fixed this bug  | [869]( https://github.com/bounswe/bounswe2022group1/pull/869) |
+| Frontend -> Master   | [899]( https://github.com/bounswe/bounswe2022group1/pull/899) |
+| Frontend: Profile Page  | [900](https://github.com/bounswe/bounswe2022group1/issues/900) |
+| Frontend: Forgot Password  | [902](https://github.com/bounswe/bounswe2022group1/issues/902) |
+| Frontend: Mock Data  | [906](https://github.com/bounswe/bounswe2022group1/issues/906) |
+| Frontend: Last Sync  | [940](https://github.com/bounswe/bounswe2022group1/issues/940) |
+| Frontend: Mock Data | [936](https://github.com/bounswe/bounswe2022group1/issues/936) |
+| Frontend: Deployment of the final version  | [945](https://github.com/bounswe/bounswe2022group1/issues/945) |
+
+
+
+
+
   |Milestone 1 Pull Request Title|Link|
   |-----|:--------:|
   |Changes according to the new term #302|[PR#302](https://github.com/bounswe/bounswe2022group1/pull/302)|
