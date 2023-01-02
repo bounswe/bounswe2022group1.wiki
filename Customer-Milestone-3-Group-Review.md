@@ -232,6 +232,7 @@ Milestone3:
 | Frontend - Profile Page Update Functionality Not Working | [880](https://github.com/bounswe/bounswe2022group1/issues/880) |
 | Frontend - Updating UX/UI of Profile Page                | [882](https://github.com/bounswe/bounswe2022group1/issues/882) |
 | Mustafa Atay - Creating Mock Data                        | [883](https://github.com/bounswe/bounswe2022group1/issues/883) |
+| Mustafa Atay - Milestone 3 Reports                       | [958](https://github.com/bounswe/bounswe2022group1/issues/958) |
 
 | Pull Request Title                                        |                             Link                             |
 | --------------------------------------------------------- | :----------------------------------------------------------: |
