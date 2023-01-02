@@ -477,6 +477,32 @@ also provide instructions for use with an emulator.
 
 ## Unit tests
 
+Unit tests are a crucial aspect of software development as they aid in verifying that code is functioning correctly and as intended. By writing these tests, we can confirm that our code is correctly performing its intended tasks and correctly handling unexpected input or error conditions. This can ultimately save time and effort by identifying bugs early on and preventing them from becoming larger problems later.
+
+Django Rest Framework (DRF) is a comprehensive toolkit for building REST APIs within the Django web framework. It offers a variety of useful features and utilities that make it easier to construct APIs, including support for serialization, authentication, and permissions.
+
+One advantage of using DRF is that it includes built-in support for testing APIs. The APITestCase class, which we utilize in our unit tests, is a subclass of Django's TestCase class that is specifically designed for testing APIs. It provides a number of useful methods for sending HTTP requests and examining responses, as well as creating and deleting a database for testing purposes.
+
+Thanks to Django Rest Framework, we have implemented unit tests for the post, get, and patch methods of our endpoints. As a backend team, we have implemented unit tests for the following features:
+* Register
+* Login
+* Logout
+* Content
+* Discussion
+* Note
+* Discussion list
+* Learning space
+* Reset password
+* Change password
+* Enrolled learning spaces
+* Leave learning space
+* Learning space list
+* Favoriting a learning space
+* Unfavoriting a learning space
+* User from id
+* User from username
+* Annotation
+
 
 # Software Package
 
