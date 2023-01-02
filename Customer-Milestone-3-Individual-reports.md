@@ -1062,19 +1062,21 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 * I wrote the executive summary, software package and standards sections in the milestone 3 group review. 
 
 #### a. Code Related Significant Issues for Milestone 3:
-* [Backend - Implementing the Discussion API ](https://github.com/bounswe/bounswe2022group1/issues/548)
-* [Backend - Implementing Searching and Listing for Learning Spaces ](https://github.com/bounswe/bounswe2022group1/issues/552)
-* [Backend- bugfix and adding tag functionality ](https://github.com/bounswe/bounswe2022group1/issues/556)
-* [Backend - Implementing Tag Search API ](https://github.com/bounswe/bounswe2022group1/issues/560)
-* [Backend - Writing an API doc for my APIs ](https://github.com/bounswe/bounswe2022group1/issues/561)
-* [Backend - Deployment into AWS ](https://github.com/bounswe/bounswe2022group1/issues/561)
+* [Backend - Bug Fix in the Profile Page](https://github.com/bounswe/bounswe2022group1/issues/757)
+* [Backend - Favorites bug ](https://github.com/bounswe/bounswe2022group1/issues/836)
+* [Backend - Implementing annotations API  ](https://github.com/bounswe/bounswe2022group1/issues/839)
+* [Backend - Creating a project and deploying it into AWS EC2 instance for the annotations ](https://github.com/bounswe/bounswe2022group1/issues/840)
+* [Backend - Bugfix in the profile page ](https://github.com/bounswe/bounswe2022group1/issues/851)
 
 
 
 #### a. Management Related Significant Issues for Milestone 3:
-* [Meeting with Android Team ](https://github.com/bounswe/bounswe2022group1/issues/613)
-* [Milestone 2: Writing Executive Summary ](https://github.com/bounswe/bounswe2022group1/issues/666)
-* [Milestone 2: Writing Standards Section ](https://github.com/bounswe/bounswe2022group1/issues/668)
+* [Meeting for the final customer presentations ](https://github.com/bounswe/bounswe2022group1/issues/868)
+* [Milestone 3: Writing Executive Summary ](https://github.com/bounswe/bounswe2022group1/issues/949)
+* [Milestone 3: Writing Standards Section ](https://github.com/bounswe/bounswe2022group1/issues/950)
+* [Milestone 3: Writing Software Package Section ](https://github.com/bounswe/bounswe2022group1/issues/951)
+
+
 
 
 **Pull Requests for Milestone 3:**
