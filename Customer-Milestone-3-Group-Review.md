@@ -224,20 +224,53 @@ Tabular format
   |Android: Profile Page Endpoints Change Proposal - Android| [#573](https://github.com/bounswe/bounswe2022group1/issues/573)|
   |Android: Android Team Meeting| [#515](https://github.com/bounswe/bounswe2022group1/issues/515)|
   |Android: Customer Meeting Evaluation - Android Team| [#503](https://github.com/bounswe/bounswe2022group1/issues/503)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
-  
+  |Android: Collaborative Work on Android Studio| [#346](https://github.com/bounswe/bounswe2022group1/issues/346)|
+  |Android: Initial Homepage Commits| [#349](https://github.com/bounswe/bounswe2022group1/issues/349)|
+  |Android: View Binding Decision| [#358](https://github.com/bounswe/bounswe2022group1/issues/358)|
+  |Android: Buttons for Homepage| [#366](https://github.com/bounswe/bounswe2022group1/issues/366)|
+  |Android: Visibility Change on Guest| [#417](https://github.com/bounswe/bounswe2022group1/issues/417)|
+  |Android: Sequence Diagram Revisions| [#309](https://github.com/bounswe/bounswe2022group1/issues/309)|
+  |Android: Android Team Meeting| [#357](https://github.com/bounswe/bounswe2022group1/issues/357)|
+  |Android: Modifying Requirements| [#421](https://github.com/bounswe/bounswe2022group1/issues/421)|
+  |Android: Scenario & Mockups| [#438](https://github.com/bounswe/bounswe2022group1/issues/438)|
+  |Android: Creating Individual Report Template for Milestone 1| [#424](https://github.com/bounswe/bounswe2022group1/issues/424)|
+  |Android: profile page creation, functionality - Android| [#553](https://github.com/bounswe/bounswe2022group1/issues/553)|
+  |Android: Adding profile creation page for new users| [575](https://github.com/bounswe/bounswe2022group1/issues/575)|
+  |Android: Create - Edit Profile Page - Android| [#594](https://github.com/bounswe/bounswe2022group1/issues/594)|
+  |Android: Android Team - Milestone 2 Coding Part Finished| [#600](https://github.com/bounswe/bounswe2022group1/issues/600)|
+  |Android: Profile Page - Image POST API / Android| [#604](https://github.com/bounswe/bounswe2022group1/issues/604)|
+  |Android: APK Icon Set - Android| [#630](https://github.com/bounswe/bounswe2022group1/issues/630)|
+  |Android: Customer Meeting Evaluation - Android Team| [#503](https://github.com/bounswe/bounswe2022group1/issues/503)|
+  |Android: Android Team Meeting| [#515](https://github.com/bounswe/bounswe2022group1/issues/515)|
+  |Android: Updating requirements to match current project plan - Android| [#585](https://github.com/bounswe/bounswe2022group1/issues/585)|
+  |Android: Profile Page Endpoints Change Proposal - Android| [#573](https://github.com/bounswe/bounswe2022group1/issues/573)|
+  |Android: Milestone 2 Tag| [#586](https://github.com/bounswe/bounswe2022group1/issues/586)|
+  |Android: Work Distribution - Android| [#587](https://github.com/bounswe/bounswe2022group1/issues/587)|
+  |Android: Implementation and Editing Action Bar| [#707](https://github.com/bounswe/bounswe2022group1/issues/707)|
+  |Android: App Icon Changed - Android| [#877](https://github.com/bounswe/bounswe2022group1/issues/877)|
+  |Android: Added navigation bar to Change Password - Android| [#892](https://github.com/bounswe/bounswe2022group1/issues/892)|
+  |Android: Added navigation bar to Create Profile| [#893](https://github.com/bounswe/bounswe2022group1/issues/893)|
+  |Android: Bugfix - Android| [#918](https://github.com/bounswe/bounswe2022group1/issues/918)|
+  |Android: Navigation Bar on All Pages - Android| [#769](https://github.com/bounswe/bounswe2022group1/issues/769)|
+  |Android: Changing Budemi APK icon - Android| [#796](https://github.com/bounswe/bounswe2022group1/issues/796)|
+  |Android: Need to Add Navigation to Other Pages - Android| [#891](https://github.com/bounswe/bounswe2022group1/issues/891)|
+  |Android: Mock Data and Rehearsal for Milestone 3 - Android| [#920](https://github.com/bounswe/bounswe2022group1/issues/920)|
+  |Android: Adding resources for learning space Python| [#931](https://github.com/bounswe/bounswe2022group1/issues/931)|
+
   |Pull Request Title|Link|
   |-----|:--------:|
   |Android dev ahmet branch, profile page changes|[PR#599](https://github.com/bounswe/bounswe2022group1/pull/599)|
   |Profile changes finished - Android|[PR#545](https://github.com/bounswe/bounswe2022group1/pull/545)|
-
+  |First Pull for Homepage|[PR#348](https://github.com/bounswe/bounswe2022group1/pull/348)|
+  |Buttons added on Homepage|[PR#365](https://github.com/bounswe/bounswe2022group1/pull/365)|
+  |Finalized Budemi Android Team|[PR#418](https://github.com/bounswe/bounswe2022group1/pull/418)|
+  |PCreating a Fresh Branch for Working Code|[PR#429](https://github.com/bounswe/bounswe2022group1/pull/429)|
+  |Deleting Android from Master Because of an Error|[PR#432](https://github.com/bounswe/bounswe2022group1/pull/432)|
+  |Android main|[PR#884](https://github.com/bounswe/bounswe2022group1/pull/884)|
+  |navigation bar added to change password|[PR#888](https://github.com/bounswe/bounswe2022group1/pull/888)|
+  |navigation bar added to create profile|[PR#894](https://github.com/bounswe/bounswe2022group1/pull/894)|
+  |deleted android w/ omer|[PR#911](https://github.com/bounswe/bounswe2022group1/pull/911)|
+  |Android main|[PR#886](https://github.com/bounswe/bounswe2022group1/pull/886)|
 #### Ömer Özdemir
   |Issue Title|Link|
   |-----|:--------:|
