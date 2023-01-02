@@ -1228,10 +1228,25 @@ I have carried out online support to both the frontend and android teams in usin
 <details>
 <summary>Ahmet Cemil YAZICI</summary>
 
-
 **Member:** Ahmet Cemil YAZICI, Group 1, Android Team, Online Learning Project(Budemi), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Ahmet-Yazici)
 
-**Responsibilities:** 
+**Responsibilities for Milestone 1:** 
+I have dealt with Scenario & Mockups creating the Scenario and Mockup slides with my teammate Ömer Özdemir, Harun Erkurt. I have also designed the homepage of the app, I have designed the main page, changed the visibility of the buttons according to user token which is responsible for checking if the user is logged or guest. I also took part in the reviewing process for some of my teammates’ pull requests and issues.
+
+**Responsibilities for Milestone 2:** 
+
+* I was responsible for work distribution decisions for Android team.
+* I took on the main page design and implementation.
+* I was responsible for profile page design and implementation.
+* I have also designed the see profile page design and endpoint connection.
+* I was responsible for edit profile page design and endpoint connection.
+* I was resposible for Mockup & Scenarios for this term.
+* I have changed the requirements according to changes on the project as we go on with the project.
+* I have reviewed and changed necessary UML sequence diagrams.
+* I was responsible for documenting the changes on requirements for milestone 2.
+* I was responsible for setting the APK icon on android team.
+
+**Responsibilities for Milestone 3:** 
 
 * I was responsible for work distribution decisions for Android team.
 * I took on the main page design and implementation.
@@ -1249,11 +1264,51 @@ I have carried out online support to both the frontend and android teams in usin
 * I was in charge of code reviews for this milestone, approving pull requests etc...
 * I did background, text colouring for some pages.
 
-**Main Contributions:** 
+**Main Contributions for Milestone 1:** 
+I have implemented the xml and activity file of main page, found example png files on google and put on drawables. Used images for example main page and image buttons. I have also checked if user is logged or not and set visibility accordingly. I have reviewed and merged several files, made several pull requests for my own changes. I also bugfixed my friends code, solved the unexpected errors.
 
-I took on being a part of Android team on the first meeting, I have played an active role on duty assignments throughout the project. I have started with the main page implementation and design, i have changed or improved the necessary buttons or images. I have then worked on profile page and fixed some bugs which we access through main page. I have implemented new features and designed see profile page and edit profile change. I then worked on endpoint and database connection for these pages. I set the new APK icon on Android APP. I have wrote the requirement changes progress for this milestone 3 group report.
+**Main Contributions for Milestone 2:** 
+I took on being a part of Android team on the first meeting, I have played an active role on duty assignments throughout the project. I have started with the main page implementation and design, i have put on the necessary buttons and images. I have then worked on profile page which we access through main page. I have implemented and designed see profile page and edit profile change. I then worked on endpoint and database connection for these pages. I set the APK icon on Android APP. In the end i took notes on the milestone presentation for further improvements. I have wrote the requirement changes progress for this milestone 2.
 
-#### a. Code Related Significant Issues:
+**Main Contributions for Milestone 3:** 
+I have played an active role on duty assignments throughout the project. I have started with the main page implementation and design, i have changed or improved the necessary buttons or images. I have then worked on profile page and fixed some bugs which we access through main page. I have implemented new features and designed see profile page and edit profile change. I then worked on endpoint and database connection for these pages. I set the new APK icon on Android APP. I have wrote the requirement changes progress for this milestone 3 group report.
+
+#### a. Code Related Significant Issues for Milestone 1:
+
+* [Collaborative Work on Android Studio](https://github.com/bounswe/bounswe2022group1/issues/346)
+* [Initial Homepage Commits](https://github.com/bounswe/bounswe2022group1/issues/349)
+* [View Binding Decision](https://github.com/bounswe/bounswe2022group1/issues/358)
+* [Buttons for Homepage](https://github.com/bounswe/bounswe2022group1/issues/366)
+* [Visibility Change on Guest](https://github.com/bounswe/bounswe2022group1/issues/417)
+
+#### b. Management Related Significant Issues for Milestone 1:
+
+* [Sequence Diagram Revisions](https://github.com/bounswe/bounswe2022group1/issues/309)
+* [Android Team Meeting](https://github.com/bounswe/bounswe2022group1/issues/357)
+* [Modifying Requirements](https://github.com/bounswe/bounswe2022group1/issues/421)
+* [Creating Individual Report Template for Milestone 1](https://github.com/bounswe/bounswe2022group1/issues/421)
+* [Scenario & Mockups](https://github.com/bounswe/bounswe2022group1/issues/421)
+
+#### a. Code Related Significant Issues for Milestone 2:
+
+* [profile page creation, functionality - Android #553](https://github.com/bounswe/bounswe2022group1/issues/553)
+* [Adding profile creation page for new users. #575](https://github.com/bounswe/bounswe2022group1/issues/575)
+* [Create - Edit Profile Page - Android #594](https://github.com/bounswe/bounswe2022group1/issues/594)
+* [Android Team - Milestone 2 Coding Part Finished #600](https://github.com/bounswe/bounswe2022group1/issues/600)
+* [Profile Page - Image POST API / Android #604](https://github.com/bounswe/bounswe2022group1/issues/604)
+* [APK Icon Set - Android #630](https://github.com/bounswe/bounswe2022group1/issues/630)
+
+#### a. Management Related Significant Issues for Milestone 2:
+
+* [Customer Meeting Evaluation - Android Team #503](https://github.com/bounswe/bounswe2022group1/issues/503)
+* [Android Team Meeting #515](https://github.com/bounswe/bounswe2022group1/issues/515)
+* [Updating requirements to match current project plan - Android #585](https://github.com/bounswe/bounswe2022group1/issues/585)
+* [Profile Page Endpoints Change Proposal - Android #573](https://github.com/bounswe/bounswe2022group1/issues/572)
+* [Milestone 2 Tag #586](https://github.com/bounswe/bounswe2022group1/issues/586)
+* [Work Distribution - Android #587](https://github.com/bounswe/bounswe2022group1/issues/587)
+* [Requirement changes progress #647](https://github.com/bounswe/bounswe2022group1/issues/647)
+
+#### a. Code Related Significant Issues for Milestone 3:
 
 * [Implementation and Editing Action Bar #707](https://github.com/bounswe/bounswe2022group1/issues/707)
 * [App Icon Changed - Android #877](https://github.com/bounswe/bounswe2022group1/issues/877)
@@ -1261,7 +1316,7 @@ I took on being a part of Android team on the first meeting, I have played an ac
 * [Added navigation bar to Create Profile #893](https://github.com/bounswe/bounswe2022group1/issues/893)
 * [Bugfix - Android #918](https://github.com/bounswe/bounswe2022group1/issues/918)
 
-#### a. Management Related Significant Issues:
+#### a. Management Related Significant Issues for Milestone 3:
 
 * [Navigation Bar on All Pages - Android #769](https://github.com/bounswe/bounswe2022group1/issues/769)
 * [Changing Budemi APK icon - Android #796](https://github.com/bounswe/bounswe2022group1/issues/796)
@@ -1269,7 +1324,20 @@ I took on being a part of Android team on the first meeting, I have played an ac
 * [Mock Data and Rehearsal for Milestone 3 - Android #920](https://github.com/bounswe/bounswe2022group1/issues/920)
 * [Adding resources for learning space Python #931](https://github.com/bounswe/bounswe2022group1/issues/931)
 
-**Pull Requests:**
+**Pull Requests for Milestone 1:** 
+
+* [First Pull for Homepage](https://github.com/bounswe/bounswe2022group1/pull/348)
+* [Buttons added on Homepage](https://github.com/bounswe/bounswe2022group1/pull/365)
+* [Finalized Budemi Android Team](https://github.com/bounswe/bounswe2022group1/pull/418)
+* [Creating a Fresh Branch for Working Code](https://github.com/bounswe/bounswe2022group1/pull/429)
+* [Deleting Android from Master Because of an Error](https://github.com/bounswe/bounswe2022group1/pull/432)
+
+**Pull Requests for Milestone 2:**
+
+* [profile Changes - Android #545](https://github.com/bounswe/bounswe2022group1/pull/545)
+* [Android dev ahmet, profile page changes #599](https://github.com/bounswe/bounswe2022group1/pull/599)
+
+**Pull Requests for Milestone 3:**
 
 * [Android main #884](https://github.com/bounswe/bounswe2022group1/pull/884)
 * [navigation bar added to change password #888](https://github.com/bounswe/bounswe2022group1/pull/888)
@@ -1277,12 +1345,24 @@ I took on being a part of Android team on the first meeting, I have played an ac
 * [deleted android w/ omer #911](https://github.com/bounswe/bounswe2022group1/pull/911)
 * [Android main #886](https://github.com/bounswe/bounswe2022group1/pull/886)
 
-**Unit Tests:**
+**Unit Tests for Milestone 1:**
 
 * We have no unit tests implemented on android team due to backend team already implementing them for api's and android team used human interactions to test possible edges.
 
-**Additional Information:** 
+**Unit Tests for Milestone 2:**
 
+* We have no unit tests implemented on android team due to backend team already implementing them for api's and android team used human interactions to test possible edges.
+
+**Unit Tests for Milestone 3:**
+* We have no unit tests implemented on android team due to backend team already implementing them for api's and android team used human interactions to test possible edges.
+
+**Additional Information for Milestone 1:**
+I have assumed several roles on top of my own to implement and bugfix several pages of my friends. Also helped to improve the designs, and codes. Checked other developer teams apps to get ideas and use on our project.
+
+**Additional Information for Milestone 2:** 
+I have took on additional responsibilities throughout the project for work distribution and 1v1's with professor. Peer learning with my group mates.
+
+**Additional Information for Milestone 3:** 
 I have took on additional responsibilities throughout the project for work distribution and 1v1's with professor. Peer learning with my group mates.
 
 </details>
