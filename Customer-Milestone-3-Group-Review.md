@@ -885,8 +885,7 @@ with instructions to access the functionality
 
 ### Web
 
-* [Screenshots of the Web application](https://github.com/bounswe/bounswe2022group1/wiki/Web:-UI-UX-screenshots) 
-* [Related codes of the Web application](https://github.com/bounswe/bounswe2022group1/wiki/Web:-UI-UX-related-codes) 
+* [User Interface/User Experience for Web](https://github.com/bounswe/bounswe2022group1/wiki/User-Interface-User-Experience-Web)
 
 
 ### Android
