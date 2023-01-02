@@ -485,9 +485,13 @@ What we are planning to implement for final milestone:
 
 ▪ Three examples of API calls corresponding to core functionality of your application,
 with instructions to access the functionality
+* Postman Collection for the Final Milestone
 
  [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/21795478-1fe38532-dcb1-4ff8-b48e-7241cdd7a964?action=collection%2Ffork&collection-url=entityId%3D21795478-1fe38532-dcb1-4ff8-b48e-7241cdd7a964%26entityType%3Dcollection%26workspaceId%3D18221bf3-8b94-41b2-b92d-be7fb0287f64)
 
+* Postman Collection for the Milestone 1 and Milestone 2
+
+ [![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/21795478-9bd4fab7-7114-4b50-bbf5-1d73d7956588?action=collection%2Ffork&collection-url=entityId%3D21795478-9bd4fab7-7114-4b50-bbf5-1d73d7956588%26entityType%3Dcollection%26workspaceId%3D18221bf3-8b94-41b2-b92d-be7fb0287f64)
 
 
 
