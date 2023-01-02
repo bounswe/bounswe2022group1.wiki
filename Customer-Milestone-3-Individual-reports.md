@@ -1044,7 +1044,7 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 * I was responsible for preparing API endpoint docs for the endpoints I have written. 
 
  
-**Main Contributions for Milestone 3:** The backend team at Budemi worked really well together and were super organized. We were able to create a bunch of endpoints that made things easier for the frontend and mobile teams, and it was all because we had such a strong team dynamic. We all helped each other out and learned from each other throughout the project. My specific responsibilities included implementing and bugfixing the codebase, annotations, and deployment. I've listed my contributions below for you to check out.
+**Main Contributions for Milestone 3:** The backend team at Budemi (consistin of me and Kadir Kalkan) worked really well together and were super organized. We were able to create a bunch of endpoints that made things easier for the frontend and mobile teams, and it was all because we had such a strong team dynamic. We all helped each other out and learned from each other throughout the project. My specific responsibilities included implementing and bugfixing the codebase, annotations, and deployment. I've listed my contributions below for you to check out.
 
 * I bug fixed the profile page (when user enrolled and then disenrolled, our backend still showed her as enrolled). 
 * I implemented a functionality to favorite and unfavorite learning spaces (app/favorite and app/unfavorite). 
@@ -1097,18 +1097,18 @@ Since frontend testing is done via human computer interaction, I haven't coded a
   
 From first milestone until the second milestone:
 
-* I have prepared unit tests for discussion.
-* I have prepared unit tests for discussion list.
-* I have prepared unit tests for learning space list.
-* I have prepared unit tests for search with parameter.
-* I have prepared unit tests for search with tag.
-* You may check their codes in this [PR](https://github.com/bounswe/bounswe2022group1/pull/635)
+* I have prepared unit tests for  content.
+* I have prepared unit tests for edit content.
+* I have prepared unit tests for favoriting a learning space.
+* I have prepared unit tests for unfavoriting a learning space.
+* I have prepared unit tests for user from id.
+* I have prepared unit tests for Annotation API including get, post, patch, delete for annotation. 
+* You may check their codes in this [PR](https://github.com/bounswe/bounswe2022group1/pull/858) and for the Annotation: [PR](https://github.com/bounswe/bounswe2022group1/pull/861). 
 
-I wrote unit tests for all the code I developed.
+As part of my development process, I made sure to write unit tests for all of the code that I created. This was an important step to ensure that the code was working properly and met the desired specifications. By writing these unit tests, I was able to catch any errors or issues before the code was deployed, leading to a smoother and more efficient development process.
 
 
-**Additional Information for Milestone 3:** I provided online support to the frontend and android teams to help them use our APIs. Although we had thorough documentation, they sometimes still needed additional clarification.
-
+**Additional Information for Milestone 3:** I assisted the frontend and android teams by providing online support to help them utilize our APIs. Despite having comprehensive documentation, there were times when they required further explanation and clarification on certain points. To ensure that they were able to use our APIs effectively, I made myself available to answer their questions and provide guidance as needed.
 
 
 
@@ -1177,8 +1177,6 @@ I wrote unit tests for all the code I developed.
 
 **Unit Tests for Milestone 2:**
   
-From first milestone until the second milestone:
-
 * I have prepared unit tests for discussion.
 * I have prepared unit tests for discussion list.
 * I have prepared unit tests for learning space list.
@@ -1186,12 +1184,6 @@ From first milestone until the second milestone:
 * I have prepared unit tests for search with tag.
 * You may check their codes in this [PR](https://github.com/bounswe/bounswe2022group1/pull/635)
 
-Until the first milestone:
-
-* I have prepared unit tests for register
-* I have prepared unit tests for login
-* I have prepared unit tests for logout
-* You may check their codes in this [PR](https://github.com/bounswe/bounswe2022group1/pull/367)
 
 In the end, I have written unit tests for all the code I have developed. 
 
@@ -1220,6 +1212,12 @@ In the end, I have written unit tests for all the code I have developed.
 * Merging Backend-Development into master https://github.com/bounswe/bounswe2022group1/pull/431
 * Adding communicator in parentheses next to me: https://github.com/bounswe/bounswe2022group1/pull/300
 
+**Unit Tests for Milestone 1:** 
+
+* I have prepared unit tests for register
+* I have prepared unit tests for login
+* I have prepared unit tests for logout
+* You may check their codes in this [PR](https://github.com/bounswe/bounswe2022group1/pull/367)
 
 **Additional Information for Milestone 1:**
 I have carried out online support to both the frontend and android teams in using our APIs. We have fully documented, yet they sometimes still needed further explanation. 
