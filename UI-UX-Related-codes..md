@@ -51,6 +51,14 @@
 
 [View File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/view/HomeActivity.kt)
 
+[Model File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/model/favorite_ls.kt)
+
+[Model File # 2](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/model/favorite_ls_element.kt)
+
+[Service File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/service/favorite_ls_api.kt)
+
+[Service File # 2](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/service/favorite_ls_call.kt)
+
 # 6-Profile Page
 [XML File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/res/layout/activity_profilepage.xml)
 
