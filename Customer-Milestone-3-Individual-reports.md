@@ -473,8 +473,6 @@ I had been working on this project and fulfilling my responsibilities as expecte
 
 </details>
 
-
-
 <details>
 <summary>Harun ERKURT</summary>
 
@@ -504,6 +502,20 @@ Preparing a homepage, preparing a splash screen, making the relevant settings on
 <details>
 <summary> Final Milestone: </summary>
 
+* I was responsible for creating splash-screen
+* I was responsible for searching 3rd party libraries to make the application interface look more modern
+* I was responsible for the design and creation of landing Page
+* I was responsible for redesign sign-in page
+* I was responsible for redesign sign-up page
+* I was responsible setting android manifest and gradle configurations, and app settings.
+* I was responsible for determining the Final Milestone objectives
+* I was responsible for testing the android application
+* I was responsible for fixing if bugs occur
+* I was responsible for creating mock data for the presentation
+* I was responsible for attending PSs and meetings. 
+* I was responsible for reviewing my teammates' works, helping their problems.
+* I was responsible for reviewing my teammates' issues and their pull requests.
+
 </details>
 **Main Contributions:** 
 
@@ -531,6 +543,42 @@ I developed a new architecture to strengthen the communication of the applicatio
 </details>
 <details>
 <summary> Final Milestone: </summary>
+
+* We chose our app's color palette with Mustafa
+* I designed the new UI/UX for splash screen, landing page, signin page and signup page
+* Determined what are the objectives for the Final Milestone
+* Implemented a page for splash screen:
+    * I designed this page
+    * I integrated the 3rd party libraries
+    * I adjusted the waiting time on the splash screen according to the opening speed of the application
+    * I added a progress bar
+    * I researched lottie files in order to look more beautiful in terms of design
+    * I added some lottie files
+* Searching for 3rd party libraries to make the application interface look more modern:
+    * Integration of 'com.airbnb.android:lottie:3.7.0' for lottie animation
+    * Integration of 'com.wang.avi:library:2.1.3 for progress bar
+    * Integration of "com.tbuonomo:dotsindicator:4.3" for material view pager
+    * Integration of me.relex:circleindicator:2.1.6 for indicator
+    * Integration of androidx.recyclerview:recyclerview:1.2.1 for displaying large sets of data in ui
+* Design and Creation of Landing Page:
+    * I designed the landing page
+    * I added a lotie files for landing page
+    * I developed related codes for landing page
+* I redesigned sign-in page
+* I redesigned sign-up page
+* Development of Onboarding Activity: 
+    * I designed the page
+    * I developed related codes
+    * I added three lotie files for animation
+    * I added a button to go to the homepage
+* Set application settings
+    * I added an app icon
+    * I changed application id to com.budemi.app
+    * I fixed gradle build error
+    * I fixed linking reseorce error
+    * I generated a keystore for building signed apk
+* I created ~5 realistic posts for the presentation and software package
+* Reviewing Android app for bugs
 
 </details>
 #### a. Code Related Significant Issues:
@@ -603,6 +651,15 @@ I developed a new architecture to strengthen the communication of the applicatio
 <details>
 <summary> Final Milestone: </summary>
 
+* Adding Android Latest Filest to Master for final milestone : https://github.com/bounswe/bounswe2022group1/pull/943
+* Add App Icon to Android : https://github.com/bounswe/bounswe2022group1/pull/826
+* Set application configuration settings : https://github.com/bounswe/bounswe2022group1/pull/829
+* Add Splash Screen and Onboarding Activity : https://github.com/bounswe/bounswe2022group1/pull/885
+* Fix linking error, set AndroidManifest configurations : https://github.com/bounswe/bounswe2022group1/pull/895
+* Change Design of Sign in page : https://github.com/bounswe/bounswe2022group1/pull/907
+* Change Design of Sign Up Page : https://github.com/bounswe/bounswe2022group1/pull/908
+* Add Landing Page : https://github.com/bounswe/bounswe2022group1/pull/912
+
 </details>
 
 **Unit Tests:** I haven't implemented any unit tests.
@@ -623,6 +680,8 @@ I tried to develop a new architecture for android because the existing applicati
 </details>
 <details>
 <summary> Final Milestone: </summary>
+
+My friends in android team deleted all branches related to android and opened a new branch. Since I was not asked anything while doing these operations, all the codes that I had developed in milestone 2 were deleted. At the same time, I pushed the codes I developed one after another and the other people in the android team saw that there was a conflict when they made a pull request that they did not update the branches they were working on while developing the code. Instead of resolving Conflict, they preferred to revert my codes. That's why I noticed that my enhancements were deleted and they didn't tell me about it. Still, I opened a new branch called android_final_milestone, all my codes and apk file are located here.
 
 </details>
 </details>
