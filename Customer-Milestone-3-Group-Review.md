@@ -424,4 +424,100 @@ We haven't started implementing the Annotations into the project for this Milest
 
 We implemented annotations in both the backend and frontend, following W3C standards. In the backend, we created a separate application, completely separate from the main backend app for annotations. Moreover, we store the annotations adhering to W3C standards. The frontend also adheres to the same standards to use W3C web annotations.   In addition, the backend team wrote their APIs in a way that adheres to REST standards, making it easier for the mobile and frontend teams to use our endpoints. By adhering to these standards, we were able to facilitate the adoption of our APIs by other teams.
 
+## Scenarios
+
+Provide a scenario that encompasses all core functionalities of your project. Describe in detail the work that has been completed related to the features necessary to realize this scenario using your application.
+
 #### Author: Ege Onur Tağa
+
+# Project Artifacts
+
+## Manuals
+
+• User Manual: Instructions for how to use the system.
+• System Manual: System requirements and installation instructions for the web and
+mobile application. Must include docker installation. For the mobile application
+also provide instructions for use with an emulator.
+
+## Software Requirements Specification (SRS)
+
+## Software design documents (using UML)
+
+## User scenarios and mockups
+
+## Project plan
+
+## Unit tests
+
+
+# Software Package
+
+## Deployed Software
+Our frontend software is deployed at http://budemii.space/homepage  an the backend software is deployed at: http://3.89.218.253:8000/. The annotations server is running at  http://3.89.218.253:8001/. 
+
+
+## Final Release
+The final release is accessible from there: https://github.com/bounswe/bounswe2022group1/releases/tag/customer-presentation-3
+
+## Instructions for building
+
+### For Building Backend App
+
+-> Checkout master branch
+
+-> Enter into the directory "backend". 
+
+-> You should be in the same directory as docker-compose.yml and Dockerfile. Type:
+
+-> sudo docker-compose build
+
+-> sudo docker-compose up
+
+Now, your app shoould be running. Note that, if the docker app's ports are already taken, then you should update the ports in docker-compose.yml. Also, you should have a .env file in the same directory where your docker-compose.yml file is located. In this file, you need e-mail and password specifications, which we didn't publish here. So, for learning them, please communicate with us. 
+
+
+
+### For Running Frontend App in Development Mode
+
+-> Enter into the directory "frontend". 
+
+-> npm i
+
+-> npm run dev
+
+
+
+### For Running Frontend App in Development Mode
+
+-> Enter into the directory "frontend". 
+
+-> npm i
+
+-> npm run build
+
+-> npm run start (starts to serve)
+
+You can install npm via https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
+
+
+### For Building Android App
+
+-> Checkout master branch
+
+-> Open Android Studio
+
+-> In Android Studio, do the followings
+
+       1-Click on File
+
+       2-Click on Open
+
+       3-Choose the directory deliverables/CMPE451_Customer_Presentation_Milestone_X/android folder
+
+       4-Click on Run
+
+
+
+
+
+
