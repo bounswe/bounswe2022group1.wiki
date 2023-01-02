@@ -56,6 +56,12 @@
 
 [View File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/view/ProfilePageActivity.kt)
 
+[Model File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/model/profile_see_get_receive_model.kt)
+
+[Service File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/service/profile_see_api.kt)
+
+[Service File # 2](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/service/profile_see_api_call.kt)
+
 # 7-Change Password Page
 [XML File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/res/layout/activity_change_password.xml)
 
@@ -82,18 +88,7 @@
 
 [Service File # 2](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/service/profile_edit_api_call.kt)
 
-# 9- See Profile Page
-[XML File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/res/layout/activity_profilesee.xml)
-
-[View File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/view/ProfileSeeActivity.kt)
-
-[Model File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/model/profile_see_get_receive_model.kt)
-
-[Service File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/service/profile_see_api.kt)
-
-[Service File # 2](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/service/profile_see_api_call.kt)
-
-# 10-Search Page
+# 9-Search Page
 [XML File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/res/layout/activity_ls_search.xml)
 
 [View File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/view/LsSearchActivity.kt)
@@ -110,12 +105,12 @@
 
 [Service File # 2](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/service/ls_search_api_call.kt)
 
-# 11-Navigation Bar
+# 10-Navigation Bar
 [XML File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/res/layout/nav_header.xml)
 
 [View File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/view/HomeActivity.kt)
 
-# 12-Learning Space List
+# 11-Learning Space List
 [XML File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/res/layout/learning_space_1.xml)
 
 [View File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/view/LearningSpace1.kt)
@@ -136,7 +131,7 @@
 
 [Service File # 2](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/service/ls_create_call.kt)
 
-# 13-Learning Space Page
+# 12-Learning Space Page
 [XML File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/res/layout/activity_learning_space2.xml)
 
 [XML File # 2](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/res/layout/activity_learning_space2.xml)
@@ -193,7 +188,7 @@
 
 [Service File # 15](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/service/learningSpace2ListEveryLearningSpace_api_call.kt)
 
-# 14-Learning Space - Content Page
+# 13-Learning Space - Content Page
 [XML File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/res/layout/activity_learning_space3.xml)
 
 [View File # 1](https://github.com/bounswe/bounswe2022group1/tree/master/android/app/src/main/java/com/example/myapplication/view/LearningSpace3.kt)
