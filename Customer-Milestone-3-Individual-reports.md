@@ -1028,7 +1028,8 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 
 **Member:** Ege Onur Tağa, Group1, Backend, Online Learning Project (OLP) - Budemi, [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga)
 
-**Responsibilities:** 
+
+**Responsibilities for Milestone 2:** 
 * I was responsible for implementing the discussion related endpoints (/app/discussion/ and /app/discussion-list/). 
 * I was responsible for implementing listing endpoint (app/learning-space-list/).
 * I was responsible for implementing searching related endpoints (app/learning-space-search/ and app/learning-space-tag-search/). 
@@ -1045,7 +1046,7 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 * I was responsible for preparing API endpoints for the endpoints I have written. 
 
  
-**Main Contributions:** As a backend team of Budemi, we were very organized and had a strong team mentality. I see that we provided many (17) endpoints that facilitate the jobs of frontend and mobile and it is only possible because of our strong team mentality. During the all parts of the project, we learned from each other. As a team member, apart from implementing my parts, which are summarized here, we also reached and learned from each other. I was responsible for implementing the codebase and also deployment. I summarized my contributions below for your review. 
+**Main Contributions for Milestone 2:** As a backend team of Budemi, we were very organized and had a strong team mentality. I see that we provided many (17) endpoints that facilitate the jobs of frontend and mobile and it is only possible because of our strong team mentality. During the all parts of the project, we learned from each other. As a team member, apart from implementing my parts, which are summarized here, we also reached and learned from each other. I was responsible for implementing the codebase and also deployment. I summarized my contributions below for your review. 
 
 * I implemented the discussion related endpoints (/app/discussion/ and /app/discussion-list/). 
 * I implemented listing endpoint (app/learning-space-list/).
@@ -1063,7 +1064,7 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 * I explained the use of our endpoints to Android team and also reviewed their implementation. 
 * I wrote the executive summary and standards sections in the milestone 2 group review. 
 
-#### a. Code Related Significant Issues:
+#### a. Code Related Significant Issues for Milestone 2:
 * [Backend - Implementing the Discussion API ](https://github.com/bounswe/bounswe2022group1/issues/548)
 * [Backend - Implementing Searching and Listing for Learning Spaces ](https://github.com/bounswe/bounswe2022group1/issues/552)
 * [Backend- bugfix and adding tag functionality ](https://github.com/bounswe/bounswe2022group1/issues/556)
@@ -1073,13 +1074,13 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 
 
 
-#### a. Management Related Significant Issues:
+#### a. Management Related Significant Issues for Milestone 2:
 * [Meeting with Android Team ](https://github.com/bounswe/bounswe2022group1/issues/613)
 * [Milestone 2: Writing Executive Summary ](https://github.com/bounswe/bounswe2022group1/issues/666)
 * [Milestone 2: Writing Standards Section ](https://github.com/bounswe/bounswe2022group1/issues/668)
 
 
-**Pull Requests:**
+**Pull Requests for Milestone 2:**
 * [Backend dev discussion ](https://github.com/bounswe/bounswe2022group1/pull/547)
 * [Revert "Backend dev discussion" ](https://github.com/bounswe/bounswe2022group1/pull/549)
 * [Backend dev discussion forum ](https://github.com/bounswe/bounswe2022group1/pull/550)
@@ -1091,10 +1092,7 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 
 
 
-
-
-
-**Unit Tests:**
+**Unit Tests for Milestone 2:**
   
 From first milestone until the second milestone:
 
@@ -1112,12 +1110,35 @@ Until the first milestone:
 * I have prepared unit tests for logout
 * You may check their codes in this [PR](https://github.com/bounswe/bounswe2022group1/pull/367)
 
-
-
 In the end, I have written unit tests for all the code I have developed. 
 
+**Additional Information for Milestone 2:** I have carried out online support to both the frontend and android teams in using our APIs. We have fully documented, yet they sometimes still needed further explanation.
 
-**Additional Information:**
+**Responsibilities for Milestone 1:** I was responsible for the dockerization and deployment for the OLP. Moreover, I have implemented login, logout, change-password functionalities, together with writing test cases for register, login and logout. Also, I was responsible for editing glossary and requirement pages. Additonally, I was responsible for  presentation slides and also preparing the scenarios for the customer meeting. 
+
+**Main Contributions for Milestone 1:** I have implemented login, logout and change password functionalities. Moreover, I dockerized the backend project and deployed into AWS EC2 instance. Additionally I prepared a presentation and a scenario for the customer meeting. Another important thing I did is to edit the glossary and requirements for the project. Moreover, I reviewed and edited the semantic searching page. 
+
+#### a. Code Related Significant Issues for Milestone 1:
+* Dockerization and Deployment into AWS EC2: https://github.com/bounswe/bounswe2022group1/issues/342
+* Implementing login, logout and change-password functionalities: https://github.com/bounswe/bounswe2022group1/issues/368
+* Implementing unit tests for register, login and logout: https://github.com/bounswe/bounswe2022group1/issues/369
+* Learning Django: https://github.com/bounswe/bounswe2022group1/issues/320
+
+#### a. Management Related Significant Issues for Milestone 1: 
+* Checking and updating Glossary and Requirements: https://github.com/bounswe/bounswe2022group1/issues/297
+* Reviewing Semantic Search Page: https://github.com/bounswe/bounswe2022group1/issues/298
+* Preparing a presentation and scenarios for Milestone 1 Customer Meeting: https://github.com/bounswe/bounswe2022group1/issues/405
+* Editing authentication related requirements slightly: https://github.com/bounswe/bounswe2022group1/issues/437
+
+**Pull Requests for Milestone 1:** 
+* Backend-dev Login, logout and change password functionalities: https://github.com/bounswe/bounswe2022group1/pull/364
+* Added test cases for login, logout and register: https://github.com/bounswe/bounswe2022group1/pull/367
+* Adding the latest Docker files for AWS EC2 deployment: https://github.com/bounswe/bounswe2022group1/pull/426
+* Merging Backend-Development into master https://github.com/bounswe/bounswe2022group1/pull/431
+* Adding communicator in parentheses next to me: https://github.com/bounswe/bounswe2022group1/pull/300
+
+
+**Additional Information for Milestone 1:**
 I have carried out online support to both the frontend and android teams in using our APIs. We have fully documented, yet they sometimes still needed further explanation. 
 
 </details>
