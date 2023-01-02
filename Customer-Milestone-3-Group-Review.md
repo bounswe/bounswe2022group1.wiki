@@ -787,26 +787,23 @@ Milestone3:
 
 ## Progress according to requirements
 
-We have implemented the following requirements. Note: learning space and content types are missing in frontend.
+We have implemented the following requirements. Note: annotations are missing in frontend.
 
 - authentication with email: sign up, sign in, login, logout
-- profile
-- hiding private contents from guest
-- enroll
-- learning space
+- profile with profile image and interests
+- hiding private contents from guests
+- joining and leaving learning spaces.
+- learning space with resources and members
 - editing learning space
-- content (with text, video, image, meeting, and discussion types)
-- editing content
-- event (as the meeting content)
-- forum (as the discussion content)
-- search
+- resource in markdown format
+- contributors of resources
+- creating and editing resource with mardown editor.
+- forum (as chatting in resource page)
+- searching
 - tags
-
-What we are planning to implement for final milestone:
-
-- semantic search
-- annotations complying with W3C Standards
-- note taking
+- homepage
+- text and image annotations complying with W3C Standards
+- personal notes
 - up/down voting
 
 ## API Endpoints
