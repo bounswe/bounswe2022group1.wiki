@@ -305,7 +305,6 @@ It was my and other android team members' first time dealing with Kotlin. We had
 <br>
 </details>
 
-
 <details>
 <summary>Mustafa ATAY</summary>
 
@@ -316,12 +315,14 @@ Mustafa Atay, Group1, Backend (milestone 1 and 2), Frontend (milestone 3), Onlin
 
 <details>
 <summary>Milestone 1</summary>
- I was responsible for creating the initial Django project. I took responsibility for dockerization. I organized the file structure so that all teams could work together. Also, I was responsible for updating the fundamental features page. I added some selected Udemy courses to the group's Udemy account. Moreover, I prepared the project plan for backend team and API documentation.
+
+I was responsible for creating the initial Django project. I took responsibility for dockerization. I organized the file structure so that all teams could work together. Also, I was responsible for updating the fundamental features page. I added some selected Udemy courses to the group's Udemy account. Moreover, I prepared the project plan for backend team and API documentation.
 
 </details>
 
 <details>
 <summary>Milestone 2</summary>
+
 - I was responsible for adding environment variables to the backend project.
 - I was responsible for creating models and serializers for the learning space.
 - I was responsible for implementing content and learning space APIs.
@@ -339,6 +340,7 @@ Mustafa Atay, Group1, Backend (milestone 1 and 2), Frontend (milestone 3), Onlin
 
 <details>
 <summary>Milestone 3</summary>
+
 - I was responsible for creating a new theme with colors and fonts and a new logo.
 - I was responsible for implementing theme change in frontend.
 - I was responsible for updating UI of profile pages and sidebar.
@@ -360,17 +362,21 @@ Mustafa Atay, Group1, Backend (milestone 1 and 2), Frontend (milestone 3), Onlin
 
 <details>
 <summary>Milestone 1</summary>
+
 I have made further contributions while initializing the project. I dockerized the backend project. I took a role while selecting the tech stack we will use as a team. Moreover, I updated the fundamental features page, added Udemy courses to our group account, and prepared project plan and API documentation.
 
 </details>
 
 <details>
 <summary>Milestone 2</summary>
+
 I was responsible for implementing the initial models, serializers, update method, and image uploading for the project. I took the lead in researching and learning about these areas in Django, which helped make the work of my teammates easier. In addition, I actively participated in weekly meetings and played a key role in determining the frontend UX and backend design for the project.
+
 </details>
 
 <details>
 <summary>Milestone 3</summary>
+
 After failure of web during the milestone 2 presentation, I switched from the backend team to the frontend team because I had more experience with React than other members of the backend team. I wanted to contribute to the team by creating a new UI and bringing the Android and frontend teams together under one theme. In addition to updating the UI, I also worked to improve the organization of the team and followed up with each member's progress, including Hüseyin Seyid Kaplan, to meet deadlines. On the technical side, I implemented fully functional text and image annotations that followed W3 standards, and also helped the backend team implement the annotations API. I believe my efforts in the frontend team had a significant impact in milestone 3 and also had a positive influence on backend and android teams.
 
 </details>
@@ -379,6 +385,7 @@ After failure of web during the milestone 2 presentation, I switched from the ba
 
 <details>
 <summary>Milestone 1</summary>
+
 - Dockerization and Deployment into AWS EC2: https://github.com/bounswe/bounswe2022group1/issues/345
 - Initialization of project: https://github.com/bounswe/bounswe2022group1/issues/354
 - Organizing file structure: https://github.com/bounswe/bounswe2022group1/issues/352
@@ -386,6 +393,7 @@ After failure of web during the milestone 2 presentation, I switched from the ba
 
 <details>
 <summary>Milestone 2</summary>
+
 - [Backend - models for learning space](https://github.com/bounswe/bounswe2022group1/issues/507)
 - [Backend - fix "module not found: knox" error](https://github.com/bounswe/bounswe2022group1/issues/506)
 - [Backend - edit content api](https://github.com/bounswe/bounswe2022group1/issues/533)
@@ -396,6 +404,7 @@ After failure of web during the milestone 2 presentation, I switched from the ba
 
 <details>
 <summary>Milestone 3</summary>
+
 - [Frontend - Creating New UI Theme](https://github.com/bounswe/bounswe2022group1/issues/720)
 - [Frontend - Updating UI of Profile Pages and Side Bar](https://github.com/bounswe/bounswe2022group1/issues/753)
 - [Frontend - Updating Footer](https://github.com/bounswe/bounswe2022group1/issues/754)
@@ -413,6 +422,7 @@ After failure of web during the milestone 2 presentation, I switched from the ba
 
 <details>
 <summary>Milestone 1</summary>
+
 - Checking and updating fundamental features page: https://github.com/bounswe/bounswe2022group1/issues/304
 - Adding courses to Udemy account: https://github.com/bounswe/bounswe2022group1/issues/328
 - Preparing project plan: https://github.com/bounswe/bounswe2022group1/issues/459
@@ -421,12 +431,14 @@ After failure of web during the milestone 2 presentation, I switched from the ba
 
 <details>
 <summary>Milestone 2</summary>
+
 - [[BUG] issue template doesn't work](https://github.com/bounswe/bounswe2022group1/issues/508)
 - [Backend - updating API Doc](https://github.com/bounswe/bounswe2022group1/issues/595)
 </details>
 
 <details>
 <summary>Milestone 3</summary>
+
 - [Changing Theme and Logo](https://github.com/bounswe/bounswe2022group1/issues/719)
 - [Backend - updating API Doc](https://github.com/bounswe/bounswe2022group1/issues/595)
 - [Mustafa Atay - Creating Mock Data](https://github.com/bounswe/bounswe2022group1/issues/883)
@@ -437,11 +449,13 @@ After failure of web during the milestone 2 presentation, I switched from the ba
 
 <details>
 <summary>Milestone 1</summary>
+
 - Organize The Folder Structure : https://github.com/bounswe/bounswe2022group1/pull/350
 </details>
 
 <details>
 <summary>Milestone 2</summary>
+
 - [Backend First Models, Serializers and Implementation of Environment Variables](https://github.com/bounswe/bounswe2022group1/pull/513)
 - [Backend Content Update Api](https://github.com/bounswe/bounswe2022group1/pull/538)
 - [Backend image storing](https://github.com/bounswe/bounswe2022group1/pull/571)
@@ -450,6 +464,7 @@ After failure of web during the milestone 2 presentation, I switched from the ba
 
 <details>
 <summary>Milestone 3</summary>
+
 - [Frontend UI update](https://github.com/bounswe/bounswe2022group1/pull/766)
 - [Frontend Annotations](https://github.com/bounswe/bounswe2022group1/pull/846)
 - [update ui of landing page, detail page and fix containers](https://github.com/bounswe/bounswe2022group1/pull/873)
@@ -468,10 +483,14 @@ Codes are here: [#633](https://github.com/bounswe/bounswe2022group1/pull/633)
 
 <details>
 <summary>Milestone 1</summary>
+
 I had been working on this project and fulfilling my responsibilities as expected since the beginning of the class. I took further responsibility while creating initial Django project and application. However, I had a family-related urgency last week of the Milestone 1 deadline (27.10.2022 - 30.10.2022) and had to return to my family house. Unfortunately, I couldn't contribute a lot during that period.
+
 </details>
 
 </details>
+
+
 
 <details>
 <summary>Harun ERKURT</summary>
