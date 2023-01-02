@@ -1333,6 +1333,12 @@ We implemented annotations in both the backend and frontend, following W3C stand
 
 ## User scenarios and mockups
 
+### Web:
+* [User Mode](https://github.com/bounswe/bounswe2022group1/wiki/Student-User-Web-Scenario-and-Mockup)
+* [Guest Mode](https://github.com/bounswe/bounswe2022group1/wiki/Guest-Web-Scenario-and-Mockup)
+* [Teacher Mode](https://github.com/bounswe/bounswe2022group1/wiki/Teacher-User-Web-Scenario-and-Mockup)
+* [Scenario & Mockup for Milestone 3](https://github.com/bounswe/bounswe2022group1/wiki/Scenarios)
+
 ## Project plan
 ![image](https://user-images.githubusercontent.com/62199007/210264672-db09bf4b-1364-4a18-88d3-0acf3751d69c.png)
 
