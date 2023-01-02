@@ -6,6 +6,12 @@
 
 **Final Release Note:** After much effort and dedication, we were finally able to present a fully functional frontend, android, and backend. The process was challenging and required a significant amount of hard work and personal sacrifices, including long hours and moments of exhaustion. Despite these challenges, we are extremely happy and proud of the end result. It was a true team effort and we are grateful for the opportunity to have worked on this project together. We hope that as customers, you will be just as happy and proud to use our application, Budemi.
 
+* Now we have a functional frontend and android and we support image and text annotations on the frontend. 
+* We have an easy to use UX/UI that facilitates learning process. 
+* We have a markdown support for both frontend and android. 
+* All in all, we have a functional application that is ready to use. 
+
+
 **Changes our team has made:**  After recognizing the challenges in the frontend team, we decided to move Mustafa from the backend to the frontend to help. Mustafa made a significant contribution and played a crucial role in creating a functional and visually pleasing frontend. Not only Mustafa, but the rest of the frontend team also put long hours of hard work to bring the application to success. The lack of Mustafa from the backend team resulted in a heavier workload for the remaining team members (2 members). Similarly, the android team, consisting of only two people, worked hard and put in long, exhausting hours to create a nice product. Despite these challenges, our efforts paid off and we were able to create a nice, working application.
 
 **Reflections:** I think responsibility and conscientiousness are crucial qualities in group work. It is important for team members to be reliable and follow their commitments in order to ensure the success of the project. These traits help to create a positive and productive team dynamic and can make a significant difference in the outcome of the work. In the third milestone, we saw firsthand the positive effects of these traits on our success.
