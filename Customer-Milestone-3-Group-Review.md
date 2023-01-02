@@ -98,31 +98,73 @@ Tabular format
 | ----------------------------------------------------------------------------- | :----------------------------------------------------------: |
 
 #### Kadir Kalkan
-
-| Issue Title                                                                 |                              Link                              |
-| --------------------------------------------------------------------------- | :------------------------------------------------------------: |
-| Create serializer and POST method for LearningSpace model                                             | [514](https://github.com/bounswe/bounswe2022group1/issues/514) |
-| Update API Documentation                               | [537](https://github.com/bounswe/bounswe2022group1/issues/537) |
-| Profile Page API                                         | [558](https://github.com/bounswe/bounswe2022group1/issues/558) |
-| API documentation for created APIs                                           | [564](https://github.com/bounswe/bounswe2022group1/issues/564) |
-| Reset Password Feature                                                    | [565](https://github.com/bounswe/bounswe2022group1/issues/565) |
-| Backend- Unique and Valid Email                                | [567](https://github.com/bounswe/bounswe2022group1/issues/567) |
-| Leave Learning Space and Get Enrolled Learning Spaces                                                  | [570](https://github.com/bounswe/bounswe2022group1/issues/570) |
-| Unit Tests for APIs | [620](https://github.com/bounswe/bounswe2022group1/issues/620) |
-| Individual report                                   | [664](https://github.com/bounswe/bounswe2022group1/issues/664) |
-| API Endpoints Part of Milestone 2                                       | [665](https://github.com/bounswe/bounswe2022group1/issues/665) |
+  | Isuue Title                                                            |                             Link                             |
+| ----------------------------------------------------------------------------- | :----------------------------------------------------------: |
+|Unit Tests for APIs - Milestone 3  | [#620](https://github.com/bounswe/bounswe2022group1/issues/620)|
+|Edit Notes Feature - Milestone 3  | [#759](https://github.com/bounswe/bounswe2022group1/issues/759)|
+|Get Method to Retrieve User ID - Milestone 3  | [#780](https://github.com/bounswe/bounswe2022group1/issues/780)|
+|Add an .env File to Backend Django Project - Milestone 3  | [#834](https://github.com/bounswe/bounswe2022group1/issues/834)|
+|Profile Image as TextFiled - Milestone 3  | [#835](https://github.com/bounswe/bounswe2022group1/issues/835)|
+|Takin Notes Feature - Milestone 3  | [#744](https://github.com/bounswe/bounswe2022group1/issues/744)|
+|Profile Page Update - Milestone 3  | [#845](https://github.com/bounswe/bounswe2022group1/issues/845)|
+|Unit Tests for New Features - Milestone 3  | [#850](https://github.com/bounswe/bounswe2022group1/issues/850)|
+|Create Learning Spaces and Add Resources - Milestone 3  | [#944](https://github.com/bounswe/bounswe2022group1/issues/944)|
+|API Endpoints Part of the Final Milestone - Milestone 3  | [#952](https://github.com/bounswe/bounswe2022group1/issues/952)|
+|Individual Milestone Report - Milestone 3  | [#953](https://github.com/bounswe/bounswe2022group1/issues/953)|
+|Unit Tests Part of the Final Milestone - Milestone 3  | [#954](https://github.com/bounswe/bounswe2022group1/issues/954)|
+|Edit learning space model fields as required by frontend and mobile team - Milestone 3| [#742](https://github.com/bounswe/bounswe2022group1/issues/742) |
+|Update API documentation With New Features - Milestone 3 |[#844](https://github.com/bounswe/bounswe2022group1/issues/844)|
+| Create serializer and POST method for LearningSpace model - Milestone 2                                             | [#514](https://github.com/bounswe/bounswe2022group1/issues/514) |
+| Update API Documentation - Milestone 2                                       | [#537](https://github.com/bounswe/bounswe2022group1/issues/537) |
+| Profile Page API - Milestone 2  | [#558](https://github.com/bounswe/bounswe2022group1/issues/558) |
+| API documentation for created APIs - Milestone 2                                                   | [#564](https://github.com/bounswe/bounswe2022group1/issues/564) |
+| Reset Password Feature - Milestone 2                                                    | [#565](https://github.com/bounswe/bounswe2022group1/issues/565) |
+| Backend- Unique and Valid Email - Milestone 2                                | [#567](https://github.com/bounswe/bounswe2022group1/issues/567) |
+| Leave Learning Space and Get Enrolled Learning Spaces - Milestone 2                                                  | [#570](https://github.com/bounswe/bounswe2022group1/issues/570) |
+| Unit Tests for APIs - Milestone 2 | [620](https://github.com/bounswe/bounswe2022group1/issues/620) |
+| Individual report - Milestone 2                                   | [664](https://github.com/bounswe/bounswe2022group1/issues/664) |
+| API Endpoints Part of Milestone 2 - Milestone 2                                       | [#665](https://github.com/bounswe/bounswe2022group1/issues/665) |
+|Reviewing the Project Briefing Page - Milestone 1  |[#287](https://github.com/bounswe/bounswe2022group1/issues/287)|
+  |Create an Issue Template - Milestone 1|[#288](https://github.com/bounswe/bounswe2022group1/issues/288)|
+  |Learn Django - Milestone 1 |[#317](https://github.com/bounswe/bounswe2022group1/issues/317)|
+  |Learn Dockerizing - Milestone 1 |[#331](https://github.com/bounswe/bounswe2022group1/issues/331)|
+  |Using Django REST framework - Milestone 1 |[#343](https://github.com/bounswe/bounswe2022group1/issues/343)|
+  |Find a Tutorial for Applicaiton Functionalities - Milestone 1 |[#454](https://github.com/bounswe/bounswe2022group1/issues/454)|
+  |Implementing register functionality - Milestone 1 |[#370](https://github.com/bounswe/bounswe2022group1/issues/370)|
+  |Individual Contribution Report - Milestone 1|[#453](https://github.com/bounswe/bounswe2022group1/issues/453)|
+  |Individual contribution to group report - Milestone 1|[#494](https://github.com/bounswe/bounswe2022group1/issues/494)|
+  |Contribute to Evaluation of Deliverables part of Milestone 1 - Milestone 1)|[#497](https://github.com/bounswe/bounswe2022group1/issues/497)|
 
 
 | Pull Request Title                                                            |                             Link                             |
 | ----------------------------------------------------------------------------- | :----------------------------------------------------------: |
-| change password unit test is added | [505](https://github.com/bounswe/bounswe2022group1/pull/505) |
-| Profile Page                                                    | [554](https://github.com/bounswe/bounswe2022group1/pull/554) |
-| Password reset                                                         | [562](https://github.com/bounswe/bounswe2022group1/pull/562) |
-| Bug fix: valid and unique email                                                               | [566](https://github.com/bounswe/bounswe2022group1/pull/566) |
-| Leave learning space and get enrolled learning spaces                                        | [569](https://github.com/bounswe/bounswe2022group1/pull/569) |
-| Bug Fix: Profile Page Update Learning Spaces                                                               | [574](https://github.com/bounswe/bounswe2022group1/pull/574) |
-| enrolled learning spaces and leave learning space tests are written                                                               | [534](https://github.com/bounswe/bounswe2022group1/pull/634) |
-| Forget Password test                                                               | [641](https://github.com/bounswe/bounswe2022group1/pull/641) |
+|Edit learning space model fields as required by frontend and mobile team - Milestone 3  |[#742](https://github.com/bounswe/bounswe2022group1/issues/742) |
+|Get Method to get user id from username  - Milestone 3  |[#779](https://github.com/bounswe/bounswe2022group1/pull/779)|
+|Connect Django project with env file  - Milestone 3  | [#789](https://github.com/bounswe/bounswe2022group1/pull/789)|
+|Get method in getuseridAPIView was missing so I fixed it - Milestone 3  | [#790](https://github.com/bounswe/bounswe2022group1/pull/790)|
+|Profile image filed was an ImageFiled but mobile team requested it as TextField - Milestone 3  |[#791](https://github.com/bounswe/bounswe2022group1/pull/791)|
+|Edit note feature is created. Patch method is implemented in noteAPIview - Milestone 3  |[#770](https://github.com/bounswe/bounswe2022group1/pull/770)|
+|Learning Space Features - Milestone 3  |[#741](https://github.com/bounswe/bounswe2022group1/pull/741)|
+|Patch method to update profile is implemented - Milestone 3  |[#838](https://github.com/bounswe/bounswe2022group1/pull/838)|
+|Unit tests for profile page, taking notes feature and getting user id - Milestone 3  |[#849](https://github.com/bounswe/bounswe2022group1/pull/849)|
+|Unit test for profileApiView patch method is implemented. - Milestone 3  |[#860](https://github.com/bounswe/bounswe2022group1/pull/860)|
+|Currently, a user can see all notes, but a user can only see his/her own note. I fixed this bug - Milestone 3  |[#869](https://github.com/bounswe/bounswe2022group1/pull/869)|
+|Reviewing Ege's PR- Milestone 3 |[#635](https://github.com/bounswe/bounswe2022group1/pull/635)|
+|Reviewing Ege's PR- Milestone 3| [#756](https://github.com/bounswe/bounswe2022group1/pull/756)|
+|Reviewing Ege's PR- Milestone 3 |[#853](https://github.com/bounswe/bounswe2022group1/pull/853)|
+ |Reviewing Ege's PR- Milestone 3 |[#858](https://github.com/bounswe/bounswe2022group1/pull/858)|
+ |Reviewing Ege's PR- Milestone 3 |[#861](https://github.com/bounswe/bounswe2022group1/pull/861)|
+| change password unit test is added - Milestone 2 | [#505](https://github.com/bounswe/bounswe2022group1/pull/505) |
+| Profile Page - Milestone 2                                                    | [#554](https://github.com/bounswe/bounswe2022group1/pull/554) |
+| Password reset - Milestone 2                                                         | [#562](https://github.com/bounswe/bounswe2022group1/pull/562) |
+| Bug fix: valid and unique email - Milestone 2                                                               | [#566](https://github.com/bounswe/bounswe2022group1/pull/566) |
+| Leave learning space and get enrolled learning spaces - Milestone 2                                        | [#569](https://github.com/bounswe/bounswe2022group1/pull/569) |
+| Bug Fix: Profile Page Update Learning Spaces - Milestone 2                                                               | [#574](https://github.com/bounswe/bounswe2022group1/pull/574) |
+| enrolled learning spaces and leave learning space tests are written - Milestone 2                                                               | [#534](https://github.com/bounswe/bounswe2022group1/pull/634) |
+| Forget Password test - Milestone 2                                                               | [#641](https://github.com/bounswe/bounswe2022group1/pull/641) |
+| My individual contribution report is added - Milestone 1                                                               | [#479](https://github.com/bounswe/bounswe2022group1/pull/479) |
+
+
 
 #### Hüseyin Seyyid Kaplan
   |Issue Title|Link|
