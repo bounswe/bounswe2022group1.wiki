@@ -1028,6 +1028,85 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 
 **Member:** Ege Onur Tağa, Group1, Backend, Online Learning Project (OLP) - Budemi, [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Ege-Onur-Taga)
 
+**Responsibilities for Milestone 3:** 
+* I was responsible for bug fixing in the profile page (when user enrolled and then disenrolled, our backend still showed her as enrolled). 
+* I was responsible for implementing a functionality to favorite and unfavorite learning spaces (app/favorite and app/unfavorite). 
+* I was responsible for bug fixing the favorites functionality (a user could favorite the same learning space multiple times).
+* I was responsible for implementing annotation support in the backend (separate project running on a different endpoint). 
+* On top of that, I was responsible for creating a project and deploying it into AWS EC2 for annotation support.
+* I was responsible for fixing the bug in the patch method of profile page. 
+* I was responsible for meeting with my team members to discuss the customer milestone 3. 
+* I was responsible for reviewing my team member's pull requests and issues. 
+* I was responsible for implementing editing content. 
+* I was responsible for bug fixing the unit tests (discussion and leave learning space failed due to the changing data model.). 
+* I was responsible for writing unit tests for all my endpoints in the customer milestone 3 (I have written the unit tests for milestone 1 and 2 already, and wrote the ones for content edit, fav, unfav user from id, and tests for get, post, patch, delete for annotation).  
+* I was responsible for integrating our final backend software to master. 
+* I was responsible for preparing API endpoint docs for the endpoints I have written. 
+
+ 
+**Main Contributions for Milestone 3:** As a backend team of Budemi, we were very organized and had a strong team mentality. I see that we provided many (17) endpoints that facilitate the jobs of frontend and mobile and it is only possible because of our strong team mentality. During the all parts of the project, we learned from each other. As a team member, apart from implementing my parts, which are summarized here, we also reached and learned from each other. I was responsible for implementing the codebase and also deployment. I summarized my contributions below for your review. 
+
+* I implemented the discussion related endpoints (/app/discussion/ and /app/discussion-list/). 
+* I implemented listing endpoint (app/learning-space-list/).
+* I implemented searching related endpoints (app/learning-space-search/ and app/learning-space-tag-search/). 
+* I created data models for these endpoints in Django.
+* I added tagging specification to learning spaces. 
+* I dockerized the backend application. 
+* I deployed the backend application into AWS EC2 instance. 
+* I reviewed my team member's pull requests and issues. 
+* I prepared slides for the customer milestone 2. 
+* I did an introductory speech in the customer milestone. 
+* I wrote unit tests for all my endpoints in the customer milestone 2 (I have written the unit tests for milestone 1 already).  
+* I reviewed my team member's contributions in their pull requests and issues. 
+* I prepared API endpoints for the endpoints I have written. 
+* I explained the use of our endpoints to Android team and also reviewed their implementation. 
+* I wrote the executive summary and standards sections in the milestone 2 group review. 
+
+#### a. Code Related Significant Issues for Milestone 3:
+* [Backend - Implementing the Discussion API ](https://github.com/bounswe/bounswe2022group1/issues/548)
+* [Backend - Implementing Searching and Listing for Learning Spaces ](https://github.com/bounswe/bounswe2022group1/issues/552)
+* [Backend- bugfix and adding tag functionality ](https://github.com/bounswe/bounswe2022group1/issues/556)
+* [Backend - Implementing Tag Search API ](https://github.com/bounswe/bounswe2022group1/issues/560)
+* [Backend - Writing an API doc for my APIs ](https://github.com/bounswe/bounswe2022group1/issues/561)
+* [Backend - Deployment into AWS ](https://github.com/bounswe/bounswe2022group1/issues/561)
+
+
+
+#### a. Management Related Significant Issues for Milestone 3:
+* [Meeting with Android Team ](https://github.com/bounswe/bounswe2022group1/issues/613)
+* [Milestone 2: Writing Executive Summary ](https://github.com/bounswe/bounswe2022group1/issues/666)
+* [Milestone 2: Writing Standards Section ](https://github.com/bounswe/bounswe2022group1/issues/668)
+
+
+**Pull Requests for Milestone 3:**
+* [Backend dev discussion ](https://github.com/bounswe/bounswe2022group1/pull/547)
+* [Revert "Backend dev discussion" ](https://github.com/bounswe/bounswe2022group1/pull/549)
+* [Backend dev discussion forum ](https://github.com/bounswe/bounswe2022group1/pull/550)
+* [Implemented an APIs searching and listing all Learning Spaces ](https://github.com/bounswe/bounswe2022group1/pull/551)
+* [Implemented tagging, fixed bug,improved LSpace API ](https://github.com/bounswe/bounswe2022group1/pull/555)
+* [Implemented tag search functionality ](https://github.com/bounswe/bounswe2022group1/pull/557)
+* [I have prepared tests for discussion and search ](https://github.com/bounswe/bounswe2022group1/pull/635)
+* [Backend Second Milestone Codebase ](https://github.com/bounswe/bounswe2022group1/pull/640)
+
+
+
+**Unit Tests for Milestone 3:**
+  
+From first milestone until the second milestone:
+
+* I have prepared unit tests for discussion.
+* I have prepared unit tests for discussion list.
+* I have prepared unit tests for learning space list.
+* I have prepared unit tests for search with parameter.
+* I have prepared unit tests for search with tag.
+* You may check their codes in this [PR](https://github.com/bounswe/bounswe2022group1/pull/635)
+
+In the end, I have written unit tests for all the code I have developed. 
+
+**Additional Information for Milestone 3:** I have carried out online support to both the frontend and android teams in using our APIs. We have fully documented, yet they sometimes still needed further explanation.
+
+
+
 
 **Responsibilities for Milestone 2:** 
 * I was responsible for implementing the discussion related endpoints (/app/discussion/ and /app/discussion-list/). 
