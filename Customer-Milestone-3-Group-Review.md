@@ -224,6 +224,14 @@ Tabular format
   |Android: Profile Page Endpoints Change Proposal - Android| [#573](https://github.com/bounswe/bounswe2022group1/issues/573)|
   |Android: Android Team Meeting| [#515](https://github.com/bounswe/bounswe2022group1/issues/515)|
   |Android: Customer Meeting Evaluation - Android Team| [#503](https://github.com/bounswe/bounswe2022group1/issues/503)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
+  |Android: Requirement changes progress| [#647](https://github.com/bounswe/bounswe2022group1/issues/647)|
   
   |Pull Request Title|Link|
   |-----|:--------:|
