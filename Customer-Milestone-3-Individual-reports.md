@@ -937,6 +937,52 @@ Despite facing the challenge of losing one of our team members to the front-end 
 
 **Member:** 
 
+<details>
+<summary>Milestone 1</summary>
+
+**Responsibilities:** 
+* Learning how to use React.js
+* Designing and implementing authentication pages: signin and signup
+* Showing the structure and how to install our authentication pages to teammates
+* Reviewing the changes that are made by my teammates
+
+**Main Contributions:** 
+* Determining which tools to use while doing the project. 
+* I have implemented authentication pages for our learning space. 
+* I enabled the user to login by sending a request to the back-end. 
+* I opened issues for my progress and tasks, made pull request for my own changes. 
+* I also solved the conflicts while merging two branches. 
+* I opened new branch to develop more stable codes. 
+* I added label to ease opening an issue. 
+* I met with my teammates to show up my changes on code several times.
+
+#### a. Code Related Significant Issues:
+
+* [Creating an Authentication Page with React.js](https://github.com/bounswe/bounswe2022group1/issues/336)
+* [Reorganizing Code Structure According to Last Changes](https://github.com/bounswe/bounswe2022group1/issues/392)
+* [Checking the Pull Request of react-authentication-page](https://github.com/bounswe/bounswe2022group1/issues/466)
+
+#### b. Management Related Significant Issues:
+
+* [Request to use Issue Panel](https://github.com/bounswe/bounswe2022group1/issues/361)
+* [Permission Request for Pushing Commits to GitHub](https://github.com/bounswe/bounswe2022group1/issues/363)
+* [We need a label named 'Meeting'](https://github.com/bounswe/bounswe2022group1/issues/390)
+* [Reviewing the Issues](https://github.com/bounswe/bounswe2022group1/issues/463)
+
+
+**Pull Requests:** 
+
+* [React authentication page](https://github.com/bounswe/bounswe2022group1/pull/395)
+
+**Additional Information:**
+I had some problems because I participated this group newly and also I had health issues during last 3 weeks. I came from behind of my teammates and I may caused some lack of communication issues. So, to prevent this I took the communication responsibility behalf of frontend team both in teammate's issues and other teams' (android, backend) issues in our project group.
+
+
+</details>
+
+<details>
+<summary>Milestone 2</summary>
+
 **Responsibilities:** 
 * To develop Learning Space page with its contents
 * Reviewing the changes that are made by my teammates
@@ -968,6 +1014,58 @@ Despite facing the challenge of losing one of our team members to the front-end 
 **Unit Tests:** I haven't implemented any unit tests.
 
 **Additional Information:** After the Milestone 1, I decided to take more active role on project development on frontend side. I pioneered to set meetings and until a certain point we went well with our team but after that I couldn't manage my tasks because of accumulation of other school related responsibilities. I will focus on my deficiencies and develop rational solutions to overcome such issues.
+
+</details>
+<details>
+<summary>Milestone 3</summary>
+
+**Responsibilities:** 
+* To develop Learning Space detail page
+* Reviewing the changes that are made by my teammates
+* Participating and setting meetings
+* Learning how to use Next.js
+* Checking and merging PR's from teammates
+
+**Main Contributions:**
+* I have implemented learning space detail page with its endpoints.
+* I opened issues for my progress and tasks, made pull request for my own changes.
+* I also solved the conflicts while merging two branches. 
+* I opened new branch to develop more stable codes.
+* I added label to ease opening an issue. 
+* I met with my teammates to show up my changes on code several times.
+
+#### a. Code Related Significant Issues:
+* Completing Missing Tasks After Milestone 2 [#681](https://github.com/bounswe/bounswe2022group1/issues/681)
+* Reviewing & Merging Pull Request [#685](https://github.com/bounswe/bounswe2022group1/issues/685)
+* Reviewing & Merging Pull Request [#688](https://github.com/bounswe/bounswe2022group1/issues/688)
+* Reviewing and Merging Pull Request [#797](https://github.com/bounswe/bounswe2022group1/issues/797)
+* Adding 'upvote' Feature for a Learning Space [#798](https://github.com/bounswe/bounswe2022group1/issues/798)
+* Fixing 'join' Button for a Learning Space [#801](https://github.com/bounswe/bounswe2022group1/issues/801)
+* Fixing 'Undefined' Bug in Resource Page [#935](https://github.com/bounswe/bounswe2022group1/issues/935)
+* Checking PR and Merging Frontend Branch to Master [#938](https://github.com/bounswe/bounswe2022group1/issues/938)
+
+
+#### b. Management Related Significant Issues:
+* Meeting with Kamil to Shape Our Roadmap [#682](https://github.com/bounswe/bounswe2022group1/issues/682)
+* Creating Learning Space [#765](https://github.com/bounswe/bounswe2022group1/issues/765)
+* Reviewing Issues [#802](https://github.com/bounswe/bounswe2022group1/issues/802)
+* Updating README File for Instructions of Installing Dependencies [#881](https://github.com/bounswe/bounswe2022group1/issues/881)
+* Testing Latest Version of Frontend App [#926](https://github.com/bounswe/bounswe2022group1/issues/926)
+* Editing Wikipage for Weekly Individual Works [#946](https://github.com/bounswe/bounswe2022group1/issues/946)
+
+**Pull Requests:** 
+* Update group_milestone_review.md [#677](https://github.com/bounswe/bounswe2022group1/pull/677)
+* Summary of work in tabular format is added [#678](https://github.com/bounswe/bounswe2022group1/pull/678)
+* GitHub Issue Templates [#680](https://github.com/bounswe/bounswe2022group1/pull/680)
+* Some of Missing Functionalities Added to Space's Detail Page [#700](https://github.com/bounswe/bounswe2022group1/pull/700)
+* Revert "Some of Missing Functionalities Added to Space's Detail Page" [#701](https://github.com/bounswe/bounswe2022group1/pull/701)
+* Clicking Twice Bug Resolved [#933](https://github.com/bounswe/bounswe2022group1/pull/933)
+* Instructions of Frontend App Dependencies Updated [#889](https://github.com/bounswe/bounswe2022group1/pull/889)
+
+**Unit Tests:** I haven't implemented any unit tests.
+
+**Additional Information:** I completed my tasks better than past two milestones. This is a nice step for me.
+</details>
 
 </details>
 
