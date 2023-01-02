@@ -1044,23 +1044,22 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 * I was responsible for preparing API endpoint docs for the endpoints I have written. 
 
  
-**Main Contributions for Milestone 3:** As a backend team of Budemi, we were very organized and had a strong team mentality. I see that we provided many (17) endpoints that facilitate the jobs of frontend and mobile and it is only possible because of our strong team mentality. During the all parts of the project, we learned from each other. As a team member, apart from implementing my parts, which are summarized here, we also reached and learned from each other. I was responsible for implementing the codebase and also deployment. I summarized my contributions below for your review. 
+**Main Contributions for Milestone 3:** The backend team at Budemi worked really well together and were super organized. We were able to create a bunch of endpoints that made things easier for the frontend and mobile teams, and it was all because we had such a strong team dynamic. We all helped each other out and learned from each other throughout the project. My specific responsibilities included implementing and bugfixing the codebase, annotations, and deployment. I've listed my contributions below for you to check out.
 
-* I implemented the discussion related endpoints (/app/discussion/ and /app/discussion-list/). 
-* I implemented listing endpoint (app/learning-space-list/).
-* I implemented searching related endpoints (app/learning-space-search/ and app/learning-space-tag-search/). 
-* I created data models for these endpoints in Django.
-* I added tagging specification to learning spaces. 
-* I dockerized the backend application. 
-* I deployed the backend application into AWS EC2 instance. 
+* I bug fixed the profile page (when user enrolled and then disenrolled, our backend still showed her as enrolled). 
+* I implemented a functionality to favorite and unfavorite learning spaces (app/favorite and app/unfavorite). 
+* I implemented annotation support in the backend (separate project running on a different endpoint). 
+* I fixed the bug in the patch method of profile page. 
+* I met with my team members to discuss the customer milestone 3.
+* I reviewed my team member's pull requests and issues.
+* I implemented functionality to editing content. 
 * I reviewed my team member's pull requests and issues. 
-* I prepared slides for the customer milestone 2. 
+* I bug fixed the unit tests (discussion and leave learning space failed due to the changing data model.). 
 * I did an introductory speech in the customer milestone. 
-* I wrote unit tests for all my endpoints in the customer milestone 2 (I have written the unit tests for milestone 1 already).  
-* I reviewed my team member's contributions in their pull requests and issues. 
+* I wrote unit tests for all my endpoints in the customer milestone 2 (I had written the unit tests for milestone 1 and 2 already, and and wrote the ones for content edit, fav, unfav user from id, and tests for get, post, patch, delete for annotation).  
 * I prepared API endpoints for the endpoints I have written. 
-* I explained the use of our endpoints to Android team and also reviewed their implementation. 
-* I wrote the executive summary and standards sections in the milestone 2 group review. 
+* I was responsible for integrating our final backend software to master. 
+* I wrote the executive summary, software package and standards sections in the milestone 3 group review. 
 
 #### a. Code Related Significant Issues for Milestone 3:
 * [Backend - Implementing the Discussion API ](https://github.com/bounswe/bounswe2022group1/issues/548)
