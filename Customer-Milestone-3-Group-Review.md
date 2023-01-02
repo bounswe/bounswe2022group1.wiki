@@ -660,7 +660,7 @@ Provide a scenario that encompasses all core functionalities of your project. De
 
 ### System Manual for Android
 - Use Pixel 3a XL API 33 for emulator
-- Download and use Android Studio
+- Download [APK](https://github.com/bounswe/bounswe2022group1/blob/master/app-debug.apk) and use Android Studio
 - System Requirements:
   - 64-bit Microsoft® Windows® 8/10/11
   - x86_64 CPU architecture; 2nd generation Intel Core or newer, or AMD CPU with support for a [Windows Hypervisor] 
@@ -668,8 +668,9 @@ Provide a scenario that encompasses all core functionalities of your project. De
   - 8 GB RAM or more
   - 8 GB of available disk space minimum (IDE + Android SDK + Android Emulator)
   - 1280 x 800 minimum screen resolution
-- Open Android Studio and choose [android folder](https://github.com/bounswe/bounswe2022group1/tree/master/android)
-- Then, click run and discover our budemi in Android
+- Drag the APK file to the emulator
+- It will be automatically installed
+- Then you can use the Budemi application
 
 ## Software Requirements Specification (SRS)
 
