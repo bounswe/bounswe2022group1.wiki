@@ -245,3 +245,104 @@ You can follow me on [Linkedin](https://www.linkedin.com/in/egetaga/) or [mail m
 
 
 </details>
+
+</details>
+
+<details>
+  <summary>Week 4</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the customer milestone.   | 4h | Meeting |
+| Backend-dev login-logout functionalities #364  | 3h | Implementation |
+| Preparing the final form of: login, logout and change password functionalities #368   | 2h | Implementation |
+| Implementing unit tests for register, login and logout #369 | 2h | Implementation |
+| Preparing a presentation and scenarios for Milestone 1 Customer Meeting #405 | 1.30h | Task |
+| Ege Onur Taga - Individual Contribution Report #416  | 1h | Task |
+| Preparing a presentation and scenarios for Milestone 1 Customer Meeting #405 | 1.30h | Task |
+| Adding the latest version of docker-configure.yml and Dockerfile #426 | 1h | Implementation |
+| Merging Backend-Development for the Customer Meeting #431 | 0.30h | Implementation |
+| Editing Requirements about authentication slightly #437 | 0.30h | Task |
+| Added the deleted readme.md #460 | 0.30h | Implementation |
+| Meeting with Ece, and Kadir Gökhan Sezer on helping them frontend deployment #462 | 4h | Implementation |
+
+</details>
+
+
+<details>
+  <summary>Week 5</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting, PS and Lecture  | 4h | Meeting |
+| Writing the executive summary in group review #495   | 1h | Meeting |
+| Explaining the meaning of requirements for Milestone 1 in group review #496 | 2h | Task |
+| Added the group review #500   | 1h | Task |
+
+
+</details>
+
+
+<details>
+  <summary>Week 6</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the weekly meeting, PS and Lecture  | 4h | Meeting |
+| Discussion with Mustafa and Kadir on how to proceed next   | 1h | Meeting |
+
+
+</details>
+
+
+<details>
+  <summary>Week 7</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS and Lecture  | 3h | Meeting |
+| Attended the weekly meeting  | 2h | Meeting |
+| Learned how to upload images in Django #546 | 2h | Task |
+
+
+</details>
+
+
+<details>
+  <summary>Week 8</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS and Lecture  | 3h | Meeting |
+| Attended the weekly meeting  | 1h | Meeting |
+
+</details>
+
+<details>
+  <summary>Week 9</summary>
+<br>
+
+| Task | Duration | Type |
+| --- | --- | --- |
+| Attended the PS and Lecture  | 3h | Meeting |
+| Attended the weekly meeting  | 1h | Meeting |
+| Implementing backend dev discussion model #547 | 3h | Implementation |
+| Implementing backend dev discussion get and post methods #548  | 4h | Implementation |
+| Revert false merge to master #549, #550 | 0.30h | Implementation |
+| Implemented an APIs searching and listing all Learning Spaces #551 |3h | Implementation |
+| Backend - Implementing Searching for Learning Spaces #552 |2h | Implementation |
+| Implemented tagging, fixed bug,improved LSpace API #555 |3.30h | Implementation |
+| Backend - Implementing Tag Search API #560 |3h | Implementation |
+| Backend - Writing an API doc for my APIs #561 |2.30h | Task |
+| Implemented tagging, fixed bug,improved LSpace API #555 |3.30h | Implementation |
+
+
+</details>
+
+
+
