@@ -526,6 +526,7 @@ Preparing a homepage, preparing a splash screen, making the relevant settings on
 * I was responsible for the design and creation of landing Page
 * I was responsible for redesign sign-in page
 * I was responsible for redesign sign-up page
+* I was responsible for integration of lottie files for animation.
 * I was responsible setting android manifest and gradle configurations, and app settings.
 * I was responsible for determining the Final Milestone objectives
 * I was responsible for testing the android application
@@ -596,6 +597,11 @@ I developed a new architecture to strengthen the communication of the applicatio
     * I fixed gradle build error
     * I fixed linking reseorce error
     * I generated a keystore for building signed apk
+* Research on Lottie Files and third party libraries about animation
+    * I researched on lottie files
+    * I researched on thirdy party libraries about animation
+    * I integrated the related lottie files
+    * I developed a code for lottie files
 * I created ~5 realistic posts for the presentation and software package
 * Reviewing Android app for bugs
 
@@ -633,6 +639,7 @@ I developed a new architecture to strengthen the communication of the applicatio
 * Development of Onboarding Activity: [Issue #932](https://github.com/bounswe/bounswe2022group1/issues/932)
 * Set application settings: [Issue #934](https://github.com/bounswe/bounswe2022group1/issues/934)
 * Reviewing Android app for bugs: [Issue #937](https://github.com/bounswe/bounswe2022group1/issues/937)
+* Developing codes for animation files: [Issue #964](https://github.com/bounswe/bounswe2022group1/issues/964)
 
 </details>
 #### a. Management Related Significant Issues:
@@ -666,6 +673,9 @@ I developed a new architecture to strengthen the communication of the applicatio
 * Set application settings: [Issue #934](https://github.com/bounswe/bounswe2022group1/issues/934)
 * Creating Mock Data: [Issue #939](https://github.com/bounswe/bounswe2022group1/issues/939)
 * Objectives of Android Team for Milestone3: [Issue #941](https://github.com/bounswe/bounswe2022group1/issues/941)
+* Research on Lottie Files and third party libraries about animation: [Issue #964](https://github.com/bounswe/bounswe2022group1/issues/964)
+* Individiual Report: [Issue #963](https://github.com/bounswe/bounswe2022group1/issues/963)
+* Editing android part for final milestone: [Issue #965](https://github.com/bounswe/bounswe2022group1/issues/965)
 
 </details>
 **Pull Requests:**
