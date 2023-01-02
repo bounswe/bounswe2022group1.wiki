@@ -1080,14 +1080,16 @@ Since frontend testing is done via human computer interaction, I haven't coded a
 
 
 **Pull Requests for Milestone 3:**
-* [Backend dev discussion ](https://github.com/bounswe/bounswe2022group1/pull/547)
-* [Revert "Backend dev discussion" ](https://github.com/bounswe/bounswe2022group1/pull/549)
-* [Backend dev discussion forum ](https://github.com/bounswe/bounswe2022group1/pull/550)
-* [Implemented an APIs searching and listing all Learning Spaces ](https://github.com/bounswe/bounswe2022group1/pull/551)
-* [Implemented tagging, fixed bug,improved LSpace API ](https://github.com/bounswe/bounswe2022group1/pull/555)
-* [Implemented tag search functionality ](https://github.com/bounswe/bounswe2022group1/pull/557)
-* [I have prepared tests for discussion and search ](https://github.com/bounswe/bounswe2022group1/pull/635)
-* [Backend Second Milestone Codebase ](https://github.com/bounswe/bounswe2022group1/pull/640)
+* [ Implemented user_id to user retrieve functionality ](https://github.com/bounswe/bounswe2022group1/pull/756)
+* [Backend dev favorite learning spaces ](https://github.com/bounswe/bounswe2022group1/pull/760)
+* [Implemented editing content  ](https://github.com/bounswe/bounswe2022group1/pull/761)
+* [I implemented annotations support on the backend.  ](https://github.com/bounswe/bounswe2022group1/pull/788)
+* [Bugfixed the multiple favorites problem ](https://github.com/bounswe/bounswe2022group1/pull/837)
+* [Fixed the bug in the patch methd of profileApiView ](https://github.com/bounswe/bounswe2022group1/pull/853)
+* [Backend dev test bugfix ](https://github.com/bounswe/bounswe2022group1/pull/856)
+* [Unittests: content edit, fav, unfav user from id ](https://github.com/bounswe/bounswe2022group1/pull/858)
+* [Tests for get, post, patch, delete for annotation ](https://github.com/bounswe/bounswe2022group1/pull/861)
+* [Backend-Final Customer Milestone update ](https://github.com/bounswe/bounswe2022group1/pull/923)
 
 
 
@@ -1102,9 +1104,10 @@ From first milestone until the second milestone:
 * I have prepared unit tests for search with tag.
 * You may check their codes in this [PR](https://github.com/bounswe/bounswe2022group1/pull/635)
 
-In the end, I have written unit tests for all the code I have developed. 
+I wrote unit tests for all the code I developed.
 
-**Additional Information for Milestone 3:** I have carried out online support to both the frontend and android teams in using our APIs. We have fully documented, yet they sometimes still needed further explanation.
+
+**Additional Information for Milestone 3:** I provided online support to the frontend and android teams to help them use our APIs. Although we had thorough documentation, they sometimes still needed additional clarification.
 
 
 
