@@ -720,8 +720,8 @@ We did not written any unit test.
   * I was responsible for icon,text,clicking on functionality of change password and edit profile
 * I was responsible for introducing Marquee Text in home page.
 * I was responsible for fixing typos in Android.
-* I was responsible for design and implementation of sign-in page
-* I was responsible for design and implementation of sign-up page
+* I was responsible for everything related to sign-in page
+* I was responsible for everything related to sign-up page
 * I introduced model-service-view pattern into our android repository.
 * I introduced retrofit library into our android repository.
 * I introduced new button design into our android repository.
