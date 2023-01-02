@@ -125,6 +125,7 @@ Final Milestone:
   | Necessary API updates for the profile page determined and requested from teammates | [Issue #711](https://github.com/bounswe/bounswe2022group1/issues/711) |
   | Necessary API updates for learning spaces determined and requested from teammates | [Issue #712](https://github.com/bounswe/bounswe2022group1/issues/712) |
   | Creating mock data for the Milestone 3 | [Issue #924](https://github.com/bounswe/bounswe2022group1/issues/924) |
+  | Preparing Android UI/UX and Related Codes for The Final Milestone | [Issue #956](https://github.com/bounswe/bounswe2022group1/issues/956) |
 
   |Pull Request Title|Link|
   |-----|:--------:|
