@@ -752,7 +752,8 @@ We did not written any unit test.
 * Everything related to UI/UX improvement of Android app
 * Everything related to Learning Space 2 (The menu page)
 * Everything related to Learning Space 3 (The resource page)
-* Everything related to sign-in and sign-up
+* Everything related to sign-in page
+* Everything related to sign-up page
 * Everything related to profile page except uploading image
 * Everything related to management of Android app
 * Reviewing Team member's work and giving feedback.
