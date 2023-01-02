@@ -576,6 +576,23 @@ Milestone3:
   | Content edit back-end connection is made| [Issue#783](https://github.com/bounswe/bounswe2022group1/pull/783)|
   | Implementation of upvote/downvote in resource page| [Issue#810](https://github.com/bounswe/bounswe2022group1/pull/810)|
 
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |Milestone3 deliverables) |[#843](https://github.com/bounswe/bounswe2022group1/pull/843)|
+  |Up vote and down vote functionality is implemented) |[#809](https://github.com/bounswe/bounswe2022group1/pull/809)|
+  |Notes api connection is made) |[#803](https://github.com/bounswe/bounswe2022group1/pull/803)|
+  |Profile page image and more back-end connection is made) |[#758](https://github.com/bounswe/bounswe2022group1/pull/758)|
+  |UI/UX improvement on resource page and Markdown support) |[#746](https://github.com/bounswe/bounswe2022group1/pull/746)|
+  |Resource and resource listing update for better UX) |[#737](https://github.com/bounswe/bounswe2022group1/pull/737)|
+  |Profile Page enrolled courses are seen and redirected) |[#714](https://github.com/bounswe/bounswe2022group1/pull/714)|
+  |Sign-in and Sign-up design changes) |[#708](https://github.com/bounswe/bounswe2022group1/pull/708)|
+  |Profile page new design is introduced) |[#776](https://github.com/bounswe/bounswe2022group1/pull/776)|
+  |Design improvement for Android app is done) |[#693](https://github.com/bounswe/bounswe2022group1/pull/693)|
+  |New Button design and some config changes) |[#691](https://github.com/bounswe/bounswe2022group1/pull/691)|
+  |Jetpack Library configuration for Android) |[#679](https://github.com/bounswe/bounswe2022group1/pull/679)|
+
+
+
 #### Ege Onur Tağa
   |Issue Title|Link|
   |-----|:--------:|
