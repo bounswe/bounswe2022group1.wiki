@@ -386,7 +386,7 @@ Milestone3:
   | add content functionality is added |[#686](https://github.com/bounswe/bounswe2022group1/pull/686)|
   | resource functionality and displaying members on learning space improved |[#726](https://github.com/bounswe/bounswe2022group1/pull/726)|
   | delete .next folder and update next.config |[#833](https://github.com/bounswe/bounswe2022group1/pull/833)|
-  | add description display [#914](https://github.com/bounswe/bounswe2022group1/pull/914)|
+  | add description display | [#914](https://github.com/bounswe/bounswe2022group1/pull/914)|
 
 
 #### Ece Sarkın
