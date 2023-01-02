@@ -530,10 +530,8 @@ Provide a scenario that encompasses all core functionalities of your project. De
 
 ## Manuals
 
-• User Manual: Instructions for how to use the system.
-• System Manual: System requirements and installation instructions for the web and
-mobile application. Must include docker installation. For the mobile application
-also provide instructions for use with an emulator.
+### System Manual for Android
+- Use Pixel 3a XL API 33 as 
 
 ## Software Requirements Specification (SRS)
 
