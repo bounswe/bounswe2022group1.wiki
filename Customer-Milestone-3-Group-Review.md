@@ -406,6 +406,38 @@ Final Milestone:
   |deleted android w/ omer|[PR#911](https://github.com/bounswe/bounswe2022group1/pull/911)|
   |Android main|[PR#886](https://github.com/bounswe/bounswe2022group1/pull/886)|
 #### Ömer Özdemir
+### Milestone 1
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Review of Semantic Search, Fundamental Features of the Project and Project Libre File |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/285)|
+  |Creating project plan|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/286)|
+  |Meeting with the Android team|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/311)|
+  |Initialization of Android Studio|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/316)|
+  |Creating Android label|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/332)|
+  |Sign-in and Sign-up pages for Android Application|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/333)|
+  |Sign up page for Android App|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/340)|
+  |Meeting with the Android team for milestone1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/356)|
+  |Android Studio gradle not working|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/359)|
+  |Final design of sign-up page for Android |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/360)|
+  |Android Sign-up page back-end connection|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/384)|
+  |Android group meeting|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/385)|
+  |Group meeting with the Android Team.|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/386)|
+  |Android Sign-up page - Message disappears after 2000ms|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/388)|
+  |Studying Kotlin Retrofit- Ömer Özdemir |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/407)|
+  |Studying Kotlin Fundamentals - Ömer Özdemir |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/408)|
+  |Studying Kenny Catch Game Kotlin - Ömer Özdemir |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/410)|
+  |Studying OOP Kotlin - Ömer Özdemir |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/411)|
+  |Android mockup and scenario for milestone1 |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/455)|
+  |Adding Individual Report into the Customer Milestone 1 wiki.  |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/456)|
+  |Contributing to the group report of milestone1.  |[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/483)|
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |Bug fix for user logout page. (user_token is set to "") |[#452](https://github.com/bounswe/bounswe2022group1/pull/452)|
+  |Milestone 1 report added) |[#451](https://github.com/bounswe/bounswe2022group1/pull/451)|
+  |Budemi Android partially completed.) |[#397](https://github.com/bounswe/bounswe2022group1/pull/397)|
+
+### Milestone 2
   |Issue Title|Link|
   |-----|:--------:|
   |Android API Infrastructure for back-end APIs|[Android API Infrastructure for back-end APIs:](https://github.com/bounswe/bounswe2022group1/issues/623)|
@@ -442,6 +474,9 @@ Final Milestone:
   | Reviewing Osman's Forgot password page implemented PR| [PR #606](https://github.com/bounswe/bounswe2022group1/pull/606)|
   | Reviewing Osman's LS Search Implemented PR| [PR #627](https://github.com/bounswe/bounswe2022group1/pull/627)|
 
+### Milestone 3
+
+---
 
 #### Ege Onur Tağa
   |Issue Title|Link|
