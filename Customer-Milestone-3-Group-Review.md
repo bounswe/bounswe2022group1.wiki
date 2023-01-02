@@ -540,6 +540,8 @@ Provide a scenario that encompasses all core functionalities of your project. De
   - 8 GB RAM or more
   - 8 GB of available disk space minimum (IDE + Android SDK + Android Emulator)
   - 1280 x 800 minimum screen resolution
+- Open Android Studio and choose [android folder](https://github.com/bounswe/bounswe2022group1/tree/master/android)
+- Then, click run and discover our budemi in Android
 
 ## Software Requirements Specification (SRS)
 
