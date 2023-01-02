@@ -212,3 +212,21 @@ I'm a senior computer engineering student at Bogazici University. This semester 
   |UI/UX Web and Annotations part of Milestone 2 Group report [#648](https://github.com/bounswe/bounswe2022group1/issues/648)|2h |Documentation|
 |Reviewing [PR# 654](https://github.com/bounswe/bounswe2022group1/pull/654)|5m|Review|
 </details>
+
+<details>
+  <summary>Week 11</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Implementing Resources|20h|Coding|
+|Create resource, users, data|4h|Task|
+</details>
+<details>
+  <summary>Week 12</summary>
+
+  |Task|Duration|Type|
+  |----|---------|----------|
+  |Milestone 3 customer presentation (preparation and demo)|2h|Presentation|
+|Milestone 3: Group report contribution|2.5h|Documentation|
+|Milestone 3: Individual report contribution|1.5h|Documentation|
+</details>
