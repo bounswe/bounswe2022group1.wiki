@@ -197,6 +197,7 @@ Milestone1:
 * Preparing the Project Plan for the Android Team: [Issue #441](https://github.com/bounswe/bounswe2022group1/issues/441)
 * Deliverable folder created and merged to the Master: [Issue #448](https://github.com/bounswe/bounswe2022group1/issues/448)
 * Updating Scenario & Mockups for Android: [Issue #443](https://github.com/bounswe/bounswe2022group1/issues/443)
+* Preparing Android UI/UX and Related Codes for The Final Milestone: [Issue #956](https://github.com/bounswe/bounswe2022group1/issues/956) 
 </details>
 
 <details>
