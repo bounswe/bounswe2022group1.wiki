@@ -531,7 +531,15 @@ Provide a scenario that encompasses all core functionalities of your project. De
 ## Manuals
 
 ### System Manual for Android
-- Use Pixel 3a XL API 33 as 
+- Use Pixel 3a XL API 33 for emulator
+- Download and use Android Studio
+- System Requirements:
+  - 64-bit Microsoft® Windows® 8/10/11
+  - x86_64 CPU architecture; 2nd generation Intel Core or newer, or AMD CPU with support for a [Windows Hypervisor] 
+  - (https://developer.android.com/studio/run/emulator-acceleration#vm-windows)
+  - 8 GB RAM or more
+  - 8 GB of available disk space minimum (IDE + Android SDK + Android Emulator)
+  - 1280 x 800 minimum screen resolution
 
 ## Software Requirements Specification (SRS)
 
