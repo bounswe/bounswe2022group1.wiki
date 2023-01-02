@@ -428,3 +428,4 @@ Week12: [Review of Osman's Issue#847](https://github.com/bounswe/bounswe2022grou
 Week12: [Review of Osman's Issue#865](https://github.com/bounswe/bounswe2022group1/issues/865)<br>
 
 Week13: [Milestone3: Group Review](https://github.com/bounswe/bounswe2022group1/issues/948)<br>
+Week13: [Milestone 3: Scenario and Mockup for Android](https://github.com/bounswe/bounswe2022group1/issues/957)<br>
