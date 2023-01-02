@@ -935,13 +935,20 @@ We haven't written any unit tests.
 
 
 </details>
-
 <details>
 <summary>Kadir Gökhan SEZER</summary>
 
 **Member:** Kadir Gökhan Sezer, Group 1, Frontend Team, Online Learning Project (OLP), [Personal Page](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer)
 
 **Responsibilities:** 
+
+* I was responsible to attend all the meetings.
+* I was responsible for creating the project and configuring the routine methods between pages.
+* I was responsible for designing homepage page.
+* I was responsible for reviewing my team member's work.
+* I was responsible for distribution of the work to be done each member.
+* I was responsible to help my team if they needed.
+* I was responsible to follow what the rest of the team has done.
 * I was responsible for writing frontend implementation of change password endpoint.
 * I was responsible for writing frontend implementation of add learning space endpoint.
 * I was responsible for writing frontend implementation of filter learning space endpoint.
@@ -955,16 +962,54 @@ We haven't written any unit tests.
 * I was responsible for solving my team member's problems that they encounter NextJS.
 * I was responsible for migration of our project from ReactJS to NextJS.
 * I was responsible for writing frontend of login page.
+* I was responsible for filling Frontend related things in Milestone 3
+* I was responsible for detecting and fixing bugs on Frontend.
 * I was responsible for distribution of the work to be done each member 
 * I was responsible for writing frontend of register page.
+* I was responsible for sync of Frontend with back-end and mobile
 * I was respobislbe for writing frontend of change password page.
 * I was responsible for writing frontend of profile page.
 * I was responsible for deployment of the frontend.
 * I was responsible for buying the domain.
 * I was responsible for configuration of the domain.
+* I was responsible for everything related to Homepage.
+* I was responsible for listing all learning spaces in homepage.
+* I was responsible for filtering learning spaces in homepage.
+* I was responsible for adding learning space in homepage.
+* I was responsible for everything related to Profile.
+* I was responsible for adding profile page.
+* I was responsible for adding profile photo.
+* I was responsible for changing profile photo.
+* I was responsible for changing password.
+* I was responsible for adding/editing "About Me" section.
+* I was responsible for everything related to Login.
+* I was responsible for authentication layer.
+* I was responsible for everything related to Forgot Password page.
+* I was responsible for functionality of forgot password page.
+* I was responsible for everything related to Register Page.
+* I was responsible for everything related to Change Password Page.
+* I was responsible for creating mock for the backend.
+* I have introduced nextjs framework into out team.
+* I have introduced new logo design into our team.
+
+
 
 
 **Main Contributions:** 
+
+* I have implemented home-page for Web.
+* I struggled with understanding the login and sign up part. I fixed them.
+* I made the api connections of the login,logout,register and sign up pages.
+* I did research to show my teammates beautiful website designs.
+* I compared website designs and chose the most suitable one with my group friends.
+* I participated into the all group meetings both Frontend and overall team.
+* I built the Reactjs project structure. I designed the folder structure. I adjusted the project accordingly.
+* I also handled the token based system. 
+* I reviewed my team member's work.
+* I helped my friends with reactjs. I helped them when they had problems.
+* I introduced Frontend,Android and Backend label to our repository.
+* I created the profile page. When I log in, I set it to go to the profile page with that token. With that token, I set it to logout and go to the homepage again. I set the profile page checking for the existence of the token. Ece filled out the profile part.
+* I made the necessary preparations for the deployment part. I worked it from this [site](https://jsramblings.com/dockerizing-a-react-app/). I asked my friends to fulfill their responsibilities. I waited for them to do it. If they won't, I told them to tell me that I would do the deployment part accordingly. There was no answer. I wrote the Dockerfile. @Ege did the deployment part. During this process, we had these problems because of my teammates not helping us.
 * I have implemented what I was responsible for.
 * I have attended all group meetings and front-end team meetings.
 * I reviewed my team member's work.
@@ -976,6 +1021,30 @@ We haven't written any unit tests.
 
 #### a. Code Related Significant Issues:
 
+* Know-how about Docker: https://github.com/bounswe/bounswe2022group1/issues/307
+* React Learning : https://github.com/bounswe/bounswe2022group1/issues/322
+* Frontend: NPM: https://github.com/bounswe/bounswe2022group1/issues/473
+* Frontend: ReactJS Folder Structure: https://github.com/bounswe/bounswe2022group1/issues/373
+* Frontend: Usage of Mui: https://github.com/bounswe/bounswe2022group1/issues/374
+* Frontend: Sync with the Huseyyin Seyyid: https://github.com/bounswe/bounswe2022group1/issues/375
+* Frontend: What is API over ReactJS?: https://github.com/bounswe/bounswe2022group1/issues/376
+* Frontend: Onclick funtion over href: https://github.com/bounswe/bounswe2022group1/issues/377
+* Frontend: How to run react on other parts: https://github.com/bounswe/bounswe2022group1/issues/378
+* Frontend: Create temporary logo: https://github.com/bounswe/bounswe2022group1/issues/379
+* Frontend: Domain of the project: https://github.com/bounswe/bounswe2022group1/issues/380
+* Frontend: What is CSS?: https://github.com/bounswe/bounswe2022group1/issues/381
+* Frontend: Homepage template: https://github.com/bounswe/bounswe2022group1/issues/382
+* Frontend: API iplementations of sign-up and sign-in pages: https://github.com/bounswe/bounswe2022group1/issues/383
+* Frontend: for the v0.2, needs : https://github.com/bounswe/bounswe2022group1/issues/387
+* Frontend: Group meeting: https://github.com/bounswe/bounswe2022group1/issues/389
+* Frontend: Forgot password: https://github.com/bounswe/bounswe2022group1/issues/474
+* Frontend: Content of the Homepage: https://github.com/bounswe/bounswe2022group1/issues/394
+* Frontend: Profile Page: https://github.com/bounswe/bounswe2022group1/issues/430
+* Frontend: Token on local storage: https://github.com/bounswe/bounswe2022group1/issues/433
+* Frontend: Logout page: https://github.com/bounswe/bounswe2022group1/issues/435
+* Frontend: with the help of @egetaga, Dockerfile: https://github.com/bounswe/bounswe2022group1/issues/464
+* Frontend: Data structure of webpage: https://github.com/bounswe/bounswe2022group1/issues/468
+* Frontend: Final version: https://github.com/bounswe/bounswe2022group1/issues/472
 * Work on Mui [373](https://github.com/bounswe/bounswe2022group1/issues/374)
 * Frontend: Deployment of our project  [#512](https://github.com/bounswe/bounswe2022group1/issues/512) 
 * Frontend: NextJS [527](https://github.com/bounswe/bounswe2022group1/issues/527) 
@@ -998,31 +1067,112 @@ We haven't written any unit tests.
 * Frontend: Readme file fixed | [670](https://github.com/bounswe/bounswe2022group1/issues/670)
 * Frontend: EC2 and Route53  [657](https://github.com/bounswe/bounswe2022group1/issues/657)
 * Frontend: Filter button over the learning spaces [660](https://github.com/bounswe/bounswe2022group1/issues/660) 
+* Frontend: Homepage [579](https://github.com/bounswe/bounswe2022group1/issues/579) 
+* Frontend: Cards version [727](https://github.com/bounswe/bounswe2022group1/issues/727) 
+* Frontend: Creating Learning Space [728](https://github.com/bounswe/bounswe2022group1/issues/728) 
+* Backend: Photo of a Learning Space [729](https://github.com/bounswe/bounswe2022group1/issues/729) 
+* Backend: Cors problem [730](https://github.com/bounswe/bounswe2022group1/issues/730) 
+* Frontend: Meeting with @ecesrkn [748](https://github.com/bounswe/bounswe2022group1/issues/748)
+* Frontend: Annotations  [749](https://github.com/bounswe/bounswe2022group1/issues/749)
+* Frontend: Homepage and Resource Page are Merged  [750](https://github.com/bounswe/bounswe2022group1/issues/750)
+* Frontend: Solving @ecesrkn problems [Commit](https://github.com/bounswe/bounswe2022group1/commit/f45b76ef4904a187162095176383de7bbd76927f)
+* Frontend: Home Button [822](https://github.com/bounswe/bounswe2022group1/issues/822) 
+* Frontend: New Version of the Homepage [827](https://github.com/bounswe/bounswe2022group1/issues/827)
+* Frontend: Forgot Password [819](https://github.com/bounswe/bounswe2022group1/issues/819) 
+* Frontend: Font is changed [824](https://github.com/bounswe/bounswe2022group1/issues/824)
+* Frontend: New Profile Page[825](https://github.com/bounswe/bounswe2022group1/issues/825)
+* Frontend: For Deployment [830](https://github.com/bounswe/bounswe2022group1/issues/830) 
+* Backend: Cors problem  [730](https://github.com/bounswe/bounswe2022group1/issues/730) 
+* Frontend: Create a Learning Space Page [828](https://github.com/bounswe/bounswe2022group1/issues/828) 
+* Backend dev test bugfix [856]( https://github.com/bounswe/bounswe2022group1/pull/856) 
+* Frontend-Kadir -> Frontend: Homepage, Profile  [857]( https://github.com/bounswe/bounswe2022group1/pull/857) 
+* Unittests: content edit, fav, unfav user from id [858]( https://github.com/bounswe/bounswe2022group1/pull/858) 
+* Frontend-kadir -> Frontend [867]( https://github.com/bounswe/bounswe2022group1/pull/867) 
+* Frontend: Mock Data [896](https://github.com/bounswe/bounswe2022group1/issues/896) 
+* Frontend: DockerHub [897](https://github.com/bounswe/bounswe2022group1/issues/897)
+* Frontend: CI&CD [898](https://github.com/bounswe/bounswe2022group1/issues/898) 
+* Frontend -> Master  [899]( https://github.com/bounswe/bounswe2022group1/pull/899) 
+* Frontend: Profile Page [900](https://github.com/bounswe/bounswe2022group1/issues/900) 
+* Frontend: Forgot Password [902](https://github.com/bounswe/bounswe2022group1/issues/902) 
+* Frontend: Mock Data [906](https://github.com/bounswe/bounswe2022group1/issues/906) 
+* Frontend: Last Sync [940](https://github.com/bounswe/bounswe2022group1/issues/940) 
+* Frontend: Mock Data [936](https://github.com/bounswe/bounswe2022group1/issues/936) 
+* Frontend: Deployment of the final version  [945](https://github.com/bounswe/bounswe2022group1/issues/945)
+
+
+
+
 
 
 #### a. Management Related Significant Issues:
+
+* Group work distribution: https://github.com/bounswe/bounswe2022group1/issues/281
+* Adding Labels: https://github.com/bounswe/bounswe2022group1/issues/321
+* Checking group members: https://github.com/bounswe/bounswe2022group1/issues/282
+* Reviewing GDPR Rules: https://github.com/bounswe/bounswe2022group1/issues/294
+* Reviewing KVKK Rules: https://github.com/bounswe/bounswe2022group1/issues/295
+* Correcting the ambiguity on the issue: https://github.com/bounswe/bounswe2022group1/issues/296
+* Reviewing Contribution Plan: https://github.com/bounswe/bounswe2022group1/issues/301
+* Reviewing Homepage: https://github.com/bounswe/bounswe2022group1/issues/303
+* Outcomes of the meeting on 11.10.2022: https://github.com/bounswe/bounswe2022group1/issues/308
+* Frontend Team Meeting: https://github.com/bounswe/bounswe2022group1/issues/318
+* We need labels like Frontend,Backend, etc.:https://github.com/bounswe/bounswe2022group1/issues/321
+* Group mail: https://github.com/bounswe/bounswe2022group1/issues/324
+* Issue Template V2: https://github.com/bounswe/bounswe2022group1/issues/330
+* Meeting with the team: https://github.com/bounswe/bounswe2022group1/issues/374
+* Review of requirements: https://github.com/bounswe/bounswe2022group1/issues/470
+* User requirements is reviewed. : https://github.com/bounswe/bounswe2022group1/issues/479
+* Glossary and Requirements for Practice.app is reviewed.: https://github.com/bounswe/bounswe2022group1/issues/471
 * An update on Requirements 1.2.2.1 Profile Specifications  [637](https://github.com/bounswe/bounswe2022group1/issues/637) 
 * Frontend: Progress of my task [582](https://github.com/bounswe/bounswe2022group1/issues/582)
 * Frontend: Extra Meeting with @ecesrkn [580](https://github.com/bounswe/bounswe2022group1/issues/580) 
 * Frontend: Report of Group Meeting 28.11.2022  [559](https://github.com/bounswe/bounswe2022group1/issues/559)
 * Frontend: Extra group meeting with @ecesrkn [661](https://github.com/bounswe/bounswe2022group1/issues/661)
+* Backend: Cors problem [730](https://github.com/bounswe/bounswe2022group1/issues/730) 
+* Frontend: Meeting with @ecesrkn [748](https://github.com/bounswe/bounswe2022group1/issues/748)
+* Frontend: Solving @ecesrkn problems [Commit](https://github.com/bounswe/bounswe2022group1/commit/f45b76ef4904a187162095176383de7bbd76927f)
+* Frontend: For Deployment [830](https://github.com/bounswe/bounswe2022group1/issues/830) 
+* Frontend: Sync of the team [820](https://github.com/bounswe/bounswe2022group1/issues/820)
+* Frontend: AWS Account  [821](https://github.com/bounswe/bounswe2022group1/issues/821) 
+* Backend: Cors problem  [730](https://github.com/bounswe/bounswe2022group1/issues/730) 
+* Frontend: Sync with the Mobile team[823](https://github.com/bounswe/bounswe2022group1/issues/823) 
+* Frontend: Last Meeting [855](https://github.com/bounswe/bounswe2022group1/issues/855) 
+
+
 
 
 **Pull Requests:**
+* Changes according to the new term [#302](https://github.com/bounswe/bounswe2022group1/pull/302)
+* addition of newcomers [#305](https://github.com/bounswe/bounswe2022group1/pull/305)
+* I created the frontend-v0.2 branch. The whole project is based on that brach. All of the team worked on that. 
+* 0.1.0-alpha #475: https://github.com/bounswe/bounswe2022group1/pull/475
 * The merged version of frontend-kadir and frontend-content [636](https://github.com/bounswe/bounswe2022group1/pull/636)
 * Docker file updated [654](https://github.com/bounswe/bounswe2022group1/pull/654)
 * Create frontend_project_plan.md [465](https://github.com/bounswe/bounswe2022group1/pull/465)
 * Frontend content [588](https://github.com/bounswe/bounswe2022group1/pull/588)
 * Commands of the nextjs is added [656](https://github.com/bounswe/bounswe2022group1/pull/656)
 * Instructions of frontend is added to Readmen [667](https://github.com/bounswe/bounswe2022group1/pull/667)
+* (Review) empty url fields are replaced with non-empty string  [852]( https://github.com/bounswe/bounswe2022group1/pull/852) 
+* (Review) Home Page Favorite Learning Spaces ( https://github.com/bounswe/bounswe2022group1/pull/848) 
+* (Review) Instructions of Frontend App Dependencies Updated [889](https://github.com/bounswe/bounswe2022group1/pull/889) 
+* (Review) Backend dev test bugfix [856]( https://github.com/bounswe/bounswe2022group1/pull/856) 
+* Frontend-Kadir -> Frontend: Homepage, Profile  [857]( https://github.com/bounswe/bounswe2022group1/pull/857) 
+* (Review) Unittests: content edit, fav, unfav user from id [858]( https://github.com/bounswe/bounswe2022group1/pull/858) 
+* Frontend-kadir -> Frontend  [866]( https://github.com/bounswe/bounswe2022group1/pull/866) 
+* Frontend-Kadir -> Frontend: Homepage, Profile  [867]( https://github.com/bounswe/bounswe2022group1/pull/867) 
+* Frontend-kadir -> Frontend [867]( https://github.com/bounswe/bounswe2022group1/pull/867) 
+* (Rewview) Currently, a user can see all notes, but a user can only see his/her own note. I fixed this bug [869]( https://github.com/bounswe/bounswe2022group1/pull/869) 
+* Frontend -> Master  [899]( https://github.com/bounswe/bounswe2022group1/pull/899)
+
+
 
 **Unit Tests:**
 Since frontend testing is done via human computer interaction, I haven't coded any unit test. 
 
 **Additional Information:**
-
-
+I actually noted what I have done in this [link](https://github.com/bounswe/bounswe2022group1/wiki/Kadir-Gokhan-Sezer). This link can also be used to track my work.
 </details>
+
 
 <details>
 <summary>Ege Onur TAĞA</summary>
