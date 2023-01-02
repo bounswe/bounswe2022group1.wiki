@@ -993,7 +993,7 @@ We implemented annotations in both the backend and frontend, following W3C stand
 
 **System for production mode:**
  - You just need realiable internet connection and a browser.
- - Then, go the budemii.space url.
+ - Then, go to the website "budemii.space"
 
 ## Software Requirements Specification (SRS)
 
