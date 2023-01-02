@@ -1393,13 +1393,19 @@ Now, your app shoould be running. Note that, if the docker app's ports are alrea
 
 ### For Running Frontend App in Development Mode
 
+-> Checkout master branch
+
 -> Enter into the directory "frontend". 
 
--> npm i
+-> Install dependencies with following commands: 
+* `npm i`
+* `npm install next-remove-imports`
+* `npm install @uiw/react-markdown-preview --save`
+* `npm install --save moment`
+* `npm i @uiw/react-md-editor`
+* `npm install sw`
 
--> npm run build
-
--> npm run start (starts to serve)
+-> npm run dev (starts to serve)
 
 You can install npm via https://docs.npmjs.com/downloading-and-installing-node-js-and-npm
 
