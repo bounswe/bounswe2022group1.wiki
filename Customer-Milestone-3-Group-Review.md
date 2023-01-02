@@ -271,39 +271,62 @@ Tabular format
 #### Ege Onur Tağa
   |Issue Title|Link|
   |-----|:--------:|
-  |Implementing the discussion APIs|[Backend - Implementing the Discussion API](https://github.com/bounswe/bounswe2022group1/issues/548)|
-  |Implementing Searching and Listing for Learning Spaces|[Backend - Implementing Searching and Listing for Learning Spaces](https://github.com/bounswe/bounswe2022group1/issues/552)|
-  | Bugfixing and adding tag functionality|[Backend- bugfix and adding tag functionality](https://github.com/bounswe/bounswe2022group1/issues/556)|
-  |Implementing Tag Search API|[Backend - Implementing Tag Search API](https://github.com/bounswe/bounswe2022group1/issues/560)|
-  |Writing an API doc for my APIs|[Backend - Writing an API doc for my APIs](https://github.com/bounswe/bounswe2022group1/issues/561)|
-  |Leave Button Functionality is implemented|[Leave Button Functionality is implemented.]( https://github.com/bounswe/bounswe2022group1/issues/615)|
-  |Backend - Implementing image upload|[Backend - implementing image upload](https://github.com/bounswe/bounswe2022group1/issues/546)|
-  |Backend - Deployment into AWS|[Backend - Deployment into AWS](https://github.com/bounswe/bounswe2022group1/issues/561)|
-  |Meeting with Android Team|[Meeting with Android Team](https://github.com/bounswe/bounswe2022group1/issues/613)|
-  |Writing the executive summary|[Milestone 2: Writing Executive Summary](https://github.com/bounswe/bounswe2022group1/issues/666)|
-  |Writing the standards section|[Milestone 2: Writing Standards Section](https://github.com/bounswe/bounswe2022group1/issues/668)|
+ |Backend - Bug Fix in the Profile Page - Milestone 3|[Backend - Bug Fix in the Profile Page](https://github.com/bounswe/bounswe2022group1/issues/757)|
+  |Backend - Favorites bug - Milestone 3|[Backend - Favorites bug](https://github.com/bounswe/bounswe2022group1/issues/836)|
+  | Backend - Implementing annotations API - Milestone 3|[Backend - Implementing annotations API](https://github.com/bounswe/bounswe2022group1/issues/839)|
+  |Backend - Creating a project and deploying it into AWS EC2 instance for the annotations - Milestone 3|[Backend - Creating a project and deploying it into AWS EC2 instance for the annotations](https://github.com/bounswe/bounswe2022group1/issues/840)|
+  |Backend - Bugfix in the profile page -Milestone 3 |[Backend - Bugfix in the profile page](https://github.com/bounswe/bounswe2022group1/issues/851)|
+  |Meeting for the final customer presentations - Milestone 3|[Meeting for the final customer presentations](https://github.com/bounswe/bounswe2022group1/issues/868)|
+  |Writing Executive Summary - Milestone 3|[Milestone 3: Writing Executive Summary](https://github.com/bounswe/bounswe2022group1/issues/949)|
+  |Writing Standards Section - Milestone 3|[Milestone 3: Writing Standards Section](https://github.com/bounswe/bounswe2022group1/issues/950)|
+  |Writing Software Package Section - Milestone 3|[Milestone 3: Writing Software Package Section](https://github.com/bounswe/bounswe2022group1/issues/951)|
+  |Implementing the discussion APIs - Milestone 2|[Backend - Implementing the Discussion API](https://github.com/bounswe/bounswe2022group1/issues/548)|
+  |Implementing Searching and Listing for Learning Spaces - Milestone 2|[Backend - Implementing Searching and Listing for Learning Spaces](https://github.com/bounswe/bounswe2022group1/issues/552)|
+  | Bugfixing and adding tag functionality - Milestone 2|[Backend- bugfix and adding tag functionality](https://github.com/bounswe/bounswe2022group1/issues/556)|
+  |Implementing Tag Search API - Milestone 2 |[Backend - Implementing Tag Search API](https://github.com/bounswe/bounswe2022group1/issues/560)|
+  |Writing an API doc for my APIs - Milestone 2 |[Backend - Writing an API doc for my APIs](https://github.com/bounswe/bounswe2022group1/issues/561)|
+  |Leave Button Functionality is implemented - Milestone 2|[Leave Button Functionality is implemented.]( https://github.com/bounswe/bounswe2022group1/issues/615)|
+  |Backend - Implementing image upload - Milestone 2|[Backend - implementing image upload](https://github.com/bounswe/bounswe2022group1/issues/546)|
+  |Backend - Deployment into AWS - Milestone 2|[Backend - Deployment into AWS](https://github.com/bounswe/bounswe2022group1/issues/561)|
+  |Meeting with Android Team - Milestone 2|[Meeting with Android Team](https://github.com/bounswe/bounswe2022group1/issues/613)|
+  |Writing the executive summary - Milestone 2|[Milestone 2: Writing Executive Summary](https://github.com/bounswe/bounswe2022group1/issues/666)|
+  |Writing the standards section - Milestone 2|[Milestone 2: Writing Standards Section](https://github.com/bounswe/bounswe2022group1/issues/668)|
+|Checking and updating Glossary/Requirements pages  - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/297)|
+  |Reviewing Semantic Searching Page - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/298)|
+  |Adding communicator in the front page next to Ege Onur  Tağa - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/299)|
+  |Learning Django - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/320)|
+  |Meeting with the backend team - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/323)|
+  |Dockerization and deployment onto AWS EC2 (backend) - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/342)|
+  |Implementing login, logout and change password functionalities (backend) - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/368)|
+  |Implementing unit tests for register, login, logout - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/369)|
+  |Preparing a presentation and scenarios for Milestone 1 Customer Meeting #405 - Milestone 1|[Issue link](https://github.com/bounswe/bounswe2022group1/issues/405)|
+  |Preparing individual contribution report - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/416)|
+  |Editing Requirements about authentication slightly  - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/437)|
+  |Dockerization and deployment of the frontend app - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/462)|
+  |Writing the executive summary of our group review - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/495)|
+  |Explaining the meaning of requirements for Milestone 1 in group review - Milestone 1|[Issue Link](https://github.com/bounswe/bounswe2022group1/issues/496)|
 
 
 
   |Pull Request Title|Link|
   |-----|:--------:|
-  |Backend dev discussion|[Backend dev discussion](https://github.com/bounswe/bounswe2022group1/pull/547)|
-  |Revert "Backend dev discussion"|[Revert "Backend dev discussion"](https://github.com/bounswe/bounswe2022group1/pull/549)|
-  |Backend dev discussion forum |[Backend dev discussion forum](https://github.com/bounswe/bounswe2022group1/pull/550)|
-  |Implemented an APIs searching and listing all Learning Spaces |[Implemented an APIs searching and listing all Learning Spaces](https://github.com/bounswe/bounswe2022group1/pull/551)|
-  |Implemented tagging, fixed bug,improved Learning Space API|[Implemented tagging, fixed bug,improved LSpace API](https://github.com/bounswe/bounswe2022group1/pull/555)|
-  |Implemented tag search functionality|[Implemented tag search functionality](https://github.com/bounswe/bounswe2022group1/pull/557)|
-  |I have prepared tests for discussion and search|[I have prepared tests for discussion and search](https://github.com/bounswe/bounswe2022group1/pull/635)|
-  |Backend Second Milestone Codebase|[Backend Second Milestone Codebase](https://github.com/bounswe/bounswe2022group1/pull/640)|
-  | Reviewing Kadir Kalkan's forget password tests PR | [PR #641](https://github.com/bounswe/bounswe2022group1/pull/641) |
-  | Reviewing Mustafa Atay's project plan PR| [PR #477](https://github.com/bounswe/bounswe2022group1/pull/477)|
-  | Reviewing Kadir Kalkan's valid unique e-mail bugfix PR | [PR #566](https://github.com/bounswe/bounswe2022group1/pull/566) |
-  | Reviewing Kadir Kalkan's password reset PR | [PR #562](https://github.com/bounswe/bounswe2022group1/pull/562) |
-  | Reviewing Kadir Kalkan's profile page PR| [PR #554](https://github.com/bounswe/bounswe2022group1/pull/554) |
+  |Backend dev discussion - Milestone 2|[Backend dev discussion](https://github.com/bounswe/bounswe2022group1/pull/547)|
+  |Revert "Backend dev discussion" - Milestone 2|[Revert "Backend dev discussion"](https://github.com/bounswe/bounswe2022group1/pull/549)|
+  |Backend dev discussion forum - Milestone 2|[Backend dev discussion forum](https://github.com/bounswe/bounswe2022group1/pull/550)|
+  |Implemented an APIs searching and listing all Learning Spaces- Milestone 2|[Implemented an APIs searching and listing all Learning Spaces](https://github.com/bounswe/bounswe2022group1/pull/551)|
+  |Implemented tagging, fixed bug,improved Learning Space API - Milestone 2|[Implemented tagging, fixed bug,improved LSpace API](https://github.com/bounswe/bounswe2022group1/pull/555)|
+  |Implemented tag search functionality - Milestone 2|[Implemented tag search functionality](https://github.com/bounswe/bounswe2022group1/pull/557)|
+  |I have prepared tests for discussion and search - Milestone 2|[I have prepared tests for discussion and search](https://github.com/bounswe/bounswe2022group1/pull/635)|
+  |Backend Second Milestone Codebase - Milestone 2|[Backend Second Milestone Codebase](https://github.com/bounswe/bounswe2022group1/pull/640)|
+  | Reviewing Kadir Kalkan's forget password tests PR - Milestone 2| [PR #641](https://github.com/bounswe/bounswe2022group1/pull/641) |
+  | Reviewing Mustafa Atay's project plan PR - Milestone 2| [PR #477](https://github.com/bounswe/bounswe2022group1/pull/477)|
+  | Reviewing Kadir Kalkan's valid unique e-mail bugfix PR - Milestone 2 | [PR #566](https://github.com/bounswe/bounswe2022group1/pull/566) |
+  | Reviewing Kadir Kalkan's password reset PR - Milestone 2 | [PR #562](https://github.com/bounswe/bounswe2022group1/pull/562) |
+  | Reviewing Kadir Kalkan's profile page PR - Milestone 2| [PR #554](https://github.com/bounswe/bounswe2022group1/pull/554) |
 
 
 
-## Status of deliverables of Milestone 1 (2 olsa daha mantıklı değil mi?)
+## Status of Deliverables 
 
 ▪ Explain the changes you have made in Milestone 1 deliverables if you have made any  
 
