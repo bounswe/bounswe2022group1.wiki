@@ -389,6 +389,15 @@ I implemented the first models, serializers, update method, and image uploading 
 <details>
 <summary> Milestone1: </summary>
 
+* Creating first android project and branch.
+* Research about udemy course for android studio and kotlin.
+* Development of Sign-in page
+* Researching and sharing related libraries with the team in order to ensure backend communication
+* Preaparation of android mockup scenario for milestone 1.
+* Review other team member's work.
+* Determining code development standards
+* Preparation of milestone1
+
 </details>
 <br>
 
@@ -411,6 +420,19 @@ Preparing a homepage, preparing a splash screen, making the relevant settings on
 <details>
 <summary> Milestone1: </summary>
 
+* I created first android project and branch.
+* I organized our kotlin project folder.
+* I searched udemy course for android studio and kotlin and shared this information with android team
+* I have implemented sign-in page for Android.
+* I determined that the retrofit library should be used in order to send requests to the backend.
+* I participated in writing the android mockup scenario for milestone 1.
+* I participated into the all group meetings both Android and overall team.
+* I reviewed my team member's work.
+* I solved my team member's problems that they encounter in Android Studio.
+* I made an introduction to all group 1 about how to use github to have less conflict
+* I helped prepare the android related chapters for the milestone 1 report.
+
+
 </details>
 <br>
 
@@ -432,6 +454,10 @@ I developed a new architecture to strengthen the communication of the applicatio
 
 <details>
 <summary> Milestone1: </summary>
+
+* Initialization of Android Studio: https://github.com/bounswe/bounswe2022group1/issues/406
+* Sign in page for Android App: https://github.com/bounswe/bounswe2022group1/issues/439
+* Signin Page Backend Connection and Design: https://github.com/bounswe/bounswe2022group1/issues/442
 
 </details>
 <br>
@@ -459,6 +485,16 @@ I developed a new architecture to strengthen the communication of the applicatio
 <details>
 <summary> Milestone1: </summary>
 
+* Defining and Creating New Branches For Android App: https://github.com/bounswe/bounswe2022group1/issues/334
+* Creating First Android Project and Branch: https://github.com/bounswe/bounswe2022group1/issues/335
+* Organized our Kotlin Project folder: https://github.com/bounswe/bounswe2022group1/issues/341
+* Android team meeting - Kotlin backend connection: https://github.com/bounswe/bounswe2022group1/issues/385
+* Learning Android Studio and Kotlin: https://github.com/bounswe/bounswe2022group1/issues/409
+* Meeting with the Android team for milestone1: https://github.com/bounswe/bounswe2022group1/issues/440
+* Group meeting with the Android Team: https://github.com/bounswe/bounswe2022group1/issues/445
+* Preparation of milestone 1: https://github.com/bounswe/bounswe2022group1/issues/446
+* Android mockup and scenario for milestone1: https://github.com/bounswe/bounswe2022group1/issues/455
+
 </details>
 <br>
 
@@ -484,6 +520,10 @@ I developed a new architecture to strengthen the communication of the applicatio
 <details>
 <summary> Milestone1: </summary>
 
+* Android main - Branch pull request testing: https://github.com/bounswe/bounswe2022group1/pull/420
+* Updating budemi_android_main from Android main : https://github.com/bounswe/bounswe2022group1/pull/427
+* Adding Android Latest Files to Master : https://github.com/bounswe/bounswe2022group1/pull/436
+
 </details>
 <br>
 
@@ -506,6 +546,8 @@ I developed a new architecture to strengthen the communication of the applicatio
 <details>
 <summary> Milestone1: </summary>
 
+It was difficult to determine in which language and platform we will do the project. My suggestion was to develop in flutter and I had flutter experience, but in the meeting, we decided to develop the project in kotlin and android studio. But since no one knows about kotlin and android studio, I researched courses about kotlin and android studio and shared them with my team.
+
 </details>
 <br>
 
@@ -524,7 +566,6 @@ I tried to develop a new architecture for android because the existing applicati
 <br>
 
 </details>
-
 <details>
 <summary>Kadir Kalkan</summary>
 
