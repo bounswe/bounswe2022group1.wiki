@@ -550,7 +550,7 @@ Milestone3:
   | Introducing Jetpack library for Android app| [Issue#652](https://github.com/bounswe/bounswe2022group1/pull/652)|
   | New Button design and some configuration changes| [Issue#690](https://github.com/bounswe/bounswe2022group1/pull/690)|
   | Design improvement for Android| [Issue#692](https://github.com/bounswe/bounswe2022group1/pull/692)|
-  | Learning Space Resource and Members new design  [Issue#695](https://github.com/bounswe/bounswe2022group1/pull/695)|
+  | Learning Space Resource and Members new design| [Issue#695](https://github.com/bounswe/bounswe2022group1/pull/695)|
   | Learning Space Menu is created | [Issue#694](https://github.com/bounswe/bounswe2022group1/pull/694)|
   | Redesign of profile page| [Issue#705](https://github.com/bounswe/bounswe2022group1/pull/705)|
   | Sign-in and Sign-up design changes are made| [Issue#706](https://github.com/bounswe/bounswe2022group1/pull/706)|
