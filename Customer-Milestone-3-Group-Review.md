@@ -544,8 +544,37 @@ Milestone3:
   | Reviewing Osman's LS Search Implemented PR| [PR #627](https://github.com/bounswe/bounswe2022group1/pull/627)|
 
 ### Milestone 3
-
----
+  |Issue Title|Link|
+  |-----|:--------:|
+  | Android: Header Authorization Parameter| [Issue#650](https://github.com/bounswe/bounswe2022group1/pull/650)|
+  | Introducing Jetpack library for Android app| [Issue#652](https://github.com/bounswe/bounswe2022group1/pull/652)|
+  | New Button design and some configuration changes| [Issue#690](https://github.com/bounswe/bounswe2022group1/pull/690)|
+  | Design improvement for Android| [Issue#692](https://github.com/bounswe/bounswe2022group1/pull/692)|
+  | Learning Space Resource and Members new design  [Issue#695](https://github.com/bounswe/bounswe2022group1/pull/695)|
+  | Learning Space Menu is created | [Issue#694](https://github.com/bounswe/bounswe2022group1/pull/694)|
+  | Redesign of profile page| [Issue#705](https://github.com/bounswe/bounswe2022group1/pull/705)|
+  | Sign-in and Sign-up design changes are made| [Issue#706](https://github.com/bounswe/bounswe2022group1/pull/706)|
+  | Profile page enrolled learning spaces is seen| [Issue#713](https://github.com/bounswe/bounswe2022group1/pull/713)|
+  | Bug fix for sign-up and forgot-password pages| [Issue#715](https://github.com/bounswe/bounswe2022group1/pull/715)|
+  | Resource page new design is introduced| [Issue#716](https://github.com/bounswe/bounswe2022group1/pull/716)|
+  | Resource (Notes,Discussion,Resource,Edit) functionality is done | [Issue#652](https://github.com/bounswe/bounswe2022group1/pull/721)|
+  | Resize of creating discussing post| [Issue#722](https://github.com/bounswe/bounswe2022group1/pull/722)|
+  | Resource page bottom bar becomes shorter and save functionality is added| [Issue#736](https://github.com/bounswe/bounswe2022group1/pull/736)|
+  | Resource listing owner and votes is shown| [Issue#738](https://github.com/bounswe/bounswe2022group1/pull/738)|
+  | Add/Remove favorite is added| [Issue#739](https://github.com/bounswe/bounswe2022group1/pull/739)|
+  | Welcome to budemi text in homepage is made sliding| [Issue#740](https://github.com/bounswe/bounswe2022group1/pull/740)|
+  | UI/UX improvement on resource page| [Issue#745](https://github.com/bounswe/bounswe2022group1/pull/745)|
+  | Bug fix for profile page| [Issue#747](https://github.com/bounswe/bounswe2022group1/pull/747)|
+  | Markdown is supported in resource page| [Issue#752](https://github.com/bounswe/bounswe2022group1/pull/752)|
+  | Profile page image back-end connection is made| [Issue#755](https://github.com/bounswe/bounswe2022group1/pull/755)|
+  | Add favorite back-end connection is made| [Issue#762](https://github.com/bounswe/bounswe2022group1/pull/762)|
+  | Remove favorite back-end connection is made| [Issue#763](https://github.com/bounswe/bounswe2022group1/pull/763)|
+  | User from id back-end infrastructure is made| [Issue#764](https://github.com/bounswe/bounswe2022group1/pull/764)|
+  | Api connection for getting all notes in resource is made| [Issue#777](https://github.com/bounswe/bounswe2022group1/pull/777)|
+  | Editting note back-end connection is made| [Issue#781](https://github.com/bounswe/bounswe2022group1/pull/781)|
+  | Creating a note back-end connection is made| [Issue#782](https://github.com/bounswe/bounswe2022group1/pull/782)|
+  | Content edit back-end connection is made| [Issue#783](https://github.com/bounswe/bounswe2022group1/pull/783)|
+  | Implementation of upvote/downvote in resource page| [Issue#810](https://github.com/bounswe/bounswe2022group1/pull/810)|
 
 #### Ege Onur Tağa
   |Issue Title|Link|
