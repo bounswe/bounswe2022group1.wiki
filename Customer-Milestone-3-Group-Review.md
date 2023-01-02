@@ -344,6 +344,19 @@ Milestone3:
   |Adding addcontent dropdown and join button|[PR#612](https://github.com/bounswe/bounswe2022group1/pull/612)
 
 #### Kamil Korkut
+##### Milestone 1
+  |Issue Title|Link|
+  |-----|:--------:|
+  |Frontend: Form Validation|[#396](https://github.com/bounswe/bounswe2022group1/issues/396)|
+  |Frontend: Creating Forgot Password Page|[#399](https://github.com/bounswe/bounswe2022group1/issues/399)|
+  |Updating Personal Wiki Page|[#310](https://github.com/bounswe/bounswe2022group1/issues/310)|
+  |Kamil Korkut - Individual Contribution Report|[#461](https://github.com/bounswe/bounswe2022group1/issues/461)|
+
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  |React authentication page|[PR#395](https://github.com/bounswe/bounswe2022group1/pull/395)|
+
+##### Milestone 2
   |Issue Title|Link|
   |-----|:--------:|
   |Frontend - Add content and Join | [#563](https://github.com/bounswe/bounswe2022group1/issues/563)|
@@ -351,10 +364,29 @@ Milestone3:
   |Frontend: Add Content Dropdown Popup|[#631](https://github.com/bounswe/bounswe2022group1/issues/631)|
   |Learning Space Detail Page Design|[#530](https://github.com/bounswe/bounswe2022group1/issues/530)|
 
-
   |Pull Request Title|Link|
   |-----|:--------:|
   |adding addcontent dropdown and join button|[PR#612](https://github.com/bounswe/bounswe2022group1/pull/612)
+
+##### Final Milestone
+  |Issue Title|Link|
+  |-----|:--------:|
+  | Missing tasks of milestone 2 | [Issue#683](https://github.com/bounswe/bounswe2022group1/pull/683)|
+  | Frontend: Add content functionality | [Issue#687](https://github.com/bounswe/bounswe2022group1/pull/687)|
+  | Frontend: Changing "content" to "resource" on the learning space page | [Issue#723](https://github.com/bounswe/bounswe2022group1/pull/723)|
+  | Frontend: Displaying Members on the Learning Space Page | [Issue#724](https://github.com/bounswe/bounswe2022group1/pull/724)|
+  | Frontend: Change Add Resource Functionality | [Issue#725](https://github.com/bounswe/bounswe2022group1/pull/725)|
+  | Frontend: Add Markdown Resource | [Issue#751](https://github.com/bounswe/bounswe2022group1/pull/751)|
+  | Frontend: Add Favorite and Unfavorite Functionalities | [Issue#792](https://github.com/bounswe/bounswe2022group1/pull/792)|
+  | Frontend: Display all LS info| [Issue#831](https://github.com/bounswe/bounswe2022group1/pull/831)|
+ 
+  |Pull Request Title|Link|
+  |-----|:--------:|
+  | learning space page is added |[#684](https://github.com/bounswe/bounswe2022group1/pull/684)|
+  | add content functionality is added |[#686](https://github.com/bounswe/bounswe2022group1/pull/686)|
+  | resource functionality and displaying members on learning space improved |[#726](https://github.com/bounswe/bounswe2022group1/pull/726)|
+  | delete .next folder and update next.config |[#833](https://github.com/bounswe/bounswe2022group1/pull/833)|
+  | add description display [#914](https://github.com/bounswe/bounswe2022group1/pull/914)|
 
 
 #### Ece Sarkın
