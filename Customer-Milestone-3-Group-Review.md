@@ -1290,18 +1290,8 @@ Provide a scenario that encompasses all core functionalities of your project. De
 ## User scenarios and mockups
 
 ## Project plan
+![image](https://user-images.githubusercontent.com/62199007/210264672-db09bf4b-1364-4a18-88d3-0acf3751d69c.png)
 
-*Initial project plan:
-![pp1](https://user-images.githubusercontent.com/74719781/210241540-c96f828b-ac5f-4da5-8ddd-34aa3dcfc0cd.png)
-
-*Backend project plan for term:
-![ppb](https://user-images.githubusercontent.com/74719781/210241871-7c06c70a-2bf4-4d2e-baf0-12003499c926.png)
-
-*Android project plan for term:
-![ppa](https://user-images.githubusercontent.com/74719781/210241942-456a5d5f-a190-4e14-b011-121a3c8180f5.png)
-
-*Frontend project plan for term:
-<img width="1406" alt="ppf" src="https://user-images.githubusercontent.com/74719781/210241993-579bd3f3-ed60-4b88-8cfb-910a3665388c.png">
 
 ## Unit tests
 
