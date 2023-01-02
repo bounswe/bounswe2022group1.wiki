@@ -152,6 +152,40 @@ Final Milestone:
 
 #### Mustafa Atay
 
+<details>
+<summary>
+Milestone1:
+</summary>
+
+| Issue/Pull Request Title                                                              |                              Link                               |
+| ------------------------------------------------------------------------------------- | :-------------------------------------------------------------: |
+| Review of Semantic Search, Fundamental Features of the Project and Project Libre File | [Link](https://github.com/bounswe/bounswe2022group1/issues/285) |
+| Checking and updating fundamental features page                                       | [Link](https://github.com/bounswe/bounswe2022group1/issues/304) |
+| Adding courses to Udemy account                                                       | [Link](https://github.com/bounswe/bounswe2022group1/issues/328) |
+| Learn Django - Mustafa Atay                                                           | [Link](https://github.com/bounswe/bounswe2022group1/issues/329) |
+| Dockerization and deployment of project                                               | [Link](https://github.com/bounswe/bounswe2022group1/issues/345) |
+| Mustafa Atay - Learn dockerization                                                    | [Link](https://github.com/bounswe/bounswe2022group1/issues/347) |
+| Organizing file structure                                                             | [Link](https://github.com/bounswe/bounswe2022group1/issues/352) |
+| Preparing API documentation                                                           | [Link](https://github.com/bounswe/bounswe2022group1/issues/403) |
+| Mustafa Atay - individual contribution report                                         | [Link](https://github.com/bounswe/bounswe2022group1/issues/404) |
+| Android team meeting - function implementations                                       | [Link](https://github.com/bounswe/bounswe2022group1/issues/414) |
+| Updated Scenario & Mockup for android                                                 | [Link](https://github.com/bounswe/bounswe2022group1/issues/443) |
+| Preparing project plan                                                                | [Link](https://github.com/bounswe/bounswe2022group1/issues/459) |
+| Evaluation of tools and processes: Django, Docker                                     | [Link](https://github.com/bounswe/bounswe2022group1/issues/486) |
+| Mustafa Atay - Individual contribution to group report (Customer Milestone 1)         | [Link](https://github.com/bounswe/bounswe2022group1/issues/487) |
+
+| Pull Request Title            |                             Link                              |
+| ----------------------------- | :-----------------------------------------------------------: |
+| Organize The Folder Structure | [#350](https://github.com/bounswe/bounswe2022group1/pull/350) |
+| Pushing initial Django proect | [#354](https://github.com/bounswe/bounswe2022group1/pull/354) |
+
+</details>
+
+<details>
+<summary>
+Milestone2:
+</summary>
+
 | Issue Title                                                                 |                              Link                              |
 | --------------------------------------------------------------------------- | :------------------------------------------------------------: |
 | Backend - Creating .env file                                                | [355](https://github.com/bounswe/bounswe2022group1/issues/355) |
@@ -174,6 +208,40 @@ Final Milestone:
 | Backend Content Update Api                                                    | [538](https://github.com/bounswe/bounswe2022group1/pull/538) |
 | Backend image storing                                                         | [571](https://github.com/bounswe/bounswe2022group1/pull/571) |
 | Backend tests                                                                 | [633](https://github.com/bounswe/bounswe2022group1/pull/633) |
+
+</details>
+
+<details>
+<summary>
+Milestone3:
+</summary>
+
+| Issue Title                                              |                              Link                              |
+| -------------------------------------------------------- | :------------------------------------------------------------: |
+| Changing Theme and Logo                                  | [719](https://github.com/bounswe/bounswe2022group1/issues/719) |
+| Frontend - Creating New UI Theme                         | [720](https://github.com/bounswe/bounswe2022group1/issues/720) |
+| Frontend - Updating UI of Profile Pages and Side Bar     | [753](https://github.com/bounswe/bounswe2022group1/issues/753) |
+| Frontend - Updating Footer                               | [754](https://github.com/bounswe/bounswe2022group1/issues/754) |
+| Frontend - updating favicon                              | [784](https://github.com/bounswe/bounswe2022group1/issues/784) |
+| Frontend - Annotation Research                           | [785](https://github.com/bounswe/bounswe2022group1/issues/785) |
+| Frontend: For Deployment                                 | [830](https://github.com/bounswe/bounswe2022group1/issues/830) |
+| Frontend - Updating UI of Landing Page, and Detail Page  | [874](https://github.com/bounswe/bounswe2022group1/issues/874) |
+| Frontend - Newly Added Learning Space Not Show Error     | [875](https://github.com/bounswe/bounswe2022group1/issues/875) |
+| Frontend - Updating UI of Resource Page                  | [878](https://github.com/bounswe/bounswe2022group1/issues/878) |
+| Frontend - Updating UI of Add and Edit Resource Pages    | [879](https://github.com/bounswe/bounswe2022group1/issues/879) |
+| Frontend - Profile Page Update Functionality Not Working | [880](https://github.com/bounswe/bounswe2022group1/issues/880) |
+| Frontend - Updating UX/UI of Profile Page                | [882](https://github.com/bounswe/bounswe2022group1/issues/882) |
+| Mustafa Atay - Creating Mock Data                        | [883](https://github.com/bounswe/bounswe2022group1/issues/883) |
+
+| Pull Request Title                                        |                             Link                             |
+| --------------------------------------------------------- | :----------------------------------------------------------: |
+| Frontend UI update                                        | [766](https://github.com/bounswe/bounswe2022group1/pull/766) |
+| Frontend Annotations                                      | [846](https://github.com/bounswe/bounswe2022group1/pull/846) |
+| update ui of landing page, detail page and fix containers | [873](https://github.com/bounswe/bounswe2022group1/pull/873) |
+
+</details>
+
+
 
 
 #### Harun ERKURT
