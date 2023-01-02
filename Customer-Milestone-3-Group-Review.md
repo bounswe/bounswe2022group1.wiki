@@ -827,12 +827,14 @@ also provide instructions for use with an emulator.
 
 <details>
 <summary> Class Diagram </summary>
+
 ![UML class - Revised (2)](https://user-images.githubusercontent.com/73769340/194870657-56fe3995-43da-4773-816c-41be7aef63e9.png)
 
 </details>
 
 <details>
 <summary> Sequence Diagrams </summary>
+
 ## Login 
 <img width="832" alt="kadirgokhan" src="https://user-images.githubusercontent.com/56485487/163564571-b03c07f4-4581-42d2-9602-91cb842282da.png">
 
