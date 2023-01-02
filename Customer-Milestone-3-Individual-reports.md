@@ -623,6 +623,17 @@ I developed a new architecture to strengthen the communication of the applicatio
 <details>
 <summary> Final Milestone: </summary>
 
+* Creating Splash Screen: [Issue #919](https://github.com/bounswe/bounswe2022group1/issues/919)
+* Searching for 3rd party libraries to make the application interface look more modern: [Issue #922](https://github.com/bounswe/bounswe2022group1/issues/922)
+* Design and Creation of Landing Page: [Issue #925](https://github.com/bounswe/bounswe2022group1/issues/925)
+* Redesign sign in page: [Issue #927](https://github.com/bounswe/bounswe2022group1/issues/927)
+* Redesign sign up page: [Issue #928](https://github.com/bounswe/bounswe2022group1/issues/928)
+* Fix landing page: [Issue #929](https://github.com/bounswe/bounswe2022group1/issues/929)
+* Fix linking error, set AndroidManifest configurations: [Issue #930](https://github.com/bounswe/bounswe2022group1/issues/930)
+* Development of Onboarding Activity: [Issue #932](https://github.com/bounswe/bounswe2022group1/issues/932)
+* Set application settings: [Issue #934](https://github.com/bounswe/bounswe2022group1/issues/934)
+* Reviewing Android app for bugs: [Issue #937](https://github.com/bounswe/bounswe2022group1/issues/937)
+
 </details>
 #### a. Management Related Significant Issues:
 
@@ -651,6 +662,10 @@ I developed a new architecture to strengthen the communication of the applicatio
 </details>
 <details>
 <summary> Final Milestone: </summary>
+
+* Set application settings: [Issue #934](https://github.com/bounswe/bounswe2022group1/issues/934)
+* Creating Mock Data: [Issue #939](https://github.com/bounswe/bounswe2022group1/issues/939)
+* Objectives of Android Team for Milestone3: [Issue #941](https://github.com/bounswe/bounswe2022group1/issues/941)
 
 </details>
 **Pull Requests:**
